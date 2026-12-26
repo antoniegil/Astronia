@@ -4,7 +4,15 @@
 
 # Astronia
 
-### 适用于 Android 的 M3U8 播放器
+<br />
+
+![API 24+](https://img.shields.io/badge/Api%2024+-50f270?logo=android&logoColor=black&style=for-the-badge)
+[![](https://img.shields.io/badge/Kotlin-a503fc?logo=kotlin&logoColor=white&style=for-the-badge)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/static/v1?style=for-the-badge&message=Jetpack+Compose&color=4285F4&logo=Jetpack+Compose&logoColor=FFFFFF&label=)](https://developer.android.com/compose)
+[![Material Design 3](https://img.shields.io/badge/Material%20Design%203-6750A4?style=for-the-badge&labelColor=6750A4&color=6750A4&logo=materialdesign&logoColor=white)](https://m3.material.io/)
+
+[![License GPL-3.0](https://img.shields.io/github/license/antoniegil/Astronia?style=for-the-badge)](https://github.com/antoniegil/Astronia/blob/main/LICENSE)
+![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/antoniegil/Astronia?style=for-the-badge)
 
 <a href="https://github.com/antoniegil/Astronia/blob/main/README.md">English</a>
 &nbsp;&nbsp;| &nbsp;&nbsp;
@@ -14,9 +22,20 @@
 
 </div>
 
-Astronia 是一款轻量级现代化的安卓 M3U8 视频播放器，采用 Material Design 3 设计。它提供简洁直观的界面，随时随地观看IPTV直播。UI 设计灵感来自 [Seal](https://github.com/JunkFood02/Seal)。
+<h4 align="center">Astronia 是一款 Material Design 3 设计的轻量级 M3U8 视频播放器。它提供简洁直观的界面，随时随地观看IPTV直播。</h4>
 
-## 📱 屏幕截图
+<div align="center">
+
+## ⬇️ 下载
+
+[<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroidButtonGreyBorder_nofont.png" height="50" alt="Get it at IzzyOnDroid">](https://apt.izzysoft.de/fdroid/index/apk/com.antoniegil.astronia)
+
+从 [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.antoniegil.astronia) 下载以获得自动更新。
+
+</div>
+
+<hr />
+<br />
 
 <div align="center">
 <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="30%" />
@@ -39,12 +58,6 @@ Astronia 是一款轻量级现代化的安卓 M3U8 视频播放器，采用 Mate
 ## 🚀 计划
 
 - ☐ Xtream 支持
-
-## ⬇️ 下载
-
-[<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroidButtonGreyBorder_nofont.png" height="50" alt="Get it at IzzyOnDroid">](https://apt.izzysoft.de/fdroid/index/apk/com.antoniegil.astronia)
-
-从 [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.antoniegil.astronia) 下载以获得自动更新。
 
 ## 🧱 致谢
 

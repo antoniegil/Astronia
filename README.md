@@ -4,7 +4,15 @@
 
 # Astronia
 
-### M3U8 Player for Android
+<br />
+
+![API 24+](https://img.shields.io/badge/Api%2024+-50f270?logo=android&logoColor=black&style=for-the-badge)
+[![](https://img.shields.io/badge/Kotlin-a503fc?logo=kotlin&logoColor=white&style=for-the-badge)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/static/v1?style=for-the-badge&message=Jetpack+Compose&color=4285F4&logo=Jetpack+Compose&logoColor=FFFFFF&label=)](https://developer.android.com/compose)
+[![Material Design 3](https://img.shields.io/badge/Material%20Design%203-6750A4?style=for-the-badge&labelColor=6750A4&color=6750A4&logo=materialdesign&logoColor=white)](https://m3.material.io/)
+
+[![License GPL-3.0](https://img.shields.io/github/license/antoniegil/Astronia?style=for-the-badge)](https://github.com/antoniegil/Astronia/blob/main/LICENSE)
+![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/antoniegil/Astronia?style=for-the-badge)
 
 English
 &nbsp;&nbsp;| &nbsp;&nbsp;
@@ -14,9 +22,19 @@ English
 
 </div>
 
-Astronia is a lightweight and modern M3U8 video player for Android, built with Material Design 3. It provides a clean and intuitive interface for watching IPTV live streams anytime, anywhere. The UI design is inspired by [Seal](https://github.com/JunkFood02/Seal).
+<h4 align="center">Astronia is a lightweight M3U8 video player, built with Material Design 3. It provides a clean and intuitive interface for watching IPTV live streams anytime, anywhere.</h4>
 
-## 📱 Screenshoots
+<div align="center">
+
+## ⬇️ Download
+
+[<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroidButtonGreyBorder_nofont.png" height="50" alt="Get it at IzzyOnDroid">](https://apt.izzysoft.de/fdroid/index/apk/com.antoniegil.astronia)
+
+Download from [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.antoniegil.astronia) for automatic updates.
+</div>
+
+<hr />
+<br />
 
 <div align="center">
 <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="30%" />
@@ -39,12 +57,6 @@ Astronia is a lightweight and modern M3U8 video player for Android, built with M
 ## 🚀 Roadmap
 
 - ☐ Xtream support
-
-## ⬇️ Download
-
-[<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroidButtonGreyBorder_nofont.png" height="50" alt="Get it at IzzyOnDroid">](https://apt.izzysoft.de/fdroid/index/apk/com.antoniegil.astronia)
-
-Download from [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.antoniegil.astronia) for automatic updates.
 
 ## 🧱 Credits
 
