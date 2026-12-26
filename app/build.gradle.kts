@@ -29,11 +29,19 @@ android {
         vectorDrawables { useSupportLibrary = true }
     }
     
+    val isDebugOnlyTask = gradle.startParameter.taskNames.let { tasks ->
+        tasks.isEmpty() || tasks.all {
+            it.contains("debug", ignoreCase = true) ||
+                it.contains("test", ignoreCase = true) ||
+                it.contains("lint", ignoreCase = true)
+        }
+    }
+
     splits {
         abi {
-            isEnable = true
+            isEnable = !isDebugOnlyTask
             reset()
-            include("arm64-v8a", "armeabi-v7a", "x86", "x86_64")
+            include("arm64-v8a", "armeabi-v7a")
             isUniversalApk = true
         }
     }
@@ -55,14 +63,14 @@ android {
                 signingConfig = signingConfigs.getByName("release")
             }
             isMinifyEnabled = true
-            isShrinkResources = false
+            isShrinkResources = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
             manifestPlaceholders["appAuthRedirectScheme"] = "com.antoniegil.astronia"
             ndk {
-                abiFilters.addAll(listOf("arm64-v8a", "armeabi-v7a", "x86", "x86_64"))
+                abiFilters.addAll(listOf("arm64-v8a", "armeabi-v7a"))
             }
         }
         debug {
@@ -186,7 +194,6 @@ dependencies {
     
     // NextLib FFmpeg decoder
     implementation(libs.nextlib.media3ext)
-    implementation(libs.nextlib.mediainfo)
 
     
     // Testing

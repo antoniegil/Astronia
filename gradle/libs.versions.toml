@@ -94,7 +94,6 @@ androidx-media3-datasource-rtmp = { group = "androidx.media3", name = "media3-da
 androidx-media3-ui = { group = "androidx.media3", name = "media3-ui", version.ref = "media3" }
 androidx-media3-session = { group = "androidx.media3", name = "media3-session", version.ref = "media3" }
 nextlib-media3ext = { group = "com.github.sintrs.nextlib", name = "nextlib-media3ext", version.ref = "nextLib" }
-nextlib-mediainfo = { group = "com.github.sintrs.nextlib", name = "nextlib-mediainfo", version.ref = "nextLib" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
