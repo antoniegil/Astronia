@@ -81,7 +81,7 @@
     <string name="data_management">ניהול נתונים</string>
     <string name="data_management_desc">גיבוי ושחזור היסטוריה</string>
     <string name="network">רשת</string>
-    <string name="network_desc">פרוקסי, סטטיסטיקות נגן</string>
+    <string name="network_desc">פרוקסי, פרטי ניגון</string>
     <string name="about">אודות</string>
     <string name="about_desc">מידע על האפליקציה וגרסה</string>
     
@@ -151,8 +151,8 @@
 
     <string name="proxy">פרוקסי</string>
     <string name="proxy_desc">גישה לרשת דרך שרת פרוקסי</string>
-    <string name="player_stats">סטטיסטיקות נגן</string>
-    <string name="player_stats_desc">הצג כפתור סטטיסטיקות בעמוד הנגן</string>
+    <string name="playback_info">פרטי ניגון</string>
+    <string name="playback_info_desc">הצג כפתור פרטי ניגון בעמוד הנגן</string>
 
     <string name="project_homepage">דף הבית של הפרויקט</string>
     <string name="project_homepage_desc">הצג קוד מקור ומידע על הפרויקט</string>

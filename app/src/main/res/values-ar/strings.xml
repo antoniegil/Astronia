@@ -84,7 +84,7 @@
     <string name="data_management">إدارة البيانات</string>
     <string name="data_management_desc">نسخ احتياطي واستعادة السجل</string>
     <string name="network">الشبكة</string>
-    <string name="network_desc">الوكيل، إحصائيات المشغل</string>
+    <string name="network_desc">الوكيل، معلومات التشغيل</string>
     <string name="about">حول</string>
     <string name="about_desc">معلومات التطبيق والإصدار</string>
     
@@ -153,8 +153,8 @@
 
     <string name="proxy">الوكيل</string>
     <string name="proxy_desc">الوصول إلى الشبكة عبر خادم وكيل</string>
-    <string name="player_stats">إحصائيات المشغل</string>
-    <string name="player_stats_desc">عرض زر الإحصائيات على صفحة المشغل</string>
+    <string name="playback_info">معلومات التشغيل</string>
+    <string name="playback_info_desc">عرض زر معلومات التشغيل على صفحة المشغل</string>
 
     <string name="project_homepage">الصفحة الرئيسية للمشروع</string>
     <string name="project_homepage_desc">عرض كود المصدر ومعلومات المشروع</string>

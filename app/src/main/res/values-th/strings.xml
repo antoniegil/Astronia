@@ -79,7 +79,7 @@
     <string name="data_management">การจัดการข้อมูล</string>
     <string name="data_management_desc">สำรองข้อมูลและคืนค่าประวัติ</string>
     <string name="network">เครือข่าย</string>
-    <string name="network_desc">พร็อกซี, สถิติเครื่องเล่น</string>
+    <string name="network_desc">พร็อกซี, ข้อมูลการเล่น</string>
     <string name="about">เกี่ยวกับ</string>
     <string name="about_desc">ข้อมูลแอปและเวอร์ชัน</string>
     
@@ -147,8 +147,8 @@
 
     <string name="proxy">พร็อกซี</string>
     <string name="proxy_desc">เข้าถึงเครือข่ายผ่านเซิร์ฟเวอร์พร็อกซี</string>
-    <string name="player_stats">สถิติเครื่องเล่น</string>
-    <string name="player_stats_desc">แสดงปุ่มสถิติบนหน้าเครื่องเล่น</string>
+    <string name="playback_info">ข้อมูลการเล่น</string>
+    <string name="playback_info_desc">แสดงปุ่มข้อมูลการเล่นบนหน้าเครื่องเล่น</string>
 
     <string name="project_homepage">หน้าแรกของโปรเจกต์</string>
     <string name="project_homepage_desc">ดูซอร์สโค้ดและข้อมูลโปรเจกต์</string>

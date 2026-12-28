@@ -32,7 +32,7 @@ fun NetworkPage(onNavigateBack: () -> Unit) {
     val context = LocalContext.current
     
     var proxyEnabled by remember { mutableStateOf(SettingsManager.getProxyEnabled(context)) }
-    var showPlayerStats by remember { mutableStateOf(SettingsManager.getShowPlayerStats(context)) }
+    var showPlaybackInfo by remember { mutableStateOf(SettingsManager.getShowPlaybackInfo(context)) }
     var showProxyDialog by remember { mutableStateOf(false) }
     
     val proxyDesc = if (proxyEnabled) {
@@ -75,13 +75,13 @@ fun NetworkPage(onNavigateBack: () -> Unit) {
             
             item {
                 PreferenceSwitch(
-                    title = stringResource(R.string.player_stats),
-                    description = stringResource(R.string.player_stats_desc),
+                    title = stringResource(R.string.playback_info),
+                    description = stringResource(R.string.playback_info_desc),
                     icon = Icons.Outlined.Info,
-                    isChecked = showPlayerStats,
+                    isChecked = showPlaybackInfo,
                     onCheckedChange = {
-                        showPlayerStats = it
-                        SettingsManager.setShowPlayerStats(context, it)
+                        showPlaybackInfo = it
+                        SettingsManager.setShowPlaybackInfo(context, it)
                     }
                 )
             }

@@ -82,7 +82,7 @@
     <string name="data_management">Správa dat</string>
     <string name="data_management_desc">Zálohování a obnovení historie</string>
     <string name="network">Síť</string>
-    <string name="network_desc">Proxy, statistiky přehrávání</string>
+    <string name="network_desc">Proxy, informace o přehrávání</string>
     <string name="about">O aplikaci</string>
     <string name="about_desc">Informace o aplikaci a verzi</string>
     
@@ -152,8 +152,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Přístup k síti přes proxy server</string>
-    <string name="player_stats">Statistiky přehrávání</string>
-    <string name="player_stats_desc">Zobrazit tlačítko statistik na stránce přehrávače</string>
+    <string name="playback_info">Informace o přehrávání</string>
+    <string name="playback_info_desc">Zobrazit tlačítko informací o přehrávání na stránce přehrávače</string>
 
     <string name="project_homepage">Domovská stránka projektu</string>
     <string name="project_homepage_desc">Zobrazit zdrojový kód a informace o projektu</string>

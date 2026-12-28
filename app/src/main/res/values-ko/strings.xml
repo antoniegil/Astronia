@@ -31,7 +31,7 @@
     <string name="exit_fullscreen">전체 화면 종료</string>
     <string name="player_settings">재생 설정</string>
 
-    <string name="link_hint">라이브 소스 링크（m3u8/m3u）</string>
+    <string name="link_hint">라이브 소스 링크 (m3u8/m3u)</string>
     <string name="local_import">로컬 가져오기</string>
     <string name="last_played">마지막 재생</string>
 
@@ -40,15 +40,15 @@
     <string name="local_video">로컬 동영상</string>
     <string name="unknown_video">알 수 없는 동영상</string>
     <string name="playlist">재생 목록</string>
-    <string name="channel_count">채널 목록（%d）</string>
+    <string name="channel_count">채널 목록 (%d)</string>
     <string name="search_channels">채널 검색</string>
     <string name="quality">화질</string>
     <string name="auto">자동</string>
-    <string name="bitrate">비트레이트</string>
+    <string name="bitrate">비트 레이트</string>
     <string name="program_list">프로그램 목록</string>
     
     <string name="resolution">해상도</string>
-    <string name="frames">프레임（드롭 / 전체）</string>
+    <string name="frames">프레임 (드롭 / 전체)</string>
     <string name="video_codec">비디오 코덱</string>
     <string name="audio_codec">오디오 코덱</string>
     <string name="buffer_health">버퍼 상태</string>
@@ -79,7 +79,7 @@
     <string name="data_management">데이터 관리</string>
     <string name="data_management_desc">기록 백업 및 복원</string>
     <string name="network">네트워크</string>
-    <string name="network_desc">프록시, 재생 통계</string>
+    <string name="network_desc">프록시, 재생 정보</string>
     <string name="about">정보</string>
     <string name="about_desc">앱 정보 및 버전</string>
     
@@ -147,8 +147,8 @@
 
     <string name="proxy">프록시</string>
     <string name="proxy_desc">프록시 서버를 통해 네트워크 액세스</string>
-    <string name="player_stats">재생 통계</string>
-    <string name="player_stats_desc">재생 페이지에 재생 통계 버튼 표시</string>
+    <string name="playback_info">재생 정보</string>
+    <string name="playback_info_desc">재생 페이지에 재생 정보 버튼 표시</string>
     
     <string name="project_homepage">프로젝트 홈페이지</string>
     <string name="project_homepage_desc">소스 코드 및 프로젝트 정보 보기</string>

@@ -80,7 +80,7 @@
     <string name="data_management">Pamamahala ng data</string>
     <string name="data_management_desc">Pag-backup at pagbabalik ng kasaysayan</string>
     <string name="network">Network</string>
-    <string name="network_desc">Proxy, mga istatistika ng pag-play</string>
+    <string name="network_desc">Proxy, impormasyon sa pag-playback</string>
     <string name="about">Tungkol</string>
     <string name="about_desc">Impormasyon ng app at bersyon</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">I-access ang network sa pamamagitan ng proxy server</string>
-    <string name="player_stats">Mga istatistika ng player</string>
-    <string name="player_stats_desc">Ipakita ang button ng istatistika sa page ng player</string>
+    <string name="playback_info">Impormasyon sa pag-playback</string>
+    <string name="playback_info_desc">Ipakita ang button ng impormasyon sa pag-playback sa page ng player</string>
 
     <string name="project_homepage">Homepage ng proyekto</string>
     <string name="project_homepage_desc">Tingnan ang source code at impormasyon ng proyekto</string>

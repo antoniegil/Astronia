@@ -44,7 +44,7 @@ fun ChannelListSection(
     val context = androidx.compose.ui.platform.LocalContext.current
     val view = LocalView.current
     val scope = rememberCoroutineScope()
-    val showPlayerStatsButton = remember { SettingsManager.getShowPlayerStats(context) }
+    val showPlaybackInfoButton = remember { SettingsManager.getShowPlaybackInfo(context) }
     var searchQuery by remember { mutableStateOf("") }
     var isSearching by remember { mutableStateOf(false) }
     var selectedGroup by remember { mutableStateOf("") }
@@ -81,7 +81,7 @@ fun ChannelListSection(
     }
     
     Column(modifier = modifier) {
-        var showStatsDialog by remember { mutableStateOf(false) }
+        var showPlaybackInfoDialog by remember { mutableStateOf(false) }
         
         if (channels.isNotEmpty()) {
             Row(
@@ -109,22 +109,22 @@ fun ChannelListSection(
                         ) {
                             Icon(Icons.Outlined.Search, stringResource(R.string.search))
                         }
-                        if (showPlayerStatsButton) {
+                        if (showPlaybackInfoButton) {
                             Spacer(modifier = Modifier.width(4.dp))
                             IconButton(
-                                onClick = { showStatsDialog = true },
+                                onClick = { showPlaybackInfoDialog = true },
                                 modifier = Modifier.size(40.dp)
                             ) {
-                                Icon(Icons.Default.Info, "Stats")
+                                Icon(Icons.Default.Info, stringResource(R.string.playback_info))
                             }
                         }
                     }
-                } else if (showPlayerStatsButton) {
+                } else if (showPlaybackInfoButton) {
                     IconButton(
-                        onClick = { showStatsDialog = true },
+                        onClick = { showPlaybackInfoDialog = true },
                         modifier = Modifier.size(40.dp)
                     ) {
-                        Icon(Icons.Default.Info, "Stats")
+                        Icon(Icons.Default.Info, stringResource(R.string.playback_info))
                     }
                 }
             }
@@ -242,10 +242,10 @@ fun ChannelListSection(
             }
         }
         
-        if (showStatsDialog) {
-            PlayerStatsDialog(
+        if (showPlaybackInfoDialog) {
+            PlaybackInfoDialog(
                 media3Player = media3Player,
-                onDismiss = { showStatsDialog = false }
+                onDismiss = { showPlaybackInfoDialog = false }
             )
         }
     }

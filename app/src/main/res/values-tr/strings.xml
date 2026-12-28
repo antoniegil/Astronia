@@ -80,7 +80,7 @@
     <string name="data_management">Veri Yönetimi</string>
     <string name="data_management_desc">Geçmişi yedekle ve geri yükle</string>
     <string name="network">Ağ</string>
-    <string name="network_desc">Vekil sunucu, oynatıcı istatistikleri</string>
+    <string name="network_desc">Vekil sunucu, oynatma bilgisi</string>
     <string name="about">Hakkında</string>
     <string name="about_desc">Uygulama bilgisi ve sürüm</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">Vekil Sunucu</string>
     <string name="proxy_desc">Ağa proxy sunucusu üzerinden erişin</string>
-    <string name="player_stats">Oynatıcı İstatistikleri</string>
-    <string name="player_stats_desc">Oynatma sayfasında istatistik düğmesini göster</string>
+    <string name="playback_info">Oynatma Bilgisi</string>
+    <string name="playback_info_desc">Oynatma sayfasında oynatma bilgisi düğmesini göster</string>
 
     <string name="project_homepage">Proje Ana Sayfası</string>
     <string name="project_homepage_desc">Kaynak kodunu ve proje bilgisini görüntüle</string>

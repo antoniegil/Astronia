@@ -49,8 +49,8 @@
     
     <string name="resolution">解像度</string>
     <string name="frames">フレーム（ドロップ / 合計）</string>
-    <string name="video_codec">ビデオコーデック</string>
-    <string name="audio_codec">オーディオコーデック</string>
+    <string name="video_codec">映像コーデック</string>
+    <string name="audio_codec">音声コーデック</string>
     <string name="buffer_health">バッファ状態</string>
     <string name="cpu_usage">CPU使用率</string>
 
@@ -73,13 +73,13 @@
     <string name="player">再生</string>
     <string name="player_desc">自動再生、バックグラウンド再生、ピクチャーインピクチャー</string>
     <string name="video">動画</string>
-    <string name="video_desc">アスペクト比、デコーダー</string>
+    <string name="video_desc">アスペクト比、デコーダ</string>
     <string name="appearance">外観</string>
     <string name="appearance_desc">テーマ、カラー、言語</string>
     <string name="data_management">データ管理</string>
     <string name="data_management_desc">履歴のバックアップと復元</string>
     <string name="network">ネットワーク</string>
-    <string name="network_desc">プロキシ、再生統計</string>
+    <string name="network_desc">プロキシ、再生情報</string>
     <string name="about">アプリについて</string>
     <string name="about_desc">アプリ情報とバージョン</string>
     
@@ -104,7 +104,7 @@
     <string name="keep_screen_on_desc">再生中に画面がオフにならないようにする</string>
 
     <string name="display">表示</string>
-    <string name="decoder">デコーダー</string>
+    <string name="decoder">デコーダ</string>
     <string name="aspect_ratio">アスペクト比</string>
     <string name="aspect_ratio_fill">フィル</string>
     <string name="aspect_ratio_original">オリジナル</string>
@@ -147,8 +147,8 @@
 
     <string name="proxy">プロキシ</string>
     <string name="proxy_desc">プロキシサーバー経由でネットワークにアクセス</string>
-    <string name="player_stats">再生統計</string>
-    <string name="player_stats_desc">再生ページに再生統計ボタンを表示</string>
+    <string name="playback_info">再生情報</string>
+    <string name="playback_info_desc">再生ページに再生情報ボタンを表示</string>
 
     <string name="project_homepage">プロジェクトホームページ</string>
     <string name="project_homepage_desc">ソースコードとプロジェクト情報を表示</string>

@@ -80,7 +80,7 @@
     <string name="data_management">Datahantering</string>
     <string name="data_management_desc">Säkerhetskopiera och återställ historik</string>
     <string name="network">Nätverk</string>
-    <string name="network_desc">Proxy, spelarstatistik</string>
+    <string name="network_desc">Proxy, uppspelningsinfo</string>
     <string name="about">Om</string>
     <string name="about_desc">Appinformation och version</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Få åtkomst till nätverket via proxyserver</string>
-    <string name="player_stats">Spelarstatistik</string>
-    <string name="player_stats_desc">Visa statistikknapp i kanallistan</string>
+    <string name="playback_info">Uppspelningsinfo</string>
+    <string name="playback_info_desc">Visa uppspelningsinfoknapp på spelarsidan</string>
 
     <string name="project_homepage">Projektets hemsida</string>
     <string name="project_homepage_desc">Visa källkod och projektinfo</string>

@@ -80,7 +80,7 @@
     <string name="data_management">Gestão de dados</string>
     <string name="data_management_desc">Cópia de segurança e restauro do histórico</string>
     <string name="network">Rede</string>
-    <string name="network_desc">Proxy, estatísticas do leitor</string>
+    <string name="network_desc">Proxy, informação de reprodução</string>
     <string name="about">Sobre</string>
     <string name="about_desc">Informações da app e versão</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Aceder à rede através de servidor proxy</string>
-    <string name="player_stats">Estatísticas do Leitor</string>
-    <string name="player_stats_desc">Mostrar botão de estatísticas na página do leitor</string>
+    <string name="playback_info">Informação de Reprodução</string>
+    <string name="playback_info_desc">Mostrar botão de informação de reprodução na página do leitor</string>
 
     <string name="project_homepage">Página do projeto</string>
     <string name="project_homepage_desc">Ver código fonte e info do projeto</string>

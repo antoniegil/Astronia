@@ -80,7 +80,7 @@
     <string name="data_management">Gestion des données</string>
     <string name="data_management_desc">Sauvegarder et restaurer l\'historique</string>
     <string name="network">Réseau</string>
-    <string name="network_desc">Proxy, statistiques du lecteur</string>
+    <string name="network_desc">Proxy, infos de lecture</string>
     <string name="about">À propos</string>
     <string name="about_desc">Infos sur l\'appli et version</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Accéder au réseau via un serveur proxy</string>
-    <string name="player_stats">Stats du lecteur</string>
-    <string name="player_stats_desc">Afficher le bouton de statistiques sur la page du lecteur</string>
+    <string name="playback_info">Infos de lecture</string>
+    <string name="playback_info_desc">Afficher le bouton d\'infos de lecture sur la page du lecteur</string>
 
     <string name="project_homepage">Page du projet</string>
     <string name="project_homepage_desc">Voir le code source et les infos</string>

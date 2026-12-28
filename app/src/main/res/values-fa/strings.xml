@@ -80,7 +80,7 @@
     <string name="data_management">مدیریت داده</string>
     <string name="data_management_desc">پشتیبان‌گیری و بازیابی تاریخچه</string>
     <string name="network">شبکه</string>
-    <string name="network_desc">پروکسی، آمار پخش</string>
+    <string name="network_desc">پروکسی، اطلاعات پخش</string>
     <string name="about">درباره</string>
     <string name="about_desc">اطلاعات برنامه و نسخه</string>
     
@@ -148,8 +148,8 @@
 
     <string name="proxy">پروکسی</string>
     <string name="proxy_desc">دسترسی به شبکه از طریق سرور پروکسی</string>
-    <string name="player_stats">آمار پخش</string>
-    <string name="player_stats_desc">نمایش دکمه آمار در صفحه پخش</string>
+    <string name="playback_info">اطلاعات پخش</string>
+    <string name="playback_info_desc">نمایش دکمه اطلاعات پخش در صفحه پخش</string>
 
     <string name="project_homepage">صفحه اصلی پروژه</string>
     <string name="project_homepage_desc">مشاهده کد منبع و اطلاعات پروژه</string>

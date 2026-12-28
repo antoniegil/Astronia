@@ -80,7 +80,7 @@
     <string name="data_management">ডেটা ম্যানেজমেন্ট</string>
     <string name="data_management_desc">ইতিহাস ব্যাকআপ এবং রিস্টোর করুন</string>
     <string name="network">নেটওয়ার্ক</string>
-    <string name="network_desc">প্রক্সি, প্লেয়ার পরিসংখ্যান</string>
+    <string name="network_desc">প্রক্সি, প্লেব্যাক তথ্য</string>
     <string name="about">সম্পর্কে</string>
     <string name="about_desc">অ্যাপ তথ্য এবং ভার্সন</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">প্রক্সি</string>
     <string name="proxy_desc">প্রক্সি সার্ভারের মাধ্যমে নেটওয়ার্ক ব্যবহার করুন</string>
-    <string name="player_stats">প্লেয়ার পরিসংখ্যান</string>
-    <string name="player_stats_desc">প্লেয়ার পেজে পরিসংখ্যান বোতাম দেখান</string>
+    <string name="playback_info">প্লেব্যাক তথ্য</string>
+    <string name="playback_info_desc">প্লেয়ার পেজে প্লেব্যাক তথ্য বোতাম দেখান</string>
 
     <string name="project_homepage">প্রজেক্ট হোমপেজ</string>
     <string name="project_homepage_desc">সোর্স কোড এবং প্রজেক্টের তথ্য দেখুন</string>

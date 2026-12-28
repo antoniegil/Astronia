@@ -22,13 +22,13 @@ import kotlinx.coroutines.launch
 @OptIn(ExperimentalMaterial3Api::class)
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
 @Composable
-fun PlayerStatsDialog(
+fun PlaybackInfoDialog(
     media3Player: Media3Player?,
     onDismiss: () -> Unit
 ) {
     val context = LocalContext.current
     val resources = androidx.compose.ui.platform.LocalResources.current
-    var stats by remember { mutableStateOf<PlayerStats?>(null) }
+    var playbackInfo by remember { mutableStateOf<PlaybackInfo?>(null) }
     var lastCpuTime by remember { mutableLongStateOf(0L) }
     var lastCheckTime by remember { mutableLongStateOf(0L) }
     
@@ -80,7 +80,7 @@ fun PlayerStatsDialog(
                         0
                     }
                     
-                    stats = PlayerStats(
+                    playbackInfo = PlaybackInfo(
                         droppedFrames = player.videoDecoderCounters?.droppedBufferCount ?: 0,
                         totalFrames = player.videoDecoderCounters?.renderedOutputBufferCount ?: 0,
                         currentRes = "${videoFormat?.width ?: 0}x${videoFormat?.height ?: 0}@${videoFormat?.frameRate?.toInt() ?: 0}",
@@ -104,18 +104,18 @@ fun PlayerStatsDialog(
     
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(stringResource(R.string.player_stats)) },
+        title = { Text(stringResource(R.string.playback_info)) },
         text = {
             Column(modifier = Modifier.fillMaxWidth()) {
-                stats?.let { s ->
-                    StatsRow(stringResource(R.string.state), s.playbackState)
-                    StatsRow(stringResource(R.string.resolution), s.currentRes)
-                    StatsRow(stringResource(R.string.frames), "${s.droppedFrames} / ${s.totalFrames}")
-                    StatsRow(stringResource(R.string.video_codec), s.videoCodec)
-                    StatsRow(stringResource(R.string.audio_codec), s.audioCodec)
-                    StatsRow(stringResource(R.string.decoder), if (s.isHardwareDecoder) stringResource(R.string.decoder_hardware) else stringResource(R.string.decoder_software))
-                    StatsRow(stringResource(R.string.buffer_health), "%.2f s (%.1f%%)".format(s.bufferHealth, s.bufferPercentage))
-                    StatsRow(stringResource(R.string.cpu_usage), "${s.cpuUsage}%")
+                playbackInfo?.let { info ->
+                    PlaybackInfoRow(stringResource(R.string.state), info.playbackState)
+                    PlaybackInfoRow(stringResource(R.string.resolution), info.currentRes)
+                    PlaybackInfoRow(stringResource(R.string.frames), "${info.droppedFrames} / ${info.totalFrames}")
+                    PlaybackInfoRow(stringResource(R.string.video_codec), info.videoCodec)
+                    PlaybackInfoRow(stringResource(R.string.audio_codec), info.audioCodec)
+                    PlaybackInfoRow(stringResource(R.string.decoder), if (info.isHardwareDecoder) stringResource(R.string.decoder_hardware) else stringResource(R.string.decoder_software))
+                    PlaybackInfoRow(stringResource(R.string.buffer_health), "%.2f s (%.1f%%)".format(info.bufferHealth, info.bufferPercentage))
+                    PlaybackInfoRow(stringResource(R.string.cpu_usage), "${info.cpuUsage}%")
                 } ?: Text(stringResource(R.string.loading))
             }
         },
@@ -126,19 +126,19 @@ fun PlayerStatsDialog(
         },
         dismissButton = {
             TextButton(onClick = {
-                stats?.let { s ->
-                    val statsText = buildString {
-                        appendLine("${resources.getString(R.string.state)}: ${s.playbackState}")
-                        appendLine("${resources.getString(R.string.resolution)}: ${s.currentRes}")
-                        appendLine("${resources.getString(R.string.frames)}: ${s.droppedFrames} / ${s.totalFrames}")
-                        appendLine("${resources.getString(R.string.video_codec)}: ${s.videoCodec}")
-                        appendLine("${resources.getString(R.string.audio_codec)}: ${s.audioCodec}")
-                        appendLine("${resources.getString(R.string.decoder)}: ${if (s.isHardwareDecoder) resources.getString(R.string.decoder_hardware) else resources.getString(R.string.decoder_software)}")
-                        appendLine("${resources.getString(R.string.buffer_health)}: ${"%.2f s (%.1f%%)".format(s.bufferHealth, s.bufferPercentage)}")
-                        appendLine("${resources.getString(R.string.cpu_usage)}: ${s.cpuUsage}%")
+                playbackInfo?.let { info ->
+                    val infoText = buildString {
+                        appendLine("${resources.getString(R.string.state)}: ${info.playbackState}")
+                        appendLine("${resources.getString(R.string.resolution)}: ${info.currentRes}")
+                        appendLine("${resources.getString(R.string.frames)}: ${info.droppedFrames} / ${info.totalFrames}")
+                        appendLine("${resources.getString(R.string.video_codec)}: ${info.videoCodec}")
+                        appendLine("${resources.getString(R.string.audio_codec)}: ${info.audioCodec}")
+                        appendLine("${resources.getString(R.string.decoder)}: ${if (info.isHardwareDecoder) resources.getString(R.string.decoder_hardware) else resources.getString(R.string.decoder_software)}")
+                        appendLine("${resources.getString(R.string.buffer_health)}: ${"%.2f s (%.1f%%)".format(info.bufferHealth, info.bufferPercentage)}")
+                        appendLine("${resources.getString(R.string.cpu_usage)}: ${info.cpuUsage}%")
                     }
                     val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                    clipboard.setPrimaryClip(ClipData.newPlainText(resources.getString(R.string.clipboard_label), statsText))
+                    clipboard.setPrimaryClip(ClipData.newPlainText(resources.getString(R.string.clipboard_label), infoText))
                 }
             }) {
                 Text(stringResource(R.string.copy))
@@ -148,7 +148,7 @@ fun PlayerStatsDialog(
 }
 
 @Composable
-private fun StatsRow(label: String, value: String) {
+private fun PlaybackInfoRow(label: String, value: String) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -168,7 +168,7 @@ private fun StatsRow(label: String, value: String) {
     }
 }
 
-private data class PlayerStats(
+private data class PlaybackInfo(
     val droppedFrames: Int,
     val totalFrames: Int,
     val currentRes: String,

@@ -80,7 +80,7 @@
     <string name="data_management">Gerenciamento de dados</string>
     <string name="data_management_desc">Fazer backup e restaurar histórico</string>
     <string name="network">Rede</string>
-    <string name="network_desc">Proxy, estatísticas do reprodutor</string>
+    <string name="network_desc">Proxy, informações de reprodução</string>
     <string name="about">Sobre</string>
     <string name="about_desc">Informações do aplicativo e versão</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Acessar rede através de servidor proxy</string>
-    <string name="player_stats">Estatísticas do reprodutor</string>
-    <string name="player_stats_desc">Exibir botão de estatísticas do reprodutor na página de reprodução</string>
+    <string name="playback_info">Informações de reprodução</string>
+    <string name="playback_info_desc">Exibir botão de informações de reprodução na página de reprodução</string>
 
     <string name="project_homepage">Página inicial do projeto</string>
     <string name="project_homepage_desc">Ver código-fonte e informações do projeto</string>

@@ -79,7 +79,7 @@
     <string name="data_management">Pengurusan Data</string>
     <string name="data_management_desc">Sandarkan dan pulihkan sejarah</string>
     <string name="network">Rangkaian</string>
-    <string name="network_desc">Proksi, statistik pemain</string>
+    <string name="network_desc">Proksi, maklumat main balik</string>
     <string name="about">Perihal</string>
     <string name="about_desc">Info aplikasi dan versi</string>
     
@@ -147,8 +147,8 @@
 
     <string name="proxy">Proksi</string>
     <string name="proxy_desc">Akses rangkaian melalui pelayan proksi</string>
-    <string name="player_stats">Statistik Pemain</string>
-    <string name="player_stats_desc">Paparkan butang statistik pemain di halaman main balik</string>
+    <string name="playback_info">Maklumat Main Balik</string>
+    <string name="playback_info_desc">Paparkan butang maklumat main balik di halaman main balik</string>
 
     <string name="project_homepage">Laman Utama Projek</string>
     <string name="project_homepage_desc">Lihat kod sumber dan info projek</string>

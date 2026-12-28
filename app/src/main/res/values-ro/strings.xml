@@ -81,7 +81,7 @@
     <string name="data_management">Gestionare date</string>
     <string name="data_management_desc">Backup și restaurare istoric</string>
     <string name="network">Rețea</string>
-    <string name="network_desc">Proxy, statistici player</string>
+    <string name="network_desc">Proxy, informații redare</string>
     <string name="about">Despre</string>
     <string name="about_desc">Informații aplicație și versiune</string>
     
@@ -151,8 +151,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Acces la rețea prin server proxy</string>
-    <string name="player_stats">Statistici player</string>
-    <string name="player_stats_desc">Afișează buton statistici player pe pagina de redare</string>
+    <string name="playback_info">Informații redare</string>
+    <string name="playback_info_desc">Afișează buton informații redare pe pagina de redare</string>
 
     <string name="project_homepage">Pagina proiectului</string>
     <string name="project_homepage_desc">Vezi codul sursă și informații despre proiect</string>

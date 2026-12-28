@@ -82,7 +82,7 @@
     <string name="data_management">Data Management</string>
     <string name="data_management_desc">Backup and restore history</string>
     <string name="network">Network</string>
-    <string name="network_desc">Proxy, player stats</string>
+    <string name="network_desc">Proxy, playback info</string>
     <string name="about">About</string>
     <string name="about_desc">App info and version</string>
     
@@ -151,8 +151,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Access network through proxy server</string>
-    <string name="player_stats">Player Stats</string>
-    <string name="player_stats_desc">Display stats button on player page</string>
+    <string name="playback_info">Playback Info</string>
+    <string name="playback_info_desc">Display playback info button on player page</string>
 
     <string name="project_homepage">Project Homepage</string>
     <string name="project_homepage_desc">View source code and project info</string>

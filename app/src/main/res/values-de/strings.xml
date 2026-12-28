@@ -80,7 +80,7 @@
     <string name="data_management">Datenverwaltung</string>
     <string name="data_management_desc">Verlauf sichern und wiederherstellen</string>
     <string name="network">Netzwerk</string>
-    <string name="network_desc">Proxy, Player-Statistiken</string>
+    <string name="network_desc">Proxy, Wiedergabeinfo</string>
     <string name="about">Über</string>
     <string name="about_desc">App-Infos und Version</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Netzwerkzugriff über Proxy-Server</string>
-    <string name="player_stats">Player-Statistiken</string>
-    <string name="player_stats_desc">Statistik-Button auf Player-Seite anzeigen</string>
+    <string name="playback_info">Wiedergabeinfo</string>
+    <string name="playback_info_desc">Wiedergabeinfo-Button auf Player-Seite anzeigen</string>
 
     <string name="project_homepage">Projekt-Homepage</string>
     <string name="project_homepage_desc">Quellcode und Projektinfos ansehen</string>

@@ -79,7 +79,7 @@
     <string name="data_management">数据管理</string>
     <string name="data_management_desc">备份和恢复历史记录</string>
     <string name="network">网络</string>
-    <string name="network_desc">代理、播放统计</string>
+    <string name="network_desc">代理、播放信息</string>
     <string name="about">关于</string>
     <string name="about_desc">应用信息和版本</string>
     
@@ -104,7 +104,7 @@
     <string name="keep_screen_on_desc">播放时防止屏幕自动关闭</string>
 
     <string name="display">显示</string>
-    <string name="decoder">解码</string>
+    <string name="decoder">解码器</string>
     <string name="aspect_ratio">画面比例</string>
     <string name="aspect_ratio_fill">填充</string>
     <string name="aspect_ratio_original">原始</string>
@@ -147,8 +147,8 @@
 
     <string name="proxy">代理</string>
     <string name="proxy_desc">通过代理服务器访问网络</string>
-    <string name="player_stats">播放统计</string>
-    <string name="player_stats_desc">在播放页显示播放统计按钮</string>
+    <string name="playback_info">播放信息</string>
+    <string name="playback_info_desc">在播放页显示播放信息按钮</string>
 
     <string name="project_homepage">项目主页</string>
     <string name="project_homepage_desc">查看源代码和项目信息</string>

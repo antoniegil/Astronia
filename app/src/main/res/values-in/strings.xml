@@ -79,7 +79,7 @@
     <string name="data_management">Manajemen Data</string>
     <string name="data_management_desc">Cadangkan dan pulihkan riwayat</string>
     <string name="network">Jaringan</string>
-    <string name="network_desc">Proksi, statistik pemutar</string>
+    <string name="network_desc">Proksi, info pemutaran</string>
     <string name="about">Tentang</string>
     <string name="about_desc">Info aplikasi dan versi</string>
     
@@ -147,8 +147,8 @@
 
     <string name="proxy">Proksi</string>
     <string name="proxy_desc">Akses jaringan melalui server proksi</string>
-    <string name="player_stats">Statistik Pemutar</string>
-    <string name="player_stats_desc">Tampilkan tombol statistik di halaman pemutar</string>
+    <string name="playback_info">Info Pemutaran</string>
+    <string name="playback_info_desc">Tampilkan tombol info pemutaran di halaman pemutar</string>
 
     <string name="project_homepage">Halaman Proyek</string>
     <string name="project_homepage_desc">Lihat kode sumber dan info proyek</string>

@@ -82,7 +82,7 @@
     <string name="data_management">Управление данными</string>
     <string name="data_management_desc">Резервное копирование и восстановление</string>
     <string name="network">Сеть</string>
-    <string name="network_desc">Прокси, статистика плеера</string>
+    <string name="network_desc">Прокси, информация о воспроизведении</string>
     <string name="about">О приложении</string>
     <string name="about_desc">Информация о приложении и версия</string>
     
@@ -154,8 +154,8 @@
 
     <string name="proxy">Прокси</string>
     <string name="proxy_desc">Доступ к сети через прокси-сервер</string>
-    <string name="player_stats">Статистика плеера</string>
-    <string name="player_stats_desc">Отображать кнопку статистики на странице плеера</string>
+    <string name="playback_info">Информация о воспроизведении</string>
+    <string name="playback_info_desc">Отображать кнопку информации о воспроизведении на странице плеера</string>
 
     <string name="project_homepage">Домашняя страница проекта</string>
     <string name="project_homepage_desc">Исходный код и информация о проекте</string>

@@ -88,8 +88,8 @@ object SettingsManager {
     fun getProxyPort(context: Context): Int = getInstance(context).getProxyPort()
     fun setProxyPort(context: Context, value: Int) = getInstance(context).setProxyPort(value)
 
-    fun getShowPlayerStats(context: Context): Boolean = getInstance(context).getShowPlayerStats()
-    fun setShowPlayerStats(context: Context, value: Boolean) = getInstance(context).setShowPlayerStats(value)
+    fun getShowPlaybackInfo(context: Context): Boolean = getInstance(context).getShowPlaybackInfo()
+    fun setShowPlaybackInfo(context: Context, value: Boolean) = getInstance(context).setShowPlaybackInfo(value)
     
     fun getKeepScreenOn(context: Context): Boolean = getInstance(context).getKeepScreenOn()
     fun setKeepScreenOn(context: Context, value: Boolean) = getInstance(context).setKeepScreenOn(value)
@@ -243,8 +243,8 @@ internal class PreferenceManagerImpl(context: Context) {
     fun getProxyPort(): Int = getInt(KEY_PROXY_PORT, 8080)
     fun setProxyPort(value: Int) = putInt(KEY_PROXY_PORT, value)
 
-    fun getShowPlayerStats(): Boolean = getBoolean(KEY_SHOW_PLAYER_STATS, false)
-    fun setShowPlayerStats(value: Boolean) = putBoolean(KEY_SHOW_PLAYER_STATS, value)
+    fun getShowPlaybackInfo(): Boolean = getBoolean(KEY_SHOW_PLAYBACK_INFO, false)
+    fun setShowPlaybackInfo(value: Boolean) = putBoolean(KEY_SHOW_PLAYBACK_INFO, value)
     
     fun getKeepScreenOn(): Boolean = getBoolean(KEY_KEEP_SCREEN_ON, true)
     fun setKeepScreenOn(value: Boolean) = putBoolean(KEY_KEEP_SCREEN_ON, value)
@@ -337,7 +337,7 @@ internal class PreferenceManagerImpl(context: Context) {
         private const val KEY_PROXY_ENABLED = "proxy_enabled"
         private const val KEY_PROXY_HOST = "proxy_host"
         private const val KEY_PROXY_PORT = "proxy_port"
-        private const val KEY_SHOW_PLAYER_STATS = "show_player_stats"
+        private const val KEY_SHOW_PLAYBACK_INFO = "show_playback_info"
         private const val KEY_KEEP_SCREEN_ON = "keep_screen_on"
         private const val KEY_PENDING_NAVIGATION = "pending_navigation"
         private const val KEY_AUTO_CHECK_UPDATE = "auto_check_update"

@@ -79,7 +79,7 @@
     <string name="data_management">Quản lý dữ liệu</string>
     <string name="data_management_desc">Sao lưu và khôi phục lịch sử</string>
     <string name="network">Mạng</string>
-    <string name="network_desc">Proxy, thống kê trình phát</string>
+    <string name="network_desc">Proxy, thông tin phát</string>
     <string name="about">Giới thiệu</string>
     <string name="about_desc">Thông tin ứng dụng và phiên bản</string>
     
@@ -147,8 +147,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Truy cập mạng thông qua máy chủ proxy</string>
-    <string name="player_stats">Thống kê trình phát</string>
-    <string name="player_stats_desc">Hiển thị nút thống kê trên trang trình phát</string>
+    <string name="playback_info">Thông tin phát</string>
+    <string name="playback_info_desc">Hiển thị nút thông tin phát trên trang trình phát</string>
 
     <string name="project_homepage">Trang chủ dự án</string>
     <string name="project_homepage_desc">Xem mã nguồn và thông tin dự án</string>

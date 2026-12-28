@@ -82,7 +82,7 @@
     <string name="data_management">Zarządzanie danymi</string>
     <string name="data_management_desc">Tworzenie kopii zapasowej i przywracanie historii</string>
     <string name="network">Sieć</string>
-    <string name="network_desc">Proxy, statystyki odtwarzacza</string>
+    <string name="network_desc">Proxy, informacje o odtwarzaniu</string>
     <string name="about">Informacje</string>
     <string name="about_desc">Informacje o aplikacji i wersja</string>
     
@@ -153,8 +153,8 @@
 
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Dostęp do sieci przez serwer proxy</string>
-    <string name="player_stats">Statystyki odtwarzacza</string>
-    <string name="player_stats_desc">Wyświetl przycisk statystyk odtwarzacza na stronie odtwarzania</string>
+    <string name="playback_info">Informacje o odtwarzaniu</string>
+    <string name="playback_info_desc">Wyświetl przycisk informacji o odtwarzaniu na stronie odtwarzania</string>
 
     <string name="project_homepage">Strona główna projektu</string>
     <string name="project_homepage_desc">Zobacz kod źródłowy i informacje o projekcie</string>

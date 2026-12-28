@@ -80,7 +80,7 @@
     <string name="data_management">डेटा प्रबंधन</string>
     <string name="data_management_desc">बैकअप लें और इतिहास रीस्टोर करें</string>
     <string name="network">नेटवर्क</string>
-    <string name="network_desc">प्रॉक्सी, प्लेयर आँकड़े</string>
+    <string name="network_desc">प्रॉक्सी, प्लेबैक जानकारी</string>
     <string name="about">के बारे में</string>
     <string name="about_desc">ऐप जानकारी और वर्ज़न</string>
     
@@ -149,8 +149,8 @@
 
     <string name="proxy">प्रॉक्सी</string>
     <string name="proxy_desc">प्रॉक्सी सर्वर के माध्यम से नेटवर्क एक्सेस करें</string>
-    <string name="player_stats">प्लेयर आँकड़े</string>
-    <string name="player_stats_desc">प्लेयर पेज पर आंकड़े बटन दिखाएं</string>
+    <string name="playback_info">प्लेबैक जानकारी</string>
+    <string name="playback_info_desc">प्लेयर पेज पर प्लेबैक जानकारी बटन दिखाएं</string>
 
     <string name="project_homepage">प्रोजेक्ट होमपेज</string>
     <string name="project_homepage_desc">सोर्स कोड और प्रोजेक्ट जानकारी देखें</string>
