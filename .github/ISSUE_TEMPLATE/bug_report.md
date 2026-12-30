@@ -10,7 +10,7 @@ assignees: ''
 
 **Decoder Type**: [Software/Hardware]
 
-**Player Stats**: [Open `Settings > Network > Player Stats` and click the Info icon of PlayerPage to copy the message]
+**Playback Info**: [Open `Settings > Network > Playback Info` and click the Info icon of PlayerPage to copy the message]
 
 **Description**:
 
