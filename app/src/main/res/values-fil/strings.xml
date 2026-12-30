@@ -5,10 +5,11 @@
     <string name="clear">Burahin</string>
     <string name="open">Buksan</string>
     <string name="close">Isara</string>
+    <string name="on">Naka-on</string>
     <string name="off">Naka-off</string>
     <string name="back">Bumalik</string>
     <string name="cancel">Kanselahin</string>
-    <string name="undo">Ibalik</string>
+    <string name="undo">I-undo</string>
     <string name="all">Lahat</string>
     <string name="edit">I-edit</string>
     <string name="save">I-save</string>
@@ -22,7 +23,7 @@
     <string name="idle">Walang ginagawa</string>
     <string name="playing">Nagpe-play</string>
     <string name="loading">Naglo-load</string>
-    <string name="buffering">Nag-bu-buffer</string>
+    <string name="buffering">Nagba-buffer</string>
     <string name="paused">Naka-pause</string>
     <string name="ended">Natapos na</string>
     <string name="unknown">Hindi alam</string>
@@ -72,9 +73,9 @@
     
     <string name="settings">Mga setting</string>
     <string name="player">Player</string>
-    <string name="player_desc">Auto-play, background, PiP</string>
-    <string name="video">Video</string>
-    <string name="video_desc">Aspect ratio, decoder</string>
+    <string name="player_desc">Kusang pag-play, background, PiP</string>
+    <string name="video">Bidyo</string>
+    <string name="video_desc">Aspect ratio, dekoder</string>
     <string name="appearance">Hitsura</string>
     <string name="appearance_desc">Theme, kulay, wika</string>
     <string name="data_management">Pamamahala ng data</string>
@@ -84,7 +85,7 @@
     <string name="about">Tungkol</string>
     <string name="about_desc">Impormasyon ng app at bersyon</string>
     
-    <string name="playback_behavior">Pag-uugali ng playback</string>
+    <string name="playback_behavior">Playback</string>
     <string name="controls">Mga kontrol</string>
     <string name="interface_control">Kontrol ng interface</string>
     <string name="auto_play">Awtomatikong pag-play</string>
@@ -104,14 +105,14 @@
     <string name="keep_screen_on">Panatilihing nakabukas ang screen</string>
     <string name="keep_screen_on_desc">Panatilihing bukas ang screen</string>
 
-    <string name="display">Display</string>
-    <string name="decoder">Decoder</string>
+    <string name="display">Pagpapakita</string>
+    <string name="decoder">Dekoder</string>
     <string name="aspect_ratio">Aspect ratio</string>
     <string name="aspect_ratio_fill">Punuin</string>
     <string name="aspect_ratio_original">Orihinal</string>
     <string name="quality_preference">Kagustuhan sa kalidad</string>
     <string name="quality_preference_default">Default (Pinakamataas)</string>
-    <string name="quality_preference_saver">Data Saver</string>
+    <string name="quality_preference_saver">Pagtitipid ng data</string>
     <string name="mirror_flip">Mirror flip</string>
     <string name="mirror_flip_desc">I-flip nang pahalang ang video</string>
     <string name="decoder_hardware">Hardware</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">Gamitin ang kulay ng wallpaper bilang theme ng app</string>
     <string name="language">Wika</string>
     <string name="select_language">Pumili ng wika</string>
-    <string name="follow_system">Sundin ang system</string>
+    <string name="follow_system">Default ng system</string>
     <string name="system_settings">Mga setting ng system</string>
 
     <string name="logcat_desc">Mga log ng runtime ng application</string>
@@ -164,8 +165,8 @@
     <string name="check_for_updates_desc">Awtomatikong tingnan sa GitHub</string>
     <string name="enable_auto_check_update">Paganahin ang awtomatikong pagsuri ng update</string>
     <string name="update_channel">Channel ng update</string>
-    <string name="stable_channel">Stable</string>
-    <string name="pre_release_channel">Pre-release</string>
+    <string name="stable_channel">Matatag</string>
+    <string name="pre_release_channel">Paunang labas</string>
     <string name="check_for_updates">Suriin ang mga update</string>
     <string name="update_channel_desc">Pumili ng stable o pre-release</string>
     <string name="update">I-update</string>

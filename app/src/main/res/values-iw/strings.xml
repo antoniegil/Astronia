@@ -5,10 +5,11 @@
     <string name="clear">נקה</string>
     <string name="open">פתח</string>
     <string name="close">סגור</string>
+    <string name="on">מופעל</string>
     <string name="off">כבוי</string>
     <string name="back">חזור</string>
     <string name="cancel">ביטול</string>
-    <string name="undo">שחזר</string>
+    <string name="undo">בטל פעולה</string>
     <string name="all">הכל</string>
     <string name="edit">ערוך</string>
     <string name="save">שמור</string>
@@ -48,10 +49,10 @@
     <string name="program_list">רשימת תוכניות</string>
     
     <string name="resolution">רזולוציה</string>
-    <string name="frames">פריימים (נזרקו / סה״כ)</string>
+    <string name="frames">פריימים (הושמטו / סה״כ)</string>
     <string name="video_codec">קודק וידאו</string>
     <string name="audio_codec">קודק אודיו</string>
-    <string name="buffer_health">בריאות באפר</string>
+    <string name="buffer_health">מצב באפר</string>
     <string name="cpu_usage">שימוש ב-CPU</string>
 
     <string name="history">היסטוריה</string>
@@ -62,7 +63,7 @@
     <string name="select_all">בחר הכל</string>
     <plurals name="multiselect_item_count">
         <item quantity="one">נבחר פריט אחד</item>
-        <item quantity="two">נבחרו %1$d פריטים</item>
+        <item quantity="two">נבחרו שני פריטים</item>
         <item quantity="other">נבחרו %1$d פריטים</item>
     </plurals>
     <string name="edit_channels">ערוך ערוצים</string>
@@ -85,7 +86,7 @@
     <string name="about">אודות</string>
     <string name="about_desc">מידע על האפליקציה וגרסה</string>
     
-    <string name="playback_behavior">התנהגות השמעה</string>
+    <string name="playback_behavior">ניגון</string>
     <string name="controls">בקרות</string>
     <string name="interface_control">בקרת ממשק</string>
     <string name="auto_play">השמעה אוטומטית</string>
@@ -125,7 +126,7 @@
     <string name="dynamic_color_desc">השתמש בצבע הטפט כערכת נושא של האפליקציה</string>
     <string name="language">שפה</string>
     <string name="select_language">בחר שפה</string>
-    <string name="follow_system">עקוב אחר המערכת</string>
+    <string name="follow_system">ברירת מחדל של המערכת</string>
     <string name="system_settings">הגדרות מערכת</string>
 
     <string name="logcat_desc">יומני זמן ריצה של האפליקציה</string>
@@ -158,7 +159,7 @@
     <string name="project_homepage_desc">הצג קוד מקור ומידע על הפרויקט</string>
     <string name="version_release">שחרור גרסה</string>
     <string name="version_release_desc">הצג גרסה אחרונה ויומן שינויים</string>
-    <string name="issue_feedback">בעיות GitHub</string>
+    <string name="issue_feedback">דיווחי GitHub</string>
     <string name="issue_feedback_desc">דווח על באג או הצע שיפור</string>
     <string name="sponsor">חסות</string>
     <string name="sponsor_desc">תמוך דרך GitHub Sponsors</string>

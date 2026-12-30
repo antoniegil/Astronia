@@ -5,6 +5,7 @@
     <string name="clear">クリア</string>
     <string name="open">開く</string>
     <string name="close">閉じる</string>
+    <string name="on">オン</string>
     <string name="off">オフ</string>
     <string name="back">戻る</string>
     <string name="cancel">キャンセル</string>
@@ -70,7 +71,7 @@
     <string name="no_history_to_save">保存する履歴がありません</string>
     
     <string name="settings">設定</string>
-    <string name="player">再生</string>
+    <string name="player">プレーヤー</string>
     <string name="player_desc">自動再生、バックグラウンド再生、ピクチャーインピクチャー</string>
     <string name="video">動画</string>
     <string name="video_desc">アスペクト比、デコーダ</string>
@@ -83,7 +84,7 @@
     <string name="about">アプリについて</string>
     <string name="about_desc">アプリ情報とバージョン</string>
     
-    <string name="playback_behavior">再生動作</string>
+    <string name="playback_behavior">再生</string>
     <string name="controls">コントロール</string>
     <string name="interface_control">インターフェース制御</string>
     <string name="auto_play">自動再生</string>
@@ -106,7 +107,7 @@
     <string name="display">表示</string>
     <string name="decoder">デコーダ</string>
     <string name="aspect_ratio">アスペクト比</string>
-    <string name="aspect_ratio_fill">フィル</string>
+    <string name="aspect_ratio_fill">画面に合わせる</string>
     <string name="aspect_ratio_original">オリジナル</string>
     <string name="quality_preference">品質設定</string>
     <string name="quality_preference_default">デフォルト（最高）</string>
@@ -159,13 +160,13 @@
     <string name="sponsor">スポンサー</string>
     <string name="sponsor_desc">GitHubスポンサーを通じてこのアプリをサポート</string>
     <string name="auto_check_update">自動更新チェック</string>
-    <string name="check_for_updates_desc">GitHubから提供される更新を自動的にチェック</string>
+    <string name="check_for_updates_desc">GitHubの更新を自動でチェック</string>
     <string name="enable_auto_check_update">自動更新チェックを有効にする</string>
     <string name="update_channel">更新チャンネル</string>
     <string name="stable_channel">安定版</string>
     <string name="pre_release_channel">プレビュー</string>
     <string name="check_for_updates">更新をチェック</string>
-    <string name="update_channel_desc">安定版または最新機能を含むプレリリース版を選択</string>
+    <string name="update_channel_desc">安定版または最新機能を含むプレビュー版を選択</string>
     <string name="update">更新</string>
     <string name="already_latest_version">すでに最新バージョンです</string>
     <string name="check_update_failed">更新チェック失敗</string>

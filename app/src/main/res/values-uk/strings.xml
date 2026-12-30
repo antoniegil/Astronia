@@ -5,10 +5,11 @@
     <string name="clear">Очистити</string>
     <string name="open">Відкрити</string>
     <string name="close">Закрити</string>
+    <string name="on">Увімкнено</string>
     <string name="off">Вимкнено</string>
     <string name="back">Назад</string>
     <string name="cancel">Скасувати</string>
-    <string name="undo">Скасувати</string>
+    <string name="undo">Повернути</string>
     <string name="all">Усі</string>
     <string name="edit">Редагувати</string>
     <string name="save">Зберегти</string>
@@ -35,7 +36,7 @@
     <string name="local_import">Локальний імпорт</string>
     <string name="last_played">Останнє відтворення</string>
 
-    <string name="loading_channels">Завантаження списку каналів</string>
+    <string name="loading_channels">Завантаження списку каналів…</string>
     <string name="single_stream">Це одиночний потік, список каналів відсутній</string>
     <string name="local_video">Локальне відео</string>
     <string name="unknown_video">Невідоме відео</string>
@@ -49,8 +50,8 @@
 
     <string name="resolution">Роздільна здатність</string>
     <string name="frames">Кадри (Втрачено / Всього)</string>
-    <string name="video_codec">Відео кодек</string>
-    <string name="audio_codec">Аудіо кодек</string>
+    <string name="video_codec">Відеокодек</string>
+    <string name="audio_codec">Аудіокодек</string>
     <string name="buffer_health">Стан буфера</string>
     <string name="cpu_usage">Завантаження ЦП</string>
 
@@ -86,7 +87,7 @@
     <string name="about">Про додаток</string>
     <string name="about_desc">Інформація про додаток та версія</string>
     
-    <string name="playback_behavior">Поведінка відтворення</string>
+    <string name="playback_behavior">Відтворення</string>
     <string name="controls">Керування</string>
     <string name="interface_control">Керування інтерфейсом</string>
     <string name="auto_play">Автоматичне відтворення</string>
@@ -126,7 +127,7 @@
     <string name="dynamic_color_desc">Використовувати кольори шпалер у темі додатка</string>
     <string name="language">Мова</string>
     <string name="select_language">Оберіть мову</string>
-    <string name="follow_system">Як у системі</string>
+    <string name="follow_system">За замовчуванням системи</string>
     <string name="system_settings">Системні налаштування</string>
 
     <string name="logcat_desc">Журнали виконання додатка</string>
@@ -176,7 +177,7 @@
     <string name="already_latest_version">Вже встановлено останню версію</string>
     <string name="check_update_failed">Не вдалося перевірити оновлення</string>
     
-    <string name="open_source_licenses_title">Ліцензії Open Source</string>
+    <string name="open_source_licenses_title">Ліцензії відкритого ПЗ</string>
     <string name="open_source_licenses_desc_about">Переглянути інформацію про ліцензії відкритого ПЗ</string>
     <string name="package_name">Ім\'я пакета</string>
     <string name="debug_build">Збірка Debug</string>

@@ -5,6 +5,7 @@
     <string name="clear">Effacer</string>
     <string name="open">Ouvrir</string>
     <string name="close">Fermer</string>
+    <string name="on">Activé</string>
     <string name="off">Désactivé</string>
     <string name="back">Retour</string>
     <string name="cancel">Annuler</string>
@@ -84,7 +85,7 @@
     <string name="about">À propos</string>
     <string name="about_desc">Infos sur l\'appli et version</string>
     
-    <string name="playback_behavior">Comportement de lecture</string>
+    <string name="playback_behavior">Lecture</string>
     <string name="controls">Contrôles</string>
     <string name="interface_control">Contrôle de l\'interface</string>
     <string name="auto_play">Lecture automatique</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">Utiliser les couleurs du fond d\'écran</string>
     <string name="language">Langue</string>
     <string name="select_language">Choisir la langue</string>
-    <string name="follow_system">Suivre le système</string>
+    <string name="follow_system">Par défaut du système</string>
     <string name="system_settings">Paramètres système</string>
 
     <string name="logcat_desc">Journaux d\'exécution de l\'application</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">Voir le code source et les infos</string>
     <string name="version_release">Dernière version</string>
     <string name="version_release_desc">Voir la dernière version et les changements</string>
-    <string name="issue_feedback">Signalements Github</string>
+    <string name="issue_feedback">Signalements GitHub</string>
     <string name="issue_feedback_desc">Signaler des bugs ou suggestions</string>
     <string name="sponsor">Sponsoriser</string>
     <string name="sponsor_desc">Soutenir via GitHub Sponsors</string>

@@ -3,12 +3,13 @@
     <string name="copy">複製</string>
     <string name="paste">貼上</string>
     <string name="clear">清除</string>
-    <string name="open">開啟</string>
+    <string name="open">打開</string>
     <string name="close">關閉</string>
+    <string name="on">開啟</string>
     <string name="off">關閉</string>
     <string name="back">返回</string>
     <string name="cancel">取消</string>
-    <string name="undo">復原</string>
+    <string name="undo">撤銷</string>
     <string name="all">全部</string>
     <string name="edit">編輯</string>
     <string name="save">儲存</string>
@@ -65,25 +66,25 @@
     </plurals>
     <string name="edit_channels">編輯頻道</string>
     <string name="unsaved_changes">未儲存嘅更改</string>
-    <string name="save_changes_prompt">你有未儲存嘅更改，需要儲存？</string>
+    <string name="save_changes_prompt">你有未儲存嘅更改，係咪要儲存？</string>
     <string name="save_success">儲存成功</string>
     <string name="no_history_to_save">冇紀錄可以儲存</string>
     
     <string name="settings">設定</string>
-    <string name="player">播放</string>
+    <string name="player">播放器</string>
     <string name="player_desc">自動播放、背景播放、子母畫面</string>
     <string name="video">影片</string>
     <string name="video_desc">畫面比例、解碼器</string>
     <string name="appearance">介面</string>
     <string name="appearance_desc">主題、顏色、語言</string>
     <string name="data_management">數據管理</string>
-    <string name="data_management_desc">備份同恢復播放紀錄</string>
+    <string name="data_management_desc">備份同還原播放紀錄</string>
     <string name="network">網絡</string>
     <string name="network_desc">代理、播放資訊</string>
     <string name="about">關於</string>
     <string name="about_desc">應用程式資訊同版本</string>
     
-    <string name="playback_behavior">播放行為</string>
+    <string name="playback_behavior">播放</string>
     <string name="controls">控制欄</string>
     <string name="interface_control">介面控制</string>
     <string name="auto_play">自動播放</string>
@@ -93,15 +94,15 @@
     <string name="auto_hide_controls">自動隱藏控制欄</string>
     <string name="auto_hide_controls_desc">播放時自動收埋控制欄</string>
     <string name="pip">子母畫面</string>
-    <string name="pip_desc">允許子母畫面模式</string>
-    <string name="pip_unsupported">需要 Android 8.0 或更高版本</string>
+    <string name="pip_desc">容許子母畫面模式</string>
+    <string name="pip_unsupported">需要 Android 8.0 或以上版本</string>
     <string name="background_play">背景播放</string>
-    <string name="background_play_desc">允許喺背景繼續播放</string>
-    <string name="background_play_battery_hint">需要電池最佳化豁免權限</string>
-    <string name="battery_configuration">電池配置</string>
-    <string name="battery_configuration_desc">授予電池最佳化豁免，等背景播放更穩定</string>
-    <string name="keep_screen_on">螢幕常亮</string>
-    <string name="keep_screen_on_desc">播放時防止螢幕自動熄滅</string>
+    <string name="background_play_desc">容許喺背景繼續播放</string>
+    <string name="background_play_battery_hint">需要豁免電池最佳化權限</string>
+    <string name="battery_configuration">電池設定</string>
+    <string name="battery_configuration_desc">豁免電池最佳化，令背景播放更穩定</string>
+    <string name="keep_screen_on">螢幕長亮</string>
+    <string name="keep_screen_on_desc">播放嗰陣防止螢幕自動熄滅</string>
 
     <string name="display">顯示</string>
     <string name="decoder">解碼器</string>
@@ -110,7 +111,7 @@
     <string name="aspect_ratio_original">原始</string>
     <string name="quality_preference">畫質偏好</string>
     <string name="quality_preference_default">預設（最高）</string>
-    <string name="quality_preference_saver">數據慳量</string>
+    <string name="quality_preference_saver">慳流量</string>
     <string name="mirror_flip">鏡像翻轉</string>
     <string name="mirror_flip_desc">水平翻轉影片畫面</string>
     <string name="decoder_hardware">硬解</string>
@@ -120,33 +121,33 @@
     <string name="additional_settings">附加設定</string>
     <string name="high_contrast">高對比深色主題</string>
     <string name="dynamic_color">動態配色</string>
-    <string name="dynamic_color_desc">根據牆紙顏色自動調整主題色</string>
+    <string name="dynamic_color_desc">用牆紙顏色做 App 主題色</string>
     <string name="language">語言</string>
     <string name="select_language">選擇語言</string>
     <string name="follow_system">跟隨系統</string>
     <string name="system_settings">系統設定</string>
 
-    <string name="logcat_desc">應用程式運行日誌</string>
-    <string name="logcat_subtitle">輕觸以啟動</string>
+    <string name="logcat_desc">App 運行日誌</string>
+    <string name="logcat_subtitle">撳呢度開始</string>
     <string name="recording">錄製緊…</string>
     <string name="stop_recording">停止錄製</string>
-    <string name="no_logs_available">暫無日誌</string>
-    <string name="export_history">匯出記錄</string>
-    <string name="export_history_desc">匯出歷史記錄到檔案進行備份</string>
+    <string name="no_logs_available">暫時冇日誌</string>
+    <string name="export_history">匯出紀錄</string>
+    <string name="export_history_desc">匯出播放紀錄到檔案做備份</string>
     <string name="export_success">匯出成功</string>
     <string name="export_success_at">匯出成功，儲存喺 %s</string>
     <string name="export_failed">匯出失敗</string>
-    <string name="no_history_to_export">冇記錄可以匯出</string>
-    <string name="restore_history">匯入記錄</string>
-    <string name="restore_history_desc">從備份檔案匯入歷史記錄</string>
+    <string name="no_history_to_export">冇紀錄可以匯出</string>
+    <string name="restore_history">匯入紀錄</string>
+    <string name="restore_history_desc">由備份檔案匯入播放紀錄</string>
     <plurals name="restore_success">
-        <item quantity="other">成功恢復 %d 條紀錄</item>
+        <item quantity="other">成功還原 %d 條紀錄</item>
     </plurals>
-    <string name="restore_failed">恢復失敗</string>
+    <string name="restore_failed">還原失敗</string>
     <string name="item_deleted">已刪除紀錄</string>
 
     <string name="proxy">代理</string>
-    <string name="proxy_desc">經代理伺服器存取網路</string>
+    <string name="proxy_desc">經代理伺服器連接網絡</string>
     <string name="playback_info">播放資訊</string>
     <string name="playback_info_desc">喺播放頁顯示播放資訊按鈕</string>
 
@@ -160,21 +161,21 @@
     <string name="sponsor_desc">喺 GitHub 上贊助嚟支援呢個 App</string>
     <string name="auto_check_update">自動檢查更新</string>
     <string name="check_for_updates_desc">自動檢查 GitHub 嘅更新</string>
-    <string name="enable_auto_check_update">啟用自動檢查更新</string>
+    <string name="enable_auto_check_update">開啟自動檢查更新</string>
     <string name="update_channel">更新頻道</string>
     <string name="stable_channel">穩定</string>
     <string name="pre_release_channel">預覽</string>
     <string name="check_for_updates">檢查更新</string>
-    <string name="update_channel_desc">選擇穩定版或有最新功能嘅預佈版本</string>
+    <string name="update_channel_desc">揀穩定版或者有最新功能嘅預覽版本</string>
     <string name="update">更新</string>
     <string name="already_latest_version">已經係最新版本</string>
     <string name="check_update_failed">檢查更新失敗</string>
     
     <string name="open_source_licenses_title">開源授權</string>
     <string name="open_source_licenses_desc_about">睇開源授權資訊</string>
-    <string name="package_name">套件名稱 (Package Name)</string>
-    <string name="debug_build">Debug 測試版</string>
-    <string name="release_build">Release 正式版</string>
+    <string name="package_name">套件名稱</string>
+    <string name="debug_build">除錯測試版</string>
+    <string name="release_build">正式發佈版</string>
     <string name="unknown_version">未知版本</string>
     <string name="build_type">構建類型</string>
     <string name="version">版本</string>

@@ -5,6 +5,7 @@
     <string name="clear">साफ करें</string>
     <string name="open">खोलें</string>
     <string name="close">बंद करें</string>
+    <string name="on">चालू</string>
     <string name="off">बंद</string>
     <string name="back">पीछे</string>
     <string name="cancel">रद्द करें</string>
@@ -12,14 +13,14 @@
     <string name="all">सभी</string>
     <string name="edit">संपादित करें</string>
     <string name="save">सहेजें</string>
-    <string name="export">एक्सपोर्ट</string>
-    <string name="imports">इम्पोर्ट</string>
+    <string name="export">निर्यात</string>
+    <string name="imports">आयात</string>
 
     <string name="clipboard_label">टेक्स्ट</string>
 
     <string name="state">स्थिति</string>
     <string name="play">चलाएं</string>
-    <string name="idle">आइडल</string>
+    <string name="idle">निष्क्रिय</string>
     <string name="playing">चल रहा है</string>
     <string name="loading">लोड हो रहा है</string>
     <string name="buffering">बफ़र हो रहा है</string>
@@ -51,12 +52,12 @@
     <string name="frames">फ्रेम्स (ड्रॉप / कुल)</string>
     <string name="video_codec">वीडियो कोडेक</string>
     <string name="audio_codec">ऑडियो कोडेक</string>
-    <string name="buffer_health">बफ़र हेल्थ</string>
+    <string name="buffer_health">बफ़र स्थिति</string>
     <string name="cpu_usage">CPU उपयोग</string>
 
     <string name="history">इतिहास</string>
     <string name="delete_history_item">इतिहास आइटम हटाएं</string>
-    <string name="no_play_history">कोई प्ले इतिहास नहीं</string>
+    <string name="no_play_history">कोई प्लेबैक इतिहास नहीं</string>
     <string name="search">खोजें</string>
     <string name="search_history">इतिहास खोजें</string>
     <string name="select_all">सभी चुनें</string>
@@ -84,7 +85,7 @@
     <string name="about">के बारे में</string>
     <string name="about_desc">ऐप जानकारी और वर्ज़न</string>
     
-    <string name="playback_behavior">प्लेबैक व्यवहार</string>
+    <string name="playback_behavior">प्लेबैक</string>
     <string name="controls">नियंत्रण</string>
     <string name="interface_control">इंटरफेस नियंत्रण</string>
     <string name="auto_play">ऑटो प्ले</string>
@@ -107,12 +108,12 @@
     <string name="display">डिस्प्ले</string>
     <string name="decoder">डिकोडर</string>
     <string name="aspect_ratio">एस्पेक्ट रेशियो</string>
-    <string name="aspect_ratio_fill">भरें (Fill)</string>
-    <string name="aspect_ratio_original">मूल (Original)</string>
+    <string name="aspect_ratio_fill">भरें</string>
+    <string name="aspect_ratio_original">मूल</string>
     <string name="quality_preference">गुणवत्ता प्राथमिकता</string>
     <string name="quality_preference_default">डिफ़ॉल्ट (उच्चतम)</string>
     <string name="quality_preference_saver">डेटा सेवर</string>
-    <string name="mirror_flip">मिरर फ्लिप</string>
+    <string name="mirror_flip">मिरर मोड</string>
     <string name="mirror_flip_desc">वीडियो को क्षैतिज रूप से पलटें</string>
     <string name="decoder_hardware">हार्डवेयर</string>
     <string name="decoder_software">सॉफ्टवेयर</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">ऐप थीम के रूप में वॉलपेपर रंगों का उपयोग करें</string>
     <string name="language">भाषा</string>
     <string name="select_language">भाषा चुनें</string>
-    <string name="follow_system">सिस्टम के अनुसार</string>
+    <string name="follow_system">सिस्टम डिफ़ॉल्ट</string>
     <string name="system_settings">सिस्टम सेटिंग्स</string>
 
     <string name="logcat_desc">एप्लिकेशन रनटाइम लॉग</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">सोर्स कोड और प्रोजेक्ट जानकारी देखें</string>
     <string name="version_release">वर्ज़न रिलीज़</string>
     <string name="version_release_desc">नवीनतम वर्ज़न और चेंजलॉग देखें</string>
-    <string name="issue_feedback">Github इश्यूज</string>
+    <string name="issue_feedback">GitHub मुद्दे</string>
     <string name="issue_feedback_desc">बग रिपोर्ट करें या सुझाव दें</string>
     <string name="sponsor">प्रायोजक (Sponsor)</string>
     <string name="sponsor_desc">GitHub Sponsors से सहायता करें</string>

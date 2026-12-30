@@ -5,6 +5,7 @@
     <string name="clear">Wyczyść</string>
     <string name="open">Otwórz</string>
     <string name="close">Zamknij</string>
+    <string name="on">Włączone</string>
     <string name="off">Wyłączone</string>
     <string name="back">Wstecz</string>
     <string name="cancel">Anuluj</string>
@@ -86,7 +87,7 @@
     <string name="about">Informacje</string>
     <string name="about_desc">Informacje o aplikacji i wersja</string>
     
-    <string name="playback_behavior">Zachowanie odtwarzania</string>
+    <string name="playback_behavior">Odtwarzanie</string>
     <string name="controls">Sterowanie</string>
     <string name="interface_control">Sterowanie interfejsem</string>
     <string name="auto_play">Automatyczne odtwarzanie</string>
@@ -126,7 +127,7 @@
     <string name="dynamic_color_desc">Użyj koloru tapety jako motywu aplikacji</string>
     <string name="language">Język</string>
     <string name="select_language">Wybierz język</string>
-    <string name="follow_system">Podążaj za systemem</string>
+    <string name="follow_system">Domyślne systemu</string>
     <string name="system_settings">Ustawienia systemowe</string>
 
     <string name="logcat_desc">Logi runtime aplikacji</string>
@@ -143,10 +144,10 @@
     <string name="restore_history">Importuj historię</string>
     <string name="restore_history_desc">Importuj historię z pliku kopii zapasowej</string>
     <plurals name="restore_success">
-        <item quantity="one">Pomyślnie przywrócono %d historię</item>
-        <item quantity="few">Pomyślnie przywrócono %d historie</item>
-        <item quantity="many">Pomyślnie przywrócono %d historii</item>
-        <item quantity="other">Pomyślnie przywrócono %d historii</item>
+        <item quantity="one">Pomyślnie przywrócono %d element historii</item>
+        <item quantity="few">Pomyślnie przywrócono %d elementy historii</item>
+        <item quantity="many">Pomyślnie przywrócono %d elementów historii</item>
+        <item quantity="other">Pomyślnie przywrócono %d elementów historii</item>
     </plurals>
     <string name="restore_failed">Przywracanie nie powiodło się</string>
     <string name="item_deleted">Usunięto</string>
@@ -160,7 +161,7 @@
     <string name="project_homepage_desc">Zobacz kod źródłowy i informacje o projekcie</string>
     <string name="version_release">Wydanie wersji</string>
     <string name="version_release_desc">Zobacz najnowszą wersję i dziennik aktualizacji</string>
-    <string name="issue_feedback">Problemy Github</string>
+    <string name="issue_feedback">Zgłoszenia GitHub</string>
     <string name="issue_feedback_desc">Zgłoś błąd lub zaproponuj sugestię</string>
     <string name="sponsor">Sponsor</string>
     <string name="sponsor_desc">Wesprzyj przez GitHub Sponsors</string>

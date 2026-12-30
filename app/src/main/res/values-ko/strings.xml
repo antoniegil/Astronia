@@ -5,6 +5,7 @@
     <string name="clear">지우기</string>
     <string name="open">열기</string>
     <string name="close">닫기</string>
+    <string name="on">켜기</string>
     <string name="off">끄기</string>
     <string name="back">뒤로</string>
     <string name="cancel">취소</string>
@@ -70,7 +71,7 @@
     <string name="no_history_to_save">저장할 기록이 없습니다</string>
     
     <string name="settings">설정</string>
-    <string name="player">재생</string>
+    <string name="player">플레이어</string>
     <string name="player_desc">자동 재생, 백그라운드 재생, 화면 속 화면</string>
     <string name="video">동영상</string>
     <string name="video_desc">화면 비율, 디코더</string>
@@ -83,7 +84,7 @@
     <string name="about">정보</string>
     <string name="about_desc">앱 정보 및 버전</string>
     
-    <string name="playback_behavior">재생 동작</string>
+    <string name="playback_behavior">재생</string>
     <string name="controls">컨트롤</string>
     <string name="interface_control">인터페이스 제어</string>
     <string name="auto_play">자동 재생</string>
@@ -98,7 +99,7 @@
     <string name="background_play">백그라운드 재생</string>
     <string name="background_play_desc">백그라운드에서 계속 재생 허용</string>
     <string name="background_play_battery_hint">배터리 최적화 제외가 필요합니다</string>
-    <string name="battery_configuration">배터리 구성</string>
+    <string name="battery_configuration">배터리 설정</string>
     <string name="battery_configuration_desc">안정적인 백그라운드 재생을 위해 배터리 최적화 제외 허용</string>
     <string name="keep_screen_on">화면 켜짐 유지</string>
     <string name="keep_screen_on_desc">재생 중 화면이 꺼지지 않도록 방지</string>
@@ -154,7 +155,7 @@
     <string name="project_homepage_desc">소스 코드 및 프로젝트 정보 보기</string>
     <string name="version_release">버전 릴리스</string>
     <string name="version_release_desc">최신 버전 및 업데이트 로그 보기</string>
-    <string name="issue_feedback">Github 이슈</string>
+    <string name="issue_feedback">GitHub 이슈</string>
     <string name="issue_feedback_desc">버그 보고 또는 제안하기</string>
     <string name="sponsor">후원</string>
     <string name="sponsor_desc">GitHub 후원을 통해 이 앱 지원</string>
@@ -165,7 +166,7 @@
     <string name="stable_channel">안정</string>
     <string name="pre_release_channel">프리뷰</string>
     <string name="check_for_updates">업데이트 확인</string>
-    <string name="update_channel_desc">안정 버전 또는 최신 기능이 포함된 프리릴리스 버전 선택</string>
+    <string name="update_channel_desc">안정 버전 또는 최신 기능이 포함된 프리뷰 버전 선택</string>
     <string name="update">업데이트</string>
     <string name="already_latest_version">이미 최신 버전입니다</string>
     <string name="check_update_failed">업데이트 확인 실패</string>

@@ -5,10 +5,11 @@
     <string name="clear">Șterge</string>
     <string name="open">Deschide</string>
     <string name="close">Închide</string>
+    <string name="on">Pornit</string>
     <string name="off">Oprit</string>
     <string name="back">Înapoi</string>
     <string name="cancel">Anulează</string>
-    <string name="undo">Anulează</string>
+    <string name="undo">Anulează acțiunea</string>
     <string name="all">Toate</string>
     <string name="edit">Editează</string>
     <string name="save">Salvează</string>
@@ -85,7 +86,7 @@
     <string name="about">Despre</string>
     <string name="about_desc">Informații aplicație și versiune</string>
     
-    <string name="playback_behavior">Comportament redare</string>
+    <string name="playback_behavior">Redare</string>
     <string name="controls">Controale</string>
     <string name="interface_control">Control interfață</string>
     <string name="auto_play">Redare automată</string>
@@ -125,7 +126,7 @@
     <string name="dynamic_color_desc">Folosește culoarea fondului ca temă a aplicației</string>
     <string name="language">Limbă</string>
     <string name="select_language">Selectează limba</string>
-    <string name="follow_system">Urmează sistemul</string>
+    <string name="follow_system">Implicit de sistem</string>
     <string name="system_settings">Setări sistem</string>
 
     <string name="logcat_desc">Jurnale de execuție aplicație</string>
@@ -142,9 +143,9 @@
     <string name="restore_history">Importă istoric</string>
     <string name="restore_history_desc">Importă istoric din fișier backup</string>
     <plurals name="restore_success">
-        <item quantity="one">%d istoric restaurat cu succes</item>
-        <item quantity="few">%d istorice restaurate cu succes</item>
-        <item quantity="other">%d istorice restaurate cu succes</item>
+        <item quantity="one">%d element din istoric restaurat cu succes</item>
+        <item quantity="few">%d elemente din istoric restaurate cu succes</item>
+        <item quantity="other">%d de elemente din istoric restaurate cu succes</item>
     </plurals>
     <string name="restore_failed">Restaurare eșuată</string>
     <string name="item_deleted">Șters</string>
@@ -158,7 +159,7 @@
     <string name="project_homepage_desc">Vezi codul sursă și informații despre proiect</string>
     <string name="version_release">Lansare versiune</string>
     <string name="version_release_desc">Vezi ultima versiune și jurnalul actualizărilor</string>
-    <string name="issue_feedback">Probleme Github</string>
+    <string name="issue_feedback">Probleme GitHub</string>
     <string name="issue_feedback_desc">Raportează bug sau fă o sugestie</string>
     <string name="sponsor">Sponsor</string>
     <string name="sponsor_desc">Susține prin GitHub Sponsors</string>

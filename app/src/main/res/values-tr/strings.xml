@@ -5,6 +5,7 @@
     <string name="clear">Temizle</string>
     <string name="open">Aç</string>
     <string name="close">Kapat</string>
+    <string name="on">Açık</string>
     <string name="off">Kapalı</string>
     <string name="back">Geri</string>
     <string name="cancel">İptal</string>
@@ -84,7 +85,7 @@
     <string name="about">Hakkında</string>
     <string name="about_desc">Uygulama bilgisi ve sürüm</string>
     
-    <string name="playback_behavior">Oynatma Davranışı</string>
+    <string name="playback_behavior">Oynatma</string>
     <string name="controls">Kontroller</string>
     <string name="interface_control">Arayüz Kontrolü</string>
     <string name="auto_play">Otomatik Oynat</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">Duvar kağıdı renklerini uygulama teması olarak kullan</string>
     <string name="language">Dil</string>
     <string name="select_language">Dil Seçin</string>
-    <string name="follow_system">Sistemi İzle</string>
+    <string name="follow_system">Sistem varsayılanı</string>
     <string name="system_settings">Sistem Ayarları</string>
 
     <string name="logcat_desc">Uygulama çalışma günlükleri</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">Kaynak kodunu ve proje bilgisini görüntüle</string>
     <string name="version_release">Sürüm Yayınları</string>
     <string name="version_release_desc">En son sürümü ve değişiklik günlüğünü görüntüle</string>
-    <string name="issue_feedback">Github Sorunları</string>
+    <string name="issue_feedback">GitHub Sorunları</string>
     <string name="issue_feedback_desc">Hataları veya önerileri bildirin</string>
     <string name="sponsor">Sponsor Ol</string>
     <string name="sponsor_desc">GitHub Sponsors ile destekle</string>

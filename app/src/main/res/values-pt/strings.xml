@@ -5,6 +5,7 @@
     <string name="clear">Limpar</string>
     <string name="open">Abrir</string>
     <string name="close">Fechar</string>
+    <string name="on">Ligado</string>
     <string name="off">Desligado</string>
     <string name="back">Voltar</string>
     <string name="cancel">Cancelar</string>
@@ -84,7 +85,7 @@
     <string name="about">Sobre</string>
     <string name="about_desc">Informações da app e versão</string>
     
-    <string name="playback_behavior">Comportamento de reprodução</string>
+    <string name="playback_behavior">Reprodução</string>
     <string name="controls">Controlos</string>
     <string name="interface_control">Controlo da interface</string>
     <string name="auto_play">Reprodução automática</string>
@@ -124,8 +125,8 @@
     <string name="dynamic_color_desc">Usar cores do papel de parede no tema</string>
     <string name="language">Idioma</string>
     <string name="select_language">Selecionar Idioma</string>
-    <string name="follow_system">Seguir sistema</string>
-    <string name="system_settings">Configurações do sistema</string>
+    <string name="follow_system">Predefinição do sistema</string>
+    <string name="system_settings">Definições do sistema</string>
 
     <string name="logcat_desc">Registos de execução da aplicação</string>
     <string name="logcat_subtitle">Toque para iniciar</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">Ver código fonte e info do projeto</string>
     <string name="version_release">Lançamento da versão</string>
     <string name="version_release_desc">Ver última versão e changelog</string>
-    <string name="issue_feedback">Issues do Github</string>
+    <string name="issue_feedback">Issues do GitHub</string>
     <string name="issue_feedback_desc">Reportar bugs ou sugestões</string>
     <string name="sponsor">Patrocinar</string>
     <string name="sponsor_desc">Apoiar via GitHub Sponsors</string>

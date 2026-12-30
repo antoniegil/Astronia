@@ -5,6 +5,7 @@
     <string name="clear">Xóa</string>
     <string name="open">Mở</string>
     <string name="close">Đóng</string>
+    <string name="on">Bật</string>
     <string name="off">Tắt</string>
     <string name="back">Quay lại</string>
     <string name="cancel">Hủy</string>
@@ -51,7 +52,7 @@
     <string name="frames">Khung hình (Bỏ lỡ / Tổng)</string>
     <string name="video_codec">Codec video</string>
     <string name="audio_codec">Codec âm thanh</string>
-    <string name="buffer_health">Sức khỏe bộ đệm</string>
+    <string name="buffer_health">Trạng thái bộ đệm</string>
     <string name="cpu_usage">Sử dụng CPU</string>
 
     <string name="history">Lịch sử</string>
@@ -83,7 +84,7 @@
     <string name="about">Giới thiệu</string>
     <string name="about_desc">Thông tin ứng dụng và phiên bản</string>
     
-    <string name="playback_behavior">Hành vi phát</string>
+    <string name="playback_behavior">Phát</string>
     <string name="controls">Điều khiển</string>
     <string name="interface_control">Điều khiển giao diện</string>
     <string name="auto_play">Tự động phát</string>
@@ -111,7 +112,7 @@
     <string name="quality_preference">Ưu tiên chất lượng</string>
     <string name="quality_preference_default">Mặc định (Cao nhất)</string>
     <string name="quality_preference_saver">Tiết kiệm dữ liệu</string>
-    <string name="mirror_flip">Lật gương</string>
+    <string name="mirror_flip">Chế độ gương</string>
     <string name="mirror_flip_desc">Lật video theo chiều ngang</string>
     <string name="decoder_hardware">Phần cứng</string>
     <string name="decoder_software">Phần mềm</string>
@@ -123,7 +124,7 @@
     <string name="dynamic_color_desc">Sử dụng màu hình nền làm chủ đề ứng dụng</string>
     <string name="language">Ngôn ngữ</string>
     <string name="select_language">Chọn ngôn ngữ</string>
-    <string name="follow_system">Theo hệ thống</string>
+    <string name="follow_system">Mặc định hệ thống</string>
     <string name="system_settings">Cài đặt hệ thống</string>
 
     <string name="logcat_desc">Nhật ký chạy ứng dụng</string>

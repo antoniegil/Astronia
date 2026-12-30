@@ -5,6 +5,7 @@
     <string name="clear">সাফ করুন</string>
     <string name="open">খুলুন</string>
     <string name="close">বন্ধ করুন</string>
+    <string name="on">চালু</string>
     <string name="off">বন্ধ</string>
     <string name="back">ফিরে যান</string>
     <string name="cancel">বাতিল</string>
@@ -12,14 +13,14 @@
     <string name="all">সব</string>
     <string name="edit">সম্পাদনা</string>
     <string name="save">সংরক্ষণ</string>
-    <string name="export">এক্সপোর্ট</string>
-    <string name="imports">ইম্পোর্ট</string>
+    <string name="export">রপ্তানি</string>
+    <string name="imports">আমদানি</string>
 
     <string name="clipboard_label">টেক্সট</string>
 
     <string name="state">অবস্থা</string>
     <string name="play">চালান</string>
-    <string name="idle">অলস (Idle)</string>
+    <string name="idle">নিষ্ক্রিয়</string>
     <string name="playing">চলছে</string>
     <string name="loading">লোড হচ্ছে</string>
     <string name="buffering">বাফারিং হচ্ছে</string>
@@ -54,9 +55,9 @@
     <string name="buffer_health">বাফার হেলথ</string>
     <string name="cpu_usage">CPU ব্যবহার</string>
 
-    <string name="history">ইতিহাস (History)</string>
-    <string name="delete_history_item">আইটেমটি ডিলিট করুন</string>
-    <string name="no_play_history">কোনো প্লে ইতিহাস নেই</string>
+    <string name="history">ইতিহাস</string>
+    <string name="delete_history_item">ইতিহাস আইটেম মুছুন</string>
+    <string name="no_play_history">কোনো প্লেব্যাক ইতিহাস নেই</string>
     <string name="search">অনুসন্ধান</string>
     <string name="search_history">ইতিহাস অনুসন্ধান করুন</string>
     <string name="select_all">সব নির্বাচন করুন</string>
@@ -84,7 +85,7 @@
     <string name="about">সম্পর্কে</string>
     <string name="about_desc">অ্যাপ তথ্য এবং ভার্সন</string>
     
-    <string name="playback_behavior">প্লেব্যাক আচরণ</string>
+    <string name="playback_behavior">প্লেব্যাক</string>
     <string name="controls">কন্ট্রোল</string>
     <string name="interface_control">ইন্টারফেস নিয়ন্ত্রণ</string>
     <string name="auto_play">অটো প্লে</string>
@@ -107,12 +108,12 @@
     <string name="display">ডিসপ্লে</string>
     <string name="decoder">ডিকোডার</string>
     <string name="aspect_ratio">অ্যাসপেক্ট রেশিও</string>
-    <string name="aspect_ratio_fill">পুরো স্ক্রিন (Fill)</string>
-    <string name="aspect_ratio_original">আসল (Original)</string>
+    <string name="aspect_ratio_fill">পূরণ করুন</string>
+    <string name="aspect_ratio_original">মূল</string>
     <string name="quality_preference">কোয়ালিটি পছন্দ</string>
     <string name="quality_preference_default">ডিফল্ট (সর্বোচ্চ)</string>
     <string name="quality_preference_saver">ডেটা সেভার</string>
-    <string name="mirror_flip">মিরর ফ্লিপ</string>
+    <string name="mirror_flip">মিরর মোড</string>
     <string name="mirror_flip_desc">ভিডিওটি আড়াআড়িভাবে উল্টান</string>
     <string name="decoder_hardware">হার্ডওয়্যার</string>
     <string name="decoder_software">সফটওয়্যার</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">ওয়ালপেপারের রঙ অ্যাপ থিম হিসেবে ব্যবহার করুন</string>
     <string name="language">ভাষা</string>
     <string name="select_language">ভাষা নির্বাচন করুন</string>
-    <string name="follow_system">সিস্টেম অনুযায়ী</string>
+    <string name="follow_system">সিস্টেম ডিফল্ট</string>
     <string name="system_settings">সিস্টেম সেটিংস</string>
 
     <string name="logcat_desc">অ্যাপ্লিকেশন রানটাইম লগ</string>
@@ -141,8 +142,8 @@
     <string name="restore_history">ইতিহাস ইম্পোর্ট করুন</string>
     <string name="restore_history_desc">ব্যাকআপ ফাইল থেকে ইতিহাস ইম্পোর্ট করুন</string>
     <plurals name="restore_success">
-        <item quantity="one">সফলভাবে %dটি আইটেম রিস্টোর করা হয়েছে</item>
-        <item quantity="other">সফলভাবে %dটি আইটেম রিস্টোর করা হয়েছে</item>
+        <item quantity="one">সফলভাবে %dটি ইতিহাস আইটেম পুনরুদ্ধার করা হয়েছে</item>
+        <item quantity="other">সফলভাবে %dটি ইতিহাস আইটেম পুনরুদ্ধার করা হয়েছে</item>
     </plurals>
     <string name="restore_failed">রিস্টোর ব্যর্থ হয়েছে</string>
     <string name="item_deleted">আইটেম ডিলিট করা হয়েছে</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">সোর্স কোড এবং প্রজেক্টের তথ্য দেখুন</string>
     <string name="version_release">ভার্সন রিলিজ</string>
     <string name="version_release_desc">লেটেস্ট ভার্সন এবং চেঞ্জলগ দেখুন</string>
-    <string name="issue_feedback">Github ইস্যু</string>
+    <string name="issue_feedback">GitHub ইস্যু</string>
     <string name="issue_feedback_desc">বাগ রিপোর্ট বা পরামর্শ দিন</string>
     <string name="sponsor">স্পন্সর</string>
     <string name="sponsor_desc">GitHub Sponsors-এ সহায়তা করুন</string>
@@ -164,8 +165,8 @@
     <string name="check_for_updates_desc">GitHub আপডেট স্বয়ংক্রিয় পরীক্ষা</string>
     <string name="enable_auto_check_update">স্বয়ংক্রিয় আপডেট চেক সক্ষম করুন</string>
     <string name="update_channel">আপডেট চ্যানেল</string>
-    <string name="stable_channel">স্টেবল (Stable)</string>
-    <string name="pre_release_channel">প্রি-রিলিজ (Pre-release)</string>
+    <string name="stable_channel">স্থিতিশীল</string>
+    <string name="pre_release_channel">প্রি-রিলিজ</string>
     <string name="check_for_updates">আপডেটের জন্য চেক করুন</string>
     <string name="update_channel_desc">স্থিতিশীল বা প্রি-রিলিজ বেছে নিন</string>
     <string name="update">আপডেট</string>

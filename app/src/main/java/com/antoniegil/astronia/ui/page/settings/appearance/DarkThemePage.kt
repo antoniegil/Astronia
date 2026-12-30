@@ -59,7 +59,7 @@ fun DarkThemePage(
 
             item {
                 PreferenceSingleChoiceItem(
-                    text = stringResource(R.string.open),
+                    text = stringResource(R.string.on),
                     selected = themeMode == 2,
                     onClick = {
                         SettingsManager.setThemeMode(context, 2)
@@ -69,7 +69,7 @@ fun DarkThemePage(
 
             item {
                 PreferenceSingleChoiceItem(
-                    text = stringResource(R.string.close),
+                    text = stringResource(R.string.off),
                     selected = themeMode == 1,
                     onClick = {
                         SettingsManager.setThemeMode(context, 1)

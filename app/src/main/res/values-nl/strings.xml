@@ -5,6 +5,7 @@
     <string name="clear">Wissen</string>
     <string name="open">Openen</string>
     <string name="close">Sluiten</string>
+    <string name="on">Aan</string>
     <string name="off">Uit</string>
     <string name="back">Terug</string>
     <string name="cancel">Annuleren</string>
@@ -84,7 +85,7 @@
     <string name="about">Over</string>
     <string name="about_desc">App-info en versie</string>
     
-    <string name="playback_behavior">Afspeelgedrag</string>
+    <string name="playback_behavior">Afspelen</string>
     <string name="controls">Bediening</string>
     <string name="interface_control">Interfacebediening</string>
     <string name="auto_play">Automatisch afspelen</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">Kleuren van achtergrond gebruiken als app-thema</string>
     <string name="language">Taal</string>
     <string name="select_language">Selecteer taal</string>
-    <string name="follow_system">Systeem volgen</string>
+    <string name="follow_system">Systeemstandaard</string>
     <string name="system_settings">Systeeminstellingen</string>
 
     <string name="logcat_desc">Applicatie runtime logs</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">Broncode en projectinfo bekijken</string>
     <string name="version_release">Versie-release</string>
     <string name="version_release_desc">Nieuwste versie en updatelog bekijken</string>
-    <string name="issue_feedback">Github Issues</string>
+    <string name="issue_feedback">GitHub Issues</string>
     <string name="issue_feedback_desc">Fouten melden of suggesties doen</string>
     <string name="sponsor">Sponsoren</string>
     <string name="sponsor_desc">Steun via GitHub Sponsors</string>
@@ -175,8 +176,8 @@
     <string name="open_source_licenses_title">Open Source Licenties</string>
     <string name="open_source_licenses_desc_about">Informatie over open source licenties bekijken</string>
     <string name="package_name">Pakketnaam</string>
-    <string name="debug_build">Debug Build</string>
-    <string name="release_build">Release Build</string>
+    <string name="debug_build">Debug-build</string>
+    <string name="release_build">Release-build</string>
     <string name="unknown_version">Onbekende versie</string>
     <string name="build_type">Build-type</string>
     <string name="version">Versie</string>

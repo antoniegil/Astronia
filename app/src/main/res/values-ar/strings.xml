@@ -5,6 +5,7 @@
     <string name="clear">مسح</string>
     <string name="open">فتح</string>
     <string name="close">إغلاق</string>
+    <string name="on">مفعّل</string>
     <string name="off">إيقاف</string>
     <string name="back">رجوع</string>
     <string name="cancel">إلغاء</string>
@@ -88,7 +89,7 @@
     <string name="about">حول</string>
     <string name="about_desc">معلومات التطبيق والإصدار</string>
     
-    <string name="playback_behavior">سلوك التشغيل</string>
+    <string name="playback_behavior">التشغيل</string>
     <string name="controls">التحكم</string>
     <string name="interface_control">التحكم في الواجهة</string>
     <string name="auto_play">تشغيل تلقائي</string>
@@ -128,7 +129,7 @@
     <string name="dynamic_color_desc">استخدام ألوان خلفية الشاشة لمظهر التطبيق</string>
     <string name="language">اللغة</string>
     <string name="select_language">اختر اللغة</string>
-    <string name="follow_system">حسب لغة النظام</string>
+    <string name="follow_system">الإعداد الافتراضي للنظام</string>
     <string name="system_settings">إعدادات النظام</string>
 
     <string name="logcat_desc">سجلات تشغيل التطبيق</string>
@@ -145,8 +146,12 @@
     <string name="restore_history">استيراد السجل</string>
     <string name="restore_history_desc">استيراد السجل من ملف نسخة احتياطية</string>
     <plurals name="restore_success">
-        <item quantity="one">تم استعادة عنصر واحد بنجاح</item>
-        <item quantity="other">تم استعادة %d عناصر بنجاح</item>
+        <item quantity="zero">لم يتم استعادة أي عناصر</item>
+        <item quantity="one">تمت استعادة عنصر واحد بنجاح</item>
+        <item quantity="two">تمت استعادة عنصرين بنجاح</item>
+        <item quantity="few">تمت استعادة %d عناصر بنجاح</item>
+        <item quantity="many">تمت استعادة %d عنصراً بنجاح</item>
+        <item quantity="other">تمت استعادة %d عنصر بنجاح</item>
     </plurals>
     <string name="restore_failed">فشلت الاستعادة</string>
     <string name="item_deleted">تم حذف العنصر</string>

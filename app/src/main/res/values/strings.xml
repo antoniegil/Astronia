@@ -7,6 +7,7 @@
     <string name="clear">Clear</string>
     <string name="open">Open</string>
     <string name="close">Close</string>
+    <string name="on">On</string>
     <string name="off">Off</string>
     <string name="back">Back</string>
     <string name="cancel">Cancel</string>
@@ -86,7 +87,7 @@
     <string name="about">About</string>
     <string name="about_desc">App info and version</string>
     
-    <string name="playback_behavior">Playback Behavior</string>
+    <string name="playback_behavior">Playback</string>
     <string name="controls">Controls</string>
     <string name="interface_control">Interface Control</string>
     <string name="auto_play">Auto Play</string>
@@ -126,7 +127,7 @@
     <string name="dynamic_color_desc">Use wallpaper colors as app theme</string>
     <string name="language">Language</string>
     <string name="select_language">Select Language</string>
-    <string name="follow_system">Follow System</string>
+    <string name="follow_system">System default</string>
     <string name="system_settings">System Settings</string>
 
     <string name="logcat_desc">Application runtime logs</string>
@@ -158,7 +159,7 @@
     <string name="project_homepage_desc">View source code and project info</string>
     <string name="version_release">Version Release</string>
     <string name="version_release_desc">View latest version and changelog</string>
-    <string name="issue_feedback">Github Issues</string>
+    <string name="issue_feedback">GitHub Issues</string>
     <string name="issue_feedback_desc">Report bugs or suggestions</string>
     <string name="sponsor">Sponsor</string>
     <string name="sponsor_desc">Support via GitHub Sponsors</string>

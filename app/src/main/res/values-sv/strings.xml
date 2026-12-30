@@ -5,6 +5,7 @@
     <string name="clear">Rensa</string>
     <string name="open">Öppna</string>
     <string name="close">Stäng</string>
+    <string name="on">På</string>
     <string name="off">Av</string>
     <string name="back">Bakåt</string>
     <string name="cancel">Avbryt</string>
@@ -48,7 +49,7 @@
     <string name="program_list">Programlista</string>
     
     <string name="resolution">Upplösning</string>
-    <string name="frames">Bildrutor (Tappade / Totalt)</string>
+    <string name="frames">Bildrutor (Förlorade / Totalt)</string>
     <string name="video_codec">Videokodek</string>
     <string name="audio_codec">Ljudkodek</string>
     <string name="buffer_health">Bufferstatus</string>
@@ -84,7 +85,7 @@
     <string name="about">Om</string>
     <string name="about_desc">Appinformation och version</string>
     
-    <string name="playback_behavior">Uppspelningsbeteende</string>
+    <string name="playback_behavior">Uppspelning</string>
     <string name="controls">Kontroller</string>
     <string name="interface_control">Gränssnittskontroll</string>
     <string name="auto_play">Auto-uppspelning</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">Använd bakgrundsbildens färger som apptema</string>
     <string name="language">Språk</string>
     <string name="select_language">Välj språk</string>
-    <string name="follow_system">Följ systemet</string>
+    <string name="follow_system">Systemstandard</string>
     <string name="system_settings">Systeminställningar</string>
 
     <string name="logcat_desc">Applikationens körningsloggar</string>

@@ -5,6 +5,7 @@
     <string name="clear">Limpar</string>
     <string name="open">Abrir</string>
     <string name="close">Fechar</string>
+    <string name="on">Ligado</string>
     <string name="off">Desligado</string>
     <string name="back">Voltar</string>
     <string name="cancel">Cancelar</string>
@@ -84,7 +85,7 @@
     <string name="about">Sobre</string>
     <string name="about_desc">Informações do aplicativo e versão</string>
     
-    <string name="playback_behavior">Comportamento de reprodução</string>
+    <string name="playback_behavior">Reprodução</string>
     <string name="controls">Controles</string>
     <string name="interface_control">Controle de interface</string>
     <string name="auto_play">Reprodução automática</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">Usar cor do papel de parede como tema do aplicativo</string>
     <string name="language">Idioma</string>
     <string name="select_language">Selecionar idioma</string>
-    <string name="follow_system">Seguir sistema</string>
+    <string name="follow_system">Padrão do sistema</string>
     <string name="system_settings">Configurações do sistema</string>
 
     <string name="logcat_desc">Logs de execução do aplicativo</string>
@@ -141,8 +142,8 @@
     <string name="restore_history">Importar histórico</string>
     <string name="restore_history_desc">Importar histórico do arquivo de backup</string>
     <plurals name="restore_success">
-        <item quantity="one">%d histórico restaurado com sucesso</item>
-        <item quantity="other">%d históricos restaurados com sucesso</item>
+        <item quantity="one">%d item do histórico restaurado com sucesso</item>
+        <item quantity="other">%d itens do histórico restaurados com sucesso</item>
     </plurals>
     <string name="restore_failed">Falha na restauração</string>
     <string name="item_deleted">Excluído</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">Ver código-fonte e informações do projeto</string>
     <string name="version_release">Lançamento de versão</string>
     <string name="version_release_desc">Ver versão mais recente e registro de atualizações</string>
-    <string name="issue_feedback">Issues do Github</string>
+    <string name="issue_feedback">Issues do GitHub</string>
     <string name="issue_feedback_desc">Relatar bug ou fazer sugestão</string>
     <string name="sponsor">Patrocinar</string>
     <string name="sponsor_desc">Apoiar via GitHub Sponsors</string>

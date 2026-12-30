@@ -81,8 +81,8 @@ fun AppearancePage(
     
     val darkThemeDesc = when (themeMode) {
         0 -> stringResource(R.string.follow_system)
-        1 -> stringResource(R.string.close)
-        2 -> stringResource(R.string.open)
+        1 -> stringResource(R.string.off)
+        2 -> stringResource(R.string.on)
         else -> stringResource(R.string.follow_system)
     }
     

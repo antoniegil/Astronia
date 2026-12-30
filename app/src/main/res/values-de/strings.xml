@@ -5,6 +5,7 @@
     <string name="clear">Leeren</string>
     <string name="open">Öffnen</string>
     <string name="close">Schließen</string>
+    <string name="on">Ein</string>
     <string name="off">Aus</string>
     <string name="back">Zurück</string>
     <string name="cancel">Abbrechen</string>
@@ -84,7 +85,7 @@
     <string name="about">Über</string>
     <string name="about_desc">App-Infos und Version</string>
     
-    <string name="playback_behavior">Wiedergabeverhalten</string>
+    <string name="playback_behavior">Wiedergabe</string>
     <string name="controls">Steuerung</string>
     <string name="interface_control">Oberflächensteuerung</string>
     <string name="auto_play">Automatische Wiedergabe</string>
@@ -154,7 +155,7 @@
 
     <string name="project_homepage">Projekt-Homepage</string>
     <string name="project_homepage_desc">Quellcode und Projektinfos ansehen</string>
-    <string name="version_release">Version Release</string>
+    <string name="version_release">Veröffentlichungen</string>
     <string name="version_release_desc">Neueste Version und Änderungsprotokoll ansehen</string>
     <string name="issue_feedback">GitHub Issues</string>
     <string name="issue_feedback_desc">Fehler melden oder Vorschläge machen</string>

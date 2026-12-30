@@ -5,6 +5,7 @@
     <string name="clear">Очистить</string>
     <string name="open">Открыть</string>
     <string name="close">Закрыть</string>
+    <string name="on">Вкл</string>
     <string name="off">Выкл</string>
     <string name="back">Назад</string>
     <string name="cancel">Отмена</string>
@@ -87,10 +88,10 @@
     <string name="about_desc">Информация о приложении и версия</string>
     
     
-    <string name="playback_behavior">Поведение при воспроизведении</string>
+    <string name="playback_behavior">Воспроизведение</string>
     <string name="controls">Элементы управления</string>
     <string name="interface_control">Управление интерфейсом</string>
-    <string name="auto_play">Автопроизведение</string>
+    <string name="auto_play">Автовоспроизведение</string>
     <string name="auto_play_desc">Запускать при открытии видео</string>
     <string name="epg_markers">Маркеры EPG</string>
     <string name="epg_markers_desc">Метки EPG на шкале прогресса</string>
@@ -127,7 +128,7 @@
     <string name="dynamic_color_desc">Использовать цвета обоев для темы приложения</string>
     <string name="language">Язык</string>
     <string name="select_language">Выберите язык</string>
-    <string name="follow_system">Как в системе</string>
+    <string name="follow_system">Системный</string>
     <string name="system_settings">Системные настройки</string>
 
     <string name="logcat_desc">Журналы выполнения приложения</string>

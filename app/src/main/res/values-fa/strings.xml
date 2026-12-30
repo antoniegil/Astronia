@@ -5,15 +5,16 @@
     <string name="clear">پاک کردن</string>
     <string name="open">باز کردن</string>
     <string name="close">بستن</string>
+    <string name="on">روشن</string>
     <string name="off">خاموش</string>
     <string name="back">بازگشت</string>
     <string name="cancel">لغو</string>
-    <string name="undo">بازیابی</string>
+    <string name="undo">واگرد</string>
     <string name="all">همه</string>
     <string name="edit">ویرایش</string>
     <string name="save">ذخیره</string>
-    <string name="export">صادرات</string>
-    <string name="imports">وارد کردن</string>
+    <string name="export">خروجی گرفتن</string>
+    <string name="imports">درون‌ریزی</string>
 
     <string name="clipboard_label">متن</string>
 
@@ -51,7 +52,7 @@
     <string name="frames">فریم‌ها (حذف شده / کل)</string>
     <string name="video_codec">کدک ویدیو</string>
     <string name="audio_codec">کدک صدا</string>
-    <string name="buffer_health">سلامت بافر</string>
+    <string name="buffer_health">وضعیت بافر</string>
     <string name="cpu_usage">استفاده از CPU</string>
 
     <string name="history">تاریخچه</string>
@@ -71,7 +72,7 @@
     <string name="no_history_to_save">تاریخچه‌ای برای ذخیره وجود ندارد</string>
     
     <string name="settings">تنظیمات</string>
-    <string name="player">پخش</string>
+    <string name="player">پخش‌کننده</string>
     <string name="player_desc">پخش خودکار، پس‌زمینه، PiP</string>
     <string name="video">ویدیو</string>
     <string name="video_desc">نسبت تصویر، رمزگشا</string>
@@ -84,7 +85,7 @@
     <string name="about">درباره</string>
     <string name="about_desc">اطلاعات برنامه و نسخه</string>
     
-    <string name="playback_behavior">رفتار پخش</string>
+    <string name="playback_behavior">پخش</string>
     <string name="controls">کنترل‌ها</string>
     <string name="interface_control">کنترل رابط کاربری</string>
     <string name="auto_play">پخش خودکار</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">استفاده از رنگ کاغذ دیواری به عنوان تم برنامه</string>
     <string name="language">زبان</string>
     <string name="select_language">انتخاب زبان</string>
-    <string name="follow_system">پیروی از سیستم</string>
+    <string name="follow_system">پیش‌فرض سیستم</string>
     <string name="system_settings">تنظیمات سیستم</string>
 
     <string name="logcat_desc">گزارش‌های زمان اجرای برنامه</string>
@@ -132,15 +133,16 @@
     <string name="recording">در حال ضبط…</string>
     <string name="stop_recording">توقف ضبط</string>
     <string name="no_logs_available">گزارشی موجود نیست</string>
-    <string name="export_history">صادرات تاریخچه</string>
-    <string name="export_history_desc">صادرات تاریخچه به فایل برای پشتیبان‌گیری</string>
-    <string name="export_success">صادرات موفق</string>
-    <string name="export_success_at">صادرات موفق، ذخیره شده در %s</string>
-    <string name="export_failed">صادرات ناموفق</string>
-    <string name="no_history_to_export">تاریخچه‌ای برای صادرات وجود ندارد</string>
+    <string name="export_history">خروجی گرفتن از تاریخچه</string>
+    <string name="export_history_desc">ذخیره تاریخچه در فایل برای پشتیبان‌گیری</string>
+    <string name="export_success">خروجی با موفقیت انجام شد</string>
+    <string name="export_success_at">خروجی با موفقیت در %s ذخیره شد</string>
+    <string name="export_failed">خروجی ناموفق بود</string>
+    <string name="no_history_to_export">تاریخچه‌ای برای خروجی وجود ندارد</string>
     <string name="restore_history">وارد کردن تاریخچه</string>
     <string name="restore_history_desc">وارد کردن تاریخچه از فایل پشتیبان</string>
     <plurals name="restore_success">
+        <item quantity="one">%d مورد تاریخچه با موفقیت بازیابی شد</item>
         <item quantity="other">%d مورد تاریخچه با موفقیت بازیابی شد</item>
     </plurals>
     <string name="restore_failed">بازیابی ناموفق</string>
@@ -155,7 +157,7 @@
     <string name="project_homepage_desc">مشاهده کد منبع و اطلاعات پروژه</string>
     <string name="version_release">انتشار نسخه</string>
     <string name="version_release_desc">مشاهده آخرین نسخه و گزارش تغییرات</string>
-    <string name="issue_feedback">مسائل GitHub</string>
+    <string name="issue_feedback">گزارش خطا در GitHub</string>
     <string name="issue_feedback_desc">گزارش خطا یا پیشنهاد بهبود</string>
     <string name="sponsor">حمایت مالی</string>
     <string name="sponsor_desc">حمایت از طریق GitHub Sponsors</string>

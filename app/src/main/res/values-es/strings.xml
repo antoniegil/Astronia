@@ -5,6 +5,7 @@
     <string name="clear">Limpiar</string>
     <string name="open">Abrir</string>
     <string name="close">Cerrar</string>
+    <string name="on">Activado</string>
     <string name="off">Apagado</string>
     <string name="back">Atrás</string>
     <string name="cancel">Cancelar</string>
@@ -84,7 +85,7 @@
     <string name="about">Acerca de</string>
     <string name="about_desc">Info de la app y versión</string>
     
-    <string name="playback_behavior">Comportamiento de reproducción</string>
+    <string name="playback_behavior">Reproducción</string>
     <string name="controls">Controles</string>
     <string name="interface_control">Control de interfaz</string>
     <string name="auto_play">Reproducción automática</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">Usar colores del fondo de pantalla en el tema</string>
     <string name="language">Idioma</string>
     <string name="select_language">Seleccionar idioma</string>
-    <string name="follow_system">Seguir sistema</string>
+    <string name="follow_system">Predeterminado del sistema</string>
     <string name="system_settings">Configuración del sistema</string>
 
     <string name="logcat_desc">Registros de ejecución de la aplicación</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">Ver código fuente e info del proyecto</string>
     <string name="version_release">Lanzamiento de versión</string>
     <string name="version_release_desc">Ver última versión y registro de cambios</string>
-    <string name="issue_feedback">Problemas de Github</string>
+    <string name="issue_feedback">Incidencias en GitHub</string>
     <string name="issue_feedback_desc">Reportar errores o sugerencias</string>
     <string name="sponsor">Patrocinar</string>
     <string name="sponsor_desc">Apoyar vía GitHub Sponsors</string>

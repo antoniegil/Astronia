@@ -5,6 +5,7 @@
     <string name="clear">清除</string>
     <string name="open">開啟</string>
     <string name="close">關閉</string>
+    <string name="on">開啟</string>
     <string name="off">關閉</string>
     <string name="back">返回</string>
     <string name="cancel">取消</string>
@@ -70,7 +71,7 @@
     <string name="no_history_to_save">沒有紀錄可供儲存</string>
     
     <string name="settings">設定</string>
-    <string name="player">播放</string>
+    <string name="player">播放器</string>
     <string name="player_desc">自動播放、背景播放、子母畫面</string>
     <string name="video">影片</string>
     <string name="video_desc">畫面比例、解碼器</string>
@@ -83,7 +84,7 @@
     <string name="about">關於</string>
     <string name="about_desc">應用程式資訊與版本</string>
     
-    <string name="playback_behavior">播放行為</string>
+    <string name="playback_behavior">播放</string>
     <string name="controls">控制列</string>
     <string name="interface_control">介面控制</string>
     <string name="auto_play">自動播放</string>
@@ -97,9 +98,9 @@
     <string name="pip_unsupported">需要 Android 8.0 或更高版本</string>
     <string name="background_play">背景播放</string>
     <string name="background_play_desc">允許在背景繼續播放</string>
-    <string name="background_play_battery_hint">需要電池效能最佳化豁免權限</string>
-    <string name="battery_configuration">電池配置</string>
-    <string name="battery_configuration_desc">授予電池效能最佳化豁免以實現穩定的背景播放</string>
+    <string name="background_play_battery_hint">需要略過電池最佳化權限</string>
+    <string name="battery_configuration">電池設定</string>
+    <string name="battery_configuration_desc">略過電池最佳化以確保穩定的背景播放</string>
     <string name="keep_screen_on">螢幕常亮</string>
     <string name="keep_screen_on_desc">播放時防止螢幕自動關閉</string>
 
@@ -110,7 +111,7 @@
     <string name="aspect_ratio_original">原始</string>
     <string name="quality_preference">畫質偏好</string>
     <string name="quality_preference_default">預設（最高）</string>
-    <string name="quality_preference_saver">數據節省</string>
+    <string name="quality_preference_saver">流量節省</string>
     <string name="mirror_flip">鏡像翻轉</string>
     <string name="mirror_flip_desc">水平翻轉影片畫面</string>
     <string name="decoder_hardware">硬解</string>
@@ -131,14 +132,14 @@
     <string name="recording">錄製中…</string>
     <string name="stop_recording">停止錄製</string>
     <string name="no_logs_available">暫無日誌</string>
-    <string name="export_history">匯出記錄</string>
-    <string name="export_history_desc">匯出歷史記錄到檔案進行備份</string>
+    <string name="export_history">匯出紀錄</string>
+    <string name="export_history_desc">匯出歷史紀錄至檔案進行備份</string>
     <string name="export_success">匯出成功</string>
     <string name="export_success_at">匯出成功，儲存於 %s</string>
     <string name="export_failed">匯出失敗</string>
-    <string name="no_history_to_export">沒有記錄可供匯出</string>
-    <string name="restore_history">匯入記錄</string>
-    <string name="restore_history_desc">從備份檔案匯入歷史記錄</string>
+    <string name="no_history_to_export">沒有紀錄可供匯出</string>
+    <string name="restore_history">匯入紀錄</string>
+    <string name="restore_history_desc">從備份檔案匯入歷史紀錄</string>
     <plurals name="restore_success">
         <item quantity="other">成功還原 %d 條紀錄</item>
     </plurals>
@@ -154,7 +155,7 @@
     <string name="project_homepage_desc">查看原始碼與專案資訊</string>
     <string name="version_release">版本發布</string>
     <string name="version_release_desc">查看最新版本與更新日誌</string>
-    <string name="issue_feedback">GitHub 議題</string>
+    <string name="issue_feedback">GitHub Issues</string>
     <string name="issue_feedback_desc">報告錯誤或提出建議</string>
     <string name="sponsor">贊助</string>
     <string name="sponsor_desc">透過 GitHub 贊助以支援此應用程式</string>
@@ -165,7 +166,7 @@
     <string name="stable_channel">穩定</string>
     <string name="pre_release_channel">預覽</string>
     <string name="check_for_updates">檢查更新</string>
-    <string name="update_channel_desc">選擇穩定版本或具備最新功能的預發布版本</string>
+    <string name="update_channel_desc">選擇穩定版本或具備最新功能的預覽版本</string>
     <string name="update">更新</string>
     <string name="already_latest_version">已是最新版本</string>
     <string name="check_update_failed">檢查更新失敗</string>
@@ -173,8 +174,8 @@
     <string name="open_source_licenses_title">開源授權</string>
     <string name="open_source_licenses_desc_about">查看開源授權資訊</string>
     <string name="package_name">套件名稱</string>
-    <string name="debug_build">Debug 建置</string>
-    <string name="release_build">Release 建置</string>
+    <string name="debug_build">偵錯建置</string>
+    <string name="release_build">正式建置</string>
     <string name="unknown_version">未知版本</string>
     <string name="build_type">建置類型</string>
     <string name="version">版本</string>

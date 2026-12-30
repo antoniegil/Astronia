@@ -5,15 +5,16 @@
     <string name="clear">Vymazat</string>
     <string name="open">Otevřít</string>
     <string name="close">Zavřít</string>
+    <string name="on">Zapnuto</string>
     <string name="off">Vypnuto</string>
     <string name="back">Zpět</string>
     <string name="cancel">Zrušit</string>
-    <string name="undo">Obnovit</string>
+    <string name="undo">Vrátit</string>
     <string name="all">Vše</string>
     <string name="edit">Upravit</string>
     <string name="save">Uložit</string>
-    <string name="export">Export</string>
-    <string name="imports">Import</string>
+    <string name="export">Exportovat</string>
+    <string name="imports">Importovat</string>
 
     <string name="clipboard_label">Text</string>
 
@@ -39,7 +40,7 @@
     <string name="single_stream">Toto je jeden živý stream, žádný seznam kanálů</string>
     <string name="local_video">Místní video</string>
     <string name="unknown_video">Neznámé video</string>
-    <string name="playlist">Seznam skladeb</string>
+    <string name="playlist">Seznam videí</string>
     <string name="channel_count">Seznam kanálů (%d)</string>
     <string name="search_channels">Hledat kanály</string>
     <string name="quality">Kvalita</string>
@@ -86,7 +87,7 @@
     <string name="about">O aplikaci</string>
     <string name="about_desc">Informace o aplikaci a verzi</string>
     
-    <string name="playback_behavior">Chování přehrávání</string>
+    <string name="playback_behavior">Přehrávání</string>
     <string name="controls">Ovládání</string>
     <string name="interface_control">Ovládání rozhraní</string>
     <string name="auto_play">Automatické přehrávání</string>
@@ -126,7 +127,7 @@
     <string name="dynamic_color_desc">Použít barvu tapety jako motiv aplikace</string>
     <string name="language">Jazyk</string>
     <string name="select_language">Vybrat jazyk</string>
-    <string name="follow_system">Následovat systém</string>
+    <string name="follow_system">Výchozí podle systému</string>
     <string name="system_settings">Nastavení systému</string>
 
     <string name="logcat_desc">Protokoly běhu aplikace</string>
@@ -145,6 +146,7 @@
     <plurals name="restore_success">
         <item quantity="one">Úspěšně obnovena %d položka historie</item>
         <item quantity="few">Úspěšně obnoveny %d položky historie</item>
+        <item quantity="many">Úspěšně obnoveno %d položky historie</item>
         <item quantity="other">Úspěšně obnoveno %d položek historie</item>
     </plurals>
     <string name="restore_failed">Obnovení se nezdařilo</string>
@@ -178,8 +180,8 @@
     <string name="open_source_licenses_title">Open source licence</string>
     <string name="open_source_licenses_desc_about">Zobrazit informace o open source licencích</string>
     <string name="package_name">Název balíčku</string>
-    <string name="debug_build">Debug build</string>
-    <string name="release_build">Release build</string>
+    <string name="debug_build">Ladící sestavení</string>
+    <string name="release_build">Finální sestavení</string>
     <string name="unknown_version">Neznámá verze</string>
     <string name="build_type">Typ buildu</string>
     <string name="version">Verze</string>

@@ -5,12 +5,13 @@
     <string name="clear">Bersihkan</string>
     <string name="open">Buka</string>
     <string name="close">Tutup</string>
+    <string name="on">Aktif</string>
     <string name="off">Mati</string>
     <string name="back">Kembali</string>
     <string name="cancel">Batal</string>
     <string name="undo">Urungkan</string>
     <string name="all">Semua</string>
-    <string name="edit">Edit</string>
+    <string name="edit">Ubah</string>
     <string name="save">Simpan</string>
     <string name="export">Ekspor</string>
     <string name="imports">Impor</string>
@@ -48,7 +49,7 @@
     <string name="program_list">Daftar Program</string>
     
     <string name="resolution">Resolusi</string>
-    <string name="frames">Frame (Terlewat / Total)</string>
+    <string name="frames">Frame (Hilang / Total)</string>
     <string name="video_codec">Kodek Video</string>
     <string name="audio_codec">Kodek Audio</string>
     <string name="buffer_health">Kesehatan Penyangga</string>
@@ -83,7 +84,7 @@
     <string name="about">Tentang</string>
     <string name="about_desc">Info aplikasi dan versi</string>
     
-    <string name="playback_behavior">Perilaku Pemutaran</string>
+    <string name="playback_behavior">Pemutaran</string>
     <string name="controls">Kontrol</string>
     <string name="interface_control">Kontrol Antarmuka</string>
     <string name="auto_play">Putar Otomatis</string>
@@ -111,7 +112,7 @@
     <string name="quality_preference">Preferensi Kualitas</string>
     <string name="quality_preference_default">Default (Tertinggi)</string>
     <string name="quality_preference_saver">Hemat Data</string>
-    <string name="mirror_flip">Balik Cermin</string>
+    <string name="mirror_flip">Mode Cermin</string>
     <string name="mirror_flip_desc">Balikkan video secara horizontal</string>
     <string name="decoder_hardware">Perangkat Keras</string>
     <string name="decoder_software">Perangkat Lunak</string>
@@ -123,7 +124,7 @@
     <string name="dynamic_color_desc">Gunakan warna wallpaper sebagai tema aplikasi</string>
     <string name="language">Bahasa</string>
     <string name="select_language">Pilih Bahasa</string>
-    <string name="follow_system">Ikuti Sistem</string>
+    <string name="follow_system">Default sistem</string>
     <string name="system_settings">Pengaturan Sistem</string>
 
     <string name="logcat_desc">Log runtime aplikasi</string>

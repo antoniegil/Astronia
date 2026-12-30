@@ -5,12 +5,13 @@
     <string name="clear">Kosongkan</string>
     <string name="open">Buka</string>
     <string name="close">Tutup</string>
+    <string name="on">Hidup</string>
     <string name="off">Mati</string>
     <string name="back">Kembali</string>
     <string name="cancel">Batal</string>
     <string name="undo">Buat asal</string>
     <string name="all">Semua</string>
-    <string name="edit">Edit</string>
+    <string name="edit">Sunting</string>
     <string name="save">Simpan</string>
     <string name="export">Eksport</string>
     <string name="imports">Import</string>
@@ -43,7 +44,7 @@
     <string name="channel_count">Senarai Saluran (%d)</string>
     <string name="search_channels">Cari saluran</string>
     <string name="quality">Kualiti</string>
-    <string name="auto">Auto</string>
+    <string name="auto">Automatik</string>
     <string name="bitrate">Kadar bit</string>
     <string name="program_list">Senarai Program</string>
     
@@ -83,7 +84,7 @@
     <string name="about">Perihal</string>
     <string name="about_desc">Info aplikasi dan versi</string>
     
-    <string name="playback_behavior">Tingkah Laku Main Balik</string>
+    <string name="playback_behavior">Main balik</string>
     <string name="controls">Kawalan</string>
     <string name="interface_control">Kawalan Antaramuka</string>
     <string name="auto_play">Main Automatik</string>
@@ -111,7 +112,7 @@
     <string name="quality_preference">Keutamaan Kualiti</string>
     <string name="quality_preference_default">Lalai (Tertinggi)</string>
     <string name="quality_preference_saver">Penjimat Data</string>
-    <string name="mirror_flip">Cermin Balik</string>
+    <string name="mirror_flip">Mod Cermin</string>
     <string name="mirror_flip_desc">Terbalikkan video secara mendatar</string>
     <string name="decoder_hardware">Perkakasan</string>
     <string name="decoder_software">Perisian</string>
@@ -123,7 +124,7 @@
     <string name="dynamic_color_desc">Gunakan warna hiasan latar sebagai tema aplikasi</string>
     <string name="language">Bahasa</string>
     <string name="select_language">Pilih Bahasa</string>
-    <string name="follow_system">Ikut Sistem</string>
+    <string name="follow_system">Lalai sistem</string>
     <string name="system_settings">Tetapan Sistem</string>
 
     <string name="logcat_desc">Log runtime aplikasi</string>
@@ -140,7 +141,7 @@
     <string name="restore_history">Import Sejarah</string>
     <string name="restore_history_desc">Import sejarah daripada fail sandaran</string>
     <plurals name="restore_success">
-        <item quantity="other">Berjaya memulihkan %d sejarah</item>
+        <item quantity="other">Berjaya memulihkan %d item sejarah</item>
     </plurals>
     <string name="restore_failed">Pemulihan gagal</string>
     <string name="item_deleted">Dipadam</string>
@@ -154,7 +155,7 @@
     <string name="project_homepage_desc">Lihat kod sumber dan info projek</string>
     <string name="version_release">Keluaran Versi</string>
     <string name="version_release_desc">Lihat versi terkini dan log kemas kini</string>
-    <string name="issue_feedback">Isu Github</string>
+    <string name="issue_feedback">Isu GitHub</string>
     <string name="issue_feedback_desc">Laporkan pepijat atau buat cadangan</string>
     <string name="sponsor">Penaja</string>
     <string name="sponsor_desc">Sokong melalui GitHub Sponsors</string>
@@ -174,7 +175,7 @@
     <string name="open_source_licenses_desc_about">Lihat info lesen sumber terbuka</string>
     <string name="package_name">Nama Pakej</string>
     <string name="debug_build">Binaan Debug</string>
-    <string name="release_build">Binaan Pelepasan</string>
+    <string name="release_build">Binaan Keluaran</string>
     <string name="unknown_version">Versi Tidak Diketahui</string>
     <string name="build_type">Jenis Binaan</string>
     <string name="version">Versi</string>

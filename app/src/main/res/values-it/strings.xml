@@ -5,6 +5,7 @@
     <string name="clear">Cancella</string>
     <string name="open">Apri</string>
     <string name="close">Chiudi</string>
+    <string name="on">Attivo</string>
     <string name="off">Disattivato</string>
     <string name="back">Indietro</string>
     <string name="cancel">Annulla</string>
@@ -22,7 +23,7 @@
     <string name="idle">Inattivo</string>
     <string name="playing">In riproduzione</string>
     <string name="loading">Caricamento</string>
-    <string name="buffering">Buffering</string>
+    <string name="buffering">Buffering in corso</string>
     <string name="paused">In pausa</string>
     <string name="ended">Terminato</string>
     <string name="unknown">Sconosciuto</string>
@@ -51,7 +52,7 @@
     <string name="frames">Frame (Persi / Totali)</string>
     <string name="video_codec">Codec video</string>
     <string name="audio_codec">Codec audio</string>
-    <string name="buffer_health">Salute buffer</string>
+    <string name="buffer_health">Salute del buffer</string>
     <string name="cpu_usage">Utilizzo CPU</string>
 
     <string name="history">Cronologia</string>
@@ -84,7 +85,7 @@
     <string name="about">Info</string>
     <string name="about_desc">Info app e versione</string>
     
-    <string name="playback_behavior">Comportamento riproduzione</string>
+    <string name="playback_behavior">Riproduzione</string>
     <string name="controls">Controlli</string>
     <string name="interface_control">Controllo interfaccia</string>
     <string name="auto_play">Riproduzione automatica</string>
@@ -124,7 +125,7 @@
     <string name="dynamic_color_desc">Usa i colori dello sfondo come tema dell\'app</string>
     <string name="language">Lingua</string>
     <string name="select_language">Seleziona lingua</string>
-    <string name="follow_system">Segui sistema</string>
+    <string name="follow_system">Predefinito di sistema</string>
     <string name="system_settings">Impostazioni di sistema</string>
 
     <string name="logcat_desc">Log di runtime dell\'applicazione</string>
@@ -156,7 +157,7 @@
     <string name="project_homepage_desc">Visualizza codice sorgente e info progetto</string>
     <string name="version_release">Rilascio versione</string>
     <string name="version_release_desc">Vedi ultima versione e changelog</string>
-    <string name="issue_feedback">Problemi su Github</string>
+    <string name="issue_feedback">Segnalazioni su GitHub</string>
     <string name="issue_feedback_desc">Segnala bug o suggerimenti</string>
     <string name="sponsor">Sponsorizza</string>
     <string name="sponsor_desc">Supporta tramite GitHub Sponsors</string>
@@ -165,7 +166,7 @@
     <string name="enable_auto_check_update">Abilita controllo automatico aggiornamenti</string>
     <string name="update_channel">Canale di aggiornamento</string>
     <string name="stable_channel">Stabile</string>
-    <string name="pre_release_channel">Pre-release</string>
+    <string name="pre_release_channel">Anteprima</string>
     <string name="check_for_updates">Controlla aggiornamenti</string>
     <string name="update_channel_desc">Scegli versioni stabili o pre-release</string>
     <string name="update">Aggiorna</string>
