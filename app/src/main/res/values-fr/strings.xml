@@ -72,7 +72,7 @@
     
     <string name="settings">Paramètres</string>
     <string name="player">Lecteur</string>
-    <string name="player_desc">Lecture automatique, lecture en arrière-plan, PiP</string>
+    <string name="player_desc">Lecture auto, arrière-plan, PiP</string>
     <string name="video">Vidéo</string>
     <string name="video_desc">Ratio d\'aspect, décodeur</string>
     <string name="appearance">Apparence</string>
@@ -88,21 +88,21 @@
     <string name="controls">Contrôles</string>
     <string name="interface_control">Contrôle de l\'interface</string>
     <string name="auto_play">Lecture automatique</string>
-    <string name="auto_play_desc">Lancer la lecture automatiquement à l\'ouverture</string>
+    <string name="auto_play_desc">Lire automatiquement à l\'ouverture</string>
     <string name="epg_markers">Marqueurs EPG</string>
-    <string name="epg_markers_desc">Afficher les marqueurs de segments de programme EPG sur la barre de progression</string>
+    <string name="epg_markers_desc">Marqueurs EPG sur la barre de lecture</string>
     <string name="auto_hide_controls">Masquage auto. des contrôles</string>
-    <string name="auto_hide_controls_desc">Masquer les contrôles automatiquement pendant la lecture</string>
+    <string name="auto_hide_controls_desc">Masquer les contrôles en lecture</string>
     <string name="pip">Image dans l\'image (PiP)</string>
     <string name="pip_desc">Autoriser le mode image dans l\'image</string>
     <string name="pip_unsupported">Nécessite Android 8.0 ou supérieur</string>
     <string name="background_play">Lecture en arrière-plan</string>
-    <string name="background_play_desc">Continuer la lecture en arrière-plan</string>
+    <string name="background_play_desc">Continuer en arrière-plan</string>
     <string name="background_play_battery_hint">Nécessite une exemption d\'optimisation de la batterie</string>
     <string name="battery_configuration">Configuration batterie</string>
-    <string name="battery_configuration_desc">Accorder l\'exemption de batterie pour une lecture stable en arrière-plan</string>
+    <string name="battery_configuration_desc">Exemption d\'optimisation batterie</string>
     <string name="keep_screen_on">Garder l\'écran allumé</string>
-    <string name="keep_screen_on_desc">Empêcher l\'écran de s\'éteindre pendant la lecture</string>
+    <string name="keep_screen_on_desc">Garder l\'écran actif en lecture</string>
 
     <string name="display">Affichage</string>
     <string name="decoder">Décodeur</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Accéder au réseau via un serveur proxy</string>
     <string name="playback_info">Infos de lecture</string>
-    <string name="playback_info_desc">Afficher le bouton d\'infos de lecture sur la page du lecteur</string>
+    <string name="playback_info_desc">Afficher le bouton d\'infos dans le lecteur</string>
 
     <string name="project_homepage">Page du projet</string>
     <string name="project_homepage_desc">Voir le code source et les infos</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">Signalements Github</string>
     <string name="issue_feedback_desc">Signaler des bugs ou suggestions</string>
     <string name="sponsor">Sponsoriser</string>
-    <string name="sponsor_desc">Soutenir le développement via GitHub Sponsors</string>
+    <string name="sponsor_desc">Soutenir via GitHub Sponsors</string>
     <string name="auto_check_update">Vérification automatique des mises à jour</string>
-    <string name="check_for_updates_desc">Vérifier automatiquement les mises à jour sur GitHub</string>
+    <string name="check_for_updates_desc">Vérifier les mises à jour GitHub</string>
     <string name="enable_auto_check_update">Activer la vérification automatique des mises à jour</string>
     <string name="update_channel">Canal de mise à jour</string>
     <string name="stable_channel">Stable</string>
     <string name="pre_release_channel">Pré-version</string>
     <string name="check_for_updates">Vérifier les mises à jour</string>
-    <string name="update_channel_desc">Choisir entre les versions stables ou les pré-versions avec les dernières fonctionnalités</string>
+    <string name="update_channel_desc">Versions stables ou pré-versions</string>
     <string name="update">Mettre à jour</string>
     <string name="already_latest_version">Déjà à la dernière version</string>
     <string name="check_update_failed">Échec de la vérification des mises à jour</string>

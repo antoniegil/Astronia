@@ -72,7 +72,7 @@
     
     <string name="settings">تنظیمات</string>
     <string name="player">پخش</string>
-    <string name="player_desc">پخش خودکار، پخش در پس‌زمینه، تصویر در تصویر</string>
+    <string name="player_desc">پخش خودکار، پس‌زمینه، PiP</string>
     <string name="video">ویدیو</string>
     <string name="video_desc">نسبت تصویر، رمزگشا</string>
     <string name="appearance">ظاهر</string>
@@ -88,21 +88,21 @@
     <string name="controls">کنترل‌ها</string>
     <string name="interface_control">کنترل رابط کاربری</string>
     <string name="auto_play">پخش خودکار</string>
-    <string name="auto_play_desc">شروع خودکار پخش هنگام باز کردن ویدیو</string>
+    <string name="auto_play_desc">شروع خودکار هنگام باز کردن ویدیو</string>
     <string name="epg_markers">نشانگرهای EPG</string>
-    <string name="epg_markers_desc">نمایش نشانگرهای بخش برنامه EPG در نوار پیشرفت</string>
+    <string name="epg_markers_desc">نشانگرهای EPG روی نوار پیشرفت</string>
     <string name="auto_hide_controls">مخفی کردن خودکار کنترل‌ها</string>
-    <string name="auto_hide_controls_desc">مخفی کردن خودکار نوار کنترل در حین پخش</string>
+    <string name="auto_hide_controls_desc">مخفی کردن کنترل‌ها هنگام پخش</string>
     <string name="pip">تصویر در تصویر</string>
     <string name="pip_desc">اجازه حالت تصویر در تصویر</string>
     <string name="pip_unsupported">نیاز به اندروید 8.0 یا بالاتر</string>
     <string name="background_play">پخش در پس‌زمینه</string>
-    <string name="background_play_desc">اجازه ادامه پخش در پس‌زمینه</string>
+    <string name="background_play_desc">ادامه پخش در پس‌زمینه</string>
     <string name="background_play_battery_hint">نیاز به معافیت بهینه‌سازی باتری</string>
     <string name="battery_configuration">پیکربندی باتری</string>
-    <string name="battery_configuration_desc">اعطای معافیت بهینه‌سازی باتری برای پخش پایدار در پس‌زمینه</string>
+    <string name="battery_configuration_desc">معافیت بهینه‌سازی باتری</string>
     <string name="keep_screen_on">روشن نگه داشتن صفحه</string>
-    <string name="keep_screen_on_desc">جلوگیری از خاموش شدن صفحه در حین پخش</string>
+    <string name="keep_screen_on_desc">روشن ماندن صفحه هنگام پخش</string>
 
     <string name="display">نمایش</string>
     <string name="decoder">رمزگشا</string>
@@ -149,7 +149,7 @@
     <string name="proxy">پروکسی</string>
     <string name="proxy_desc">دسترسی به شبکه از طریق سرور پروکسی</string>
     <string name="playback_info">اطلاعات پخش</string>
-    <string name="playback_info_desc">نمایش دکمه اطلاعات پخش در صفحه پخش</string>
+    <string name="playback_info_desc">نمایش دکمه اطلاعات در پخش‌کننده</string>
 
     <string name="project_homepage">صفحه اصلی پروژه</string>
     <string name="project_homepage_desc">مشاهده کد منبع و اطلاعات پروژه</string>
@@ -158,15 +158,15 @@
     <string name="issue_feedback">مسائل GitHub</string>
     <string name="issue_feedback_desc">گزارش خطا یا پیشنهاد بهبود</string>
     <string name="sponsor">حمایت مالی</string>
-    <string name="sponsor_desc">از این برنامه از طریق GitHub Sponsors حمایت کنید</string>
+    <string name="sponsor_desc">حمایت از طریق GitHub Sponsors</string>
     <string name="auto_check_update">بررسی خودکار به‌روزرسانی</string>
-    <string name="check_for_updates_desc">بررسی خودکار به‌روزرسانی‌های ارائه شده از GitHub</string>
+    <string name="check_for_updates_desc">بررسی خودکار به‌روزرسانی GitHub</string>
     <string name="enable_auto_check_update">فعال کردن بررسی خودکار به‌روزرسانی</string>
     <string name="update_channel">کانال به‌روزرسانی</string>
     <string name="stable_channel">پایدار</string>
     <string name="pre_release_channel">پیش‌انتشار</string>
     <string name="check_for_updates">بررسی به‌روزرسانی</string>
-    <string name="update_channel_desc">انتخاب نسخه پایدار یا نسخه پیش‌انتشار با جدیدترین ویژگی‌ها</string>
+    <string name="update_channel_desc">انتخاب نسخه پایدار یا پیش‌انتشار</string>
     <string name="update">به‌روزرسانی</string>
     <string name="already_latest_version">در حال حاضر آخرین نسخه است</string>
     <string name="check_update_failed">بررسی به‌روزرسانی ناموفق</string>

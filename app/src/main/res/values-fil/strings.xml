@@ -72,7 +72,7 @@
     
     <string name="settings">Mga setting</string>
     <string name="player">Player</string>
-    <string name="player_desc">Awtomatikong pag-play, pag-play sa background, picture-in-picture</string>
+    <string name="player_desc">Auto-play, background, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Aspect ratio, decoder</string>
     <string name="appearance">Hitsura</string>
@@ -88,21 +88,21 @@
     <string name="controls">Mga kontrol</string>
     <string name="interface_control">Kontrol ng interface</string>
     <string name="auto_play">Awtomatikong pag-play</string>
-    <string name="auto_play_desc">Awtomatikong magsimula ng pag-play kapag binuksan ang video</string>
+    <string name="auto_play_desc">Auto-play pagkabukas ng video</string>
     <string name="epg_markers">Mga EPG marker</string>
-    <string name="epg_markers_desc">Ipakita ang mga EPG program segment marker sa progress bar</string>
+    <string name="epg_markers_desc">Ipakita ang EPG markers sa progress bar</string>
     <string name="auto_hide_controls">Awtomatikong itago ang mga kontrol</string>
-    <string name="auto_hide_controls_desc">Awtomatikong itago ang control bar habang nagpe-play</string>
+    <string name="auto_hide_controls_desc">Itago ang mga kontrol habang nagpe-play</string>
     <string name="pip">Picture-in-picture</string>
     <string name="pip_desc">Payagan ang picture-in-picture mode</string>
     <string name="pip_unsupported">Kailangan ng Android 8.0 o mas mataas</string>
     <string name="background_play">Pag-play sa background</string>
-    <string name="background_play_desc">Payagan ang patuloy na pag-play sa background</string>
+    <string name="background_play_desc">Magpatuloy mag-play sa background</string>
     <string name="background_play_battery_hint">Kailangan ng exemption sa battery optimization</string>
     <string name="battery_configuration">Pagsasaayos ng baterya</string>
-    <string name="battery_configuration_desc">Magbigay ng exemption sa battery optimization para sa matatag na pag-play sa background</string>
+    <string name="battery_configuration_desc">Exemption sa battery optimization</string>
     <string name="keep_screen_on">Panatilihing nakabukas ang screen</string>
-    <string name="keep_screen_on_desc">Pigilan ang screen na mamatay habang nagpe-play</string>
+    <string name="keep_screen_on_desc">Panatilihing bukas ang screen</string>
 
     <string name="display">Display</string>
     <string name="decoder">Decoder</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">I-access ang network sa pamamagitan ng proxy server</string>
     <string name="playback_info">Impormasyon sa pag-playback</string>
-    <string name="playback_info_desc">Ipakita ang button ng impormasyon sa pag-playback sa page ng player</string>
+    <string name="playback_info_desc">Ipakita ang info button sa player</string>
 
     <string name="project_homepage">Homepage ng proyekto</string>
     <string name="project_homepage_desc">Tingnan ang source code at impormasyon ng proyekto</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">GitHub Issues</string>
     <string name="issue_feedback_desc">Mag-ulat ng bug o magmungkahi ng pagpapabuti</string>
     <string name="sponsor">Sponsor</string>
-    <string name="sponsor_desc">Suportahan ang app na ito sa pamamagitan ng GitHub Sponsors</string>
+    <string name="sponsor_desc">Suportahan sa GitHub Sponsors</string>
     <string name="auto_check_update">Awtomatikong pagsuri ng update</string>
-    <string name="check_for_updates_desc">Awtomatikong suriin ang mga update mula sa GitHub</string>
+    <string name="check_for_updates_desc">Awtomatikong tingnan sa GitHub</string>
     <string name="enable_auto_check_update">Paganahin ang awtomatikong pagsuri ng update</string>
     <string name="update_channel">Channel ng update</string>
     <string name="stable_channel">Stable</string>
     <string name="pre_release_channel">Pre-release</string>
     <string name="check_for_updates">Suriin ang mga update</string>
-    <string name="update_channel_desc">Pumili ng stable na bersyon o pre-release na bersyon na may pinakabagong features</string>
+    <string name="update_channel_desc">Pumili ng stable o pre-release</string>
     <string name="update">I-update</string>
     <string name="already_latest_version">Pinakabagong bersyon na</string>
     <string name="check_update_failed">Nabigo ang pagsuri ng update</string>

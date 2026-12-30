@@ -72,7 +72,7 @@
     
     <string name="settings">Ajustes</string>
     <string name="player">Reproductor</string>
-    <string name="player_desc">Reproducción automática, reproducción en segundo plano, PiP</string>
+    <string name="player_desc">Auto-reproducción, segundo plano, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Relación de aspecto, decodificador</string>
     <string name="appearance">Apariencia</string>
@@ -88,21 +88,21 @@
     <string name="controls">Controles</string>
     <string name="interface_control">Control de interfaz</string>
     <string name="auto_play">Reproducción automática</string>
-    <string name="auto_play_desc">Iniciar reproducción automáticamente al abrir video</string>
+    <string name="auto_play_desc">Reproducir al abrir el video</string>
     <string name="epg_markers">Marcadores EPG</string>
-    <string name="epg_markers_desc">Mostrar marcadores de segmentos de programa EPG en la barra de progreso</string>
+    <string name="epg_markers_desc">Marcadores EPG en barra de progreso</string>
     <string name="auto_hide_controls">Ocultar controles automáticamente</string>
-    <string name="auto_hide_controls_desc">Ocultar controles automáticamente durante la reproducción</string>
+    <string name="auto_hide_controls_desc">Ocultar controles al reproducir</string>
     <string name="pip">Imagen en imagen (PiP)</string>
     <string name="pip_desc">Permitir modo imagen en imagen</string>
     <string name="pip_unsupported">Requiere Android 8.0 o superior</string>
     <string name="background_play">Reproducción en segundo plano</string>
-    <string name="background_play_desc">Permitir que la reproducción continúe en segundo plano</string>
+    <string name="background_play_desc">Seguir reproduciendo en segundo plano</string>
     <string name="background_play_battery_hint">Requiere exención de optimización de batería</string>
     <string name="battery_configuration">Configuración de batería</string>
-    <string name="battery_configuration_desc">Permitir uso sin restricciones de batería para una reproducción estable</string>
+    <string name="battery_configuration_desc">Eximir de optimización de batería</string>
     <string name="keep_screen_on">Mantener pantalla encendida</string>
-    <string name="keep_screen_on_desc">Evitar que la pantalla se apague durante la reproducción</string>
+    <string name="keep_screen_on_desc">Mantener pantalla activa al reproducir</string>
 
     <string name="display">Pantalla</string>
     <string name="decoder">Decodificador</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Acceder a la red a través de servidor proxy</string>
     <string name="playback_info">Información de reproducción</string>
-    <string name="playback_info_desc">Mostrar botón de información de reproducción en la página del reproductor</string>
+    <string name="playback_info_desc">Mostrar botón de info en reproductor</string>
 
     <string name="project_homepage">Página del proyecto</string>
     <string name="project_homepage_desc">Ver código fuente e info del proyecto</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">Problemas de Github</string>
     <string name="issue_feedback_desc">Reportar errores o sugerencias</string>
     <string name="sponsor">Patrocinar</string>
-    <string name="sponsor_desc">Apoyar el desarrollo vía GitHub Sponsors</string>
+    <string name="sponsor_desc">Apoyar vía GitHub Sponsors</string>
     <string name="auto_check_update">Comprobación automática de actualizaciones</string>
-    <string name="check_for_updates_desc">Buscar actualizaciones automáticamente en GitHub</string>
+    <string name="check_for_updates_desc">Buscar actualizaciones en GitHub</string>
     <string name="enable_auto_check_update">Activar comprobación automática de actualizaciones</string>
     <string name="update_channel">Canal de actualización</string>
     <string name="stable_channel">Estable</string>
     <string name="pre_release_channel">Pre-lanzamiento</string>
     <string name="check_for_updates">Buscar actualizaciones</string>
-    <string name="update_channel_desc">Elegir entre versiones estables o pre-lanzamientos con nuevas funciones</string>
+    <string name="update_channel_desc">Elegir versión estable o preliminar</string>
     <string name="update">Actualizar</string>
     <string name="already_latest_version">Ya tienes la última versión</string>
     <string name="check_update_failed">Error al buscar actualizaciones</string>

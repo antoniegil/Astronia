@@ -76,7 +76,7 @@
     
     <string name="settings">الإعدادات</string>
     <string name="player">المشغل</string>
-    <string name="player_desc">تشغيل تلقائي، تشغيل في الخلفية، PiP</string>
+    <string name="player_desc">تشغيل تلقائي، خلفية، PiP</string>
     <string name="video">الفيديو</string>
     <string name="video_desc">نسبة العرض، أداة فك التشفير</string>
     <string name="appearance">المظهر</string>
@@ -92,21 +92,21 @@
     <string name="controls">التحكم</string>
     <string name="interface_control">التحكم في الواجهة</string>
     <string name="auto_play">تشغيل تلقائي</string>
-    <string name="auto_play_desc">بدء التشغيل تلقائياً عند فتح الفيديو</string>
+    <string name="auto_play_desc">تشغيل تلقائي عند فتح الفيديو</string>
     <string name="epg_markers">علامات EPG</string>
-    <string name="epg_markers_desc">عرض علامات قطاعات برامج EPG على شريط التقدم</string>
+    <string name="epg_markers_desc">عرض علامات EPG على شريط التقدم</string>
     <string name="auto_hide_controls">إخفاء أدوات التحكم تلقائياً</string>
-    <string name="auto_hide_controls_desc">إخفاء أدوات التحكم تلقائياً أثناء التشغيل</string>
+    <string name="auto_hide_controls_desc">إخفاء التحكم أثناء التشغيل</string>
     <string name="pip">صورة داخل صورة (PiP)</string>
     <string name="pip_desc">السماح بوضع صورة داخل صورة</string>
     <string name="pip_unsupported">يتطلب إصدار أندرويد 8.0 أو أحدث</string>
     <string name="background_play">التشغيل في الخلفية</string>
-    <string name="background_play_desc">السماح باستمرار التشغيل في الخلفية</string>
+    <string name="background_play_desc">متابعة التشغيل في الخلفية</string>
     <string name="background_play_battery_hint">يتطلب استثناءً من تحسين البطارية</string>
     <string name="battery_configuration">إعدادات البطارية</string>
-    <string name="battery_configuration_desc">منح استثناء من تحسين البطارية لضمان استقرار التشغيل في الخلفية</string>
+    <string name="battery_configuration_desc">استثناء تحسين البطارية للخلفية</string>
     <string name="keep_screen_on">إبقاء الشاشة مضاءة</string>
-    <string name="keep_screen_on_desc">منع إيقاف تشغيل الشاشة أثناء التشغيل</string>
+    <string name="keep_screen_on_desc">إبقاء الشاشة مضاءة أثناء التشغيل</string>
 
     <string name="display">العرض</string>
     <string name="decoder">فك التشفير</string>
@@ -154,7 +154,7 @@
     <string name="proxy">الوكيل</string>
     <string name="proxy_desc">الوصول إلى الشبكة عبر خادم وكيل</string>
     <string name="playback_info">معلومات التشغيل</string>
-    <string name="playback_info_desc">عرض زر معلومات التشغيل على صفحة المشغل</string>
+    <string name="playback_info_desc">عرض زر المعلومات في المشغل</string>
 
     <string name="project_homepage">الصفحة الرئيسية للمشروع</string>
     <string name="project_homepage_desc">عرض كود المصدر ومعلومات المشروع</string>
@@ -163,15 +163,15 @@
     <string name="issue_feedback">مشاكل GitHub</string>
     <string name="issue_feedback_desc">الإبلاغ عن أخطاء أو تقديم اقتراحات</string>
     <string name="sponsor">الدعم (Sponsor)</string>
-    <string name="sponsor_desc">دعم التطوير عبر GitHub Sponsors</string>
+    <string name="sponsor_desc">الدعم عبر GitHub Sponsors</string>
     <string name="auto_check_update">التحقق التلقائي من التحديثات</string>
-    <string name="check_for_updates_desc">التحقق تلقائياً من التحديثات من GitHub</string>
+    <string name="check_for_updates_desc">فحص تحديثات GitHub تلقائياً</string>
     <string name="enable_auto_check_update">تفعيل التحقق التلقائي من التحديثات</string>
     <string name="update_channel">قناة التحديث</string>
     <string name="stable_channel">المستقرة</string>
     <string name="pre_release_channel">التجريبية (Pre-release)</string>
     <string name="check_for_updates">التحقق من وجود تحديثات</string>
-    <string name="update_channel_desc">اختر بين الإصدارات المستقرة أو الإصدارات التجريبية التي تحتوي على أحدث الميزات</string>
+    <string name="update_channel_desc">اختر الإصدار المستقر أو التجريبي</string>
     <string name="update">تحديث</string>
     <string name="already_latest_version">أنت تستخدم أحدث إصدار بالفعل</string>
     <string name="check_update_failed">فشل التحقق من وجود تحديثات</string>

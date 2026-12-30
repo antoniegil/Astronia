@@ -72,7 +72,7 @@
     
     <string name="settings">সেটিংস</string>
     <string name="player">প্লেয়ার</string>
-    <string name="player_desc">অটো প্লে, ব্যাকগ্রাউন্ড প্লে, PiP</string>
+    <string name="player_desc">অটো প্লে, ব্যাকগ্রাউন্ড, PiP</string>
     <string name="video">ভিডিও</string>
     <string name="video_desc">অ্যাসপেক্ট রেশিও, ডিকোডার</string>
     <string name="appearance">চেহারা</string>
@@ -88,21 +88,21 @@
     <string name="controls">কন্ট্রোল</string>
     <string name="interface_control">ইন্টারফেস নিয়ন্ত্রণ</string>
     <string name="auto_play">অটো প্লে</string>
-    <string name="auto_play_desc">ভিডিও খোলার সাথে সাথে স্বয়ংক্রিয়ভাবে চালানো শুরু করুন</string>
+    <string name="auto_play_desc">ভিডিও খুললে স্বয়ংক্রিয় প্লে</string>
     <string name="epg_markers">EPG মার্কার</string>
-    <string name="epg_markers_desc">প্রগ্রেস বারে EPG প্রোগ্রাম সেগমেন্ট মার্কার দেখান</string>
+    <string name="epg_markers_desc">প্রগ্রেস বারে EPG মার্কার দেখান</string>
     <string name="auto_hide_controls">কন্ট্রোল স্বয়ংক্রিয়ভাবে লুকান</string>
-    <string name="auto_hide_controls_desc">প্লেব্যাক চলাকালীন স্বয়ংক্রিয়ভাবে কন্ট্রোলগুলো লুকান</string>
+    <string name="auto_hide_controls_desc">প্লেব্যাকের সময় কন্ট্রোল লুকান</string>
     <string name="pip">পিকচার ইন পিকচার (PiP)</string>
     <string name="pip_desc">পিকচার-ইন-পিকচার মোড অনুমতি দিন</string>
     <string name="pip_unsupported">অ্যান্ড্রয়েড ৮.০ বা তার বেশি প্রয়োজন</string>
     <string name="background_play">ব্যাকগ্রাউন্ড প্লে</string>
-    <string name="background_play_desc">ব্যাকগ্রাউন্ডে প্লেব্যাক চালিয়ে যাওয়ার অনুমতি দিন</string>
+    <string name="background_play_desc">ব্যাকগ্রাউন্ডে প্লে চালিয়ে যান</string>
     <string name="background_play_battery_hint">ব্যাটারি অপ্টিমাইজেশন ছাড় প্রয়োজন</string>
     <string name="battery_configuration">ব্যাটারি কনফিগারেশন</string>
-    <string name="battery_configuration_desc">স্থিতিশীল ব্যাকগ্রাউন্ড প্লেব্যাকের জন্য ব্যাটারি অপ্টিমাইজেশন ছাড় দিন</string>
+    <string name="battery_configuration_desc">ব্যাটারি অপ্টিমাইজেশন ছাড় দিন</string>
     <string name="keep_screen_on">স্ক্রিন চালু রাখুন</string>
-    <string name="keep_screen_on_desc">প্লেব্যাক চলাকালীন স্ক্রিন বন্ধ হওয়া থেকে প্রতিরোধ করুন</string>
+    <string name="keep_screen_on_desc">প্লেব্যাকের সময় স্ক্রিন চালু রাখুন</string>
 
     <string name="display">ডিসপ্লে</string>
     <string name="decoder">ডিকোডার</string>
@@ -150,7 +150,7 @@
     <string name="proxy">প্রক্সি</string>
     <string name="proxy_desc">প্রক্সি সার্ভারের মাধ্যমে নেটওয়ার্ক ব্যবহার করুন</string>
     <string name="playback_info">প্লেব্যাক তথ্য</string>
-    <string name="playback_info_desc">প্লেয়ার পেজে প্লেব্যাক তথ্য বোতাম দেখান</string>
+    <string name="playback_info_desc">প্লেয়ারে তথ্য বোতাম দেখান</string>
 
     <string name="project_homepage">প্রজেক্ট হোমপেজ</string>
     <string name="project_homepage_desc">সোর্স কোড এবং প্রজেক্টের তথ্য দেখুন</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">Github ইস্যু</string>
     <string name="issue_feedback_desc">বাগ রিপোর্ট বা পরামর্শ দিন</string>
     <string name="sponsor">স্পন্সর</string>
-    <string name="sponsor_desc">GitHub Sponsors-এর মাধ্যমে সাহায্য করুন</string>
+    <string name="sponsor_desc">GitHub Sponsors-এ সহায়তা করুন</string>
     <string name="auto_check_update">স্বয়ংক্রিয় আপডেট চেক</string>
-    <string name="check_for_updates_desc">স্বয়ংক্রিয়ভাবে GitHub থেকে আপডেট চেক করুন</string>
+    <string name="check_for_updates_desc">GitHub আপডেট স্বয়ংক্রিয় পরীক্ষা</string>
     <string name="enable_auto_check_update">স্বয়ংক্রিয় আপডেট চেক সক্ষম করুন</string>
     <string name="update_channel">আপডেট চ্যানেল</string>
     <string name="stable_channel">স্টেবল (Stable)</string>
     <string name="pre_release_channel">প্রি-রিলিজ (Pre-release)</string>
     <string name="check_for_updates">আপডেটের জন্য চেক করুন</string>
-    <string name="update_channel_desc">স্থিতিশীল রিলিজ বা নতুন ফিচারের প্রি-রিলিজ ভার্সনের মধ্যে বেছে নিন</string>
+    <string name="update_channel_desc">স্থিতিশীল বা প্রি-রিলিজ বেছে নিন</string>
     <string name="update">আপডেট</string>
     <string name="already_latest_version">ইতিমধ্যেই লেটেস্ট ভার্সন ব্যবহার করছেন</string>
     <string name="check_update_failed">আপডেট চেক করতে ব্যর্থ হয়েছে</string>

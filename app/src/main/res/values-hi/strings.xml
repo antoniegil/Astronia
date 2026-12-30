@@ -72,7 +72,7 @@
     
     <string name="settings">सेटिंग्स</string>
     <string name="player">प्लेयर</string>
-    <string name="player_desc">ऑटो प्ले, बैकग्राउंड प्ले, PiP</string>
+    <string name="player_desc">ऑटो प्ले, बैकग्राउंड, PiP</string>
     <string name="video">वीडियो</string>
     <string name="video_desc">एस्पेक्ट रेशियो, डिकोडर</string>
     <string name="appearance">दिखावट</string>
@@ -88,21 +88,21 @@
     <string name="controls">नियंत्रण</string>
     <string name="interface_control">इंटरफेस नियंत्रण</string>
     <string name="auto_play">ऑटो प्ले</string>
-    <string name="auto_play_desc">वीडियो खोलते समय स्वचालित रूप से चलाना शुरू करें</string>
+    <string name="auto_play_desc">वीडियो खुलते ही अपने आप चलाएं</string>
     <string name="epg_markers">EPG मार्कर</string>
-    <string name="epg_markers_desc">प्रोग्रेस बार पर EPG प्रोग्राम सेगमेंट मार्कर दिखाएं</string>
+    <string name="epg_markers_desc">प्रोग्रेस बार पर EPG मार्कर दिखाएं</string>
     <string name="auto_hide_controls">कंट्रोल्स स्वचालित रूप से छिपाएं</string>
-    <string name="auto_hide_controls_desc">प्लेबैक के दौरान कंट्रोल्स को स्वचालित रूप से छिपाएं</string>
+    <string name="auto_hide_controls_desc">प्लेबैक के दौरान कंट्रोल छिपाएं</string>
     <string name="pip">पिक्चर इन पिक्चर</string>
     <string name="pip_desc">पिक्चर-इन-पिक्चर मोड की अनुमति दें</string>
     <string name="pip_unsupported">इसके लिए Android 8.0 या उच्चतर की आवश्यकता है</string>
     <string name="background_play">बैकग्राउंड प्ले</string>
-    <string name="background_play_desc">बैकग्राउंड में प्लेबैक जारी रखने की अनुमति दें</string>
+    <string name="background_play_desc">बैकग्राउंड में प्ले जारी रखें</string>
     <string name="background_play_battery_hint">इसके लिए बैटरी ऑप्टिमाइज़ेशन छूट की आवश्यकता है</string>
     <string name="battery_configuration">बैटरी कॉन्फ़िगरेशन</string>
-    <string name="battery_configuration_desc">स्थिर बैकग्राउंड प्लेबैक के लिए बैटरी ऑप्टिमाइज़ेशन छूट प्रदान करें</string>
+    <string name="battery_configuration_desc">बैटरी ऑप्टिमाइज़ेशन छूट दें</string>
     <string name="keep_screen_on">स्क्रीन को चालू रखें</string>
-    <string name="keep_screen_on_desc">प्लेबैक के दौरान स्क्रीन को बंद होने से रोकें</string>
+    <string name="keep_screen_on_desc">प्लेबैक के दौरान स्क्रीन चालू रखें</string>
 
     <string name="display">डिस्प्ले</string>
     <string name="decoder">डिकोडर</string>
@@ -150,7 +150,7 @@
     <string name="proxy">प्रॉक्सी</string>
     <string name="proxy_desc">प्रॉक्सी सर्वर के माध्यम से नेटवर्क एक्सेस करें</string>
     <string name="playback_info">प्लेबैक जानकारी</string>
-    <string name="playback_info_desc">प्लेयर पेज पर प्लेबैक जानकारी बटन दिखाएं</string>
+    <string name="playback_info_desc">प्लेयर में जानकारी बटन दिखाएं</string>
 
     <string name="project_homepage">प्रोजेक्ट होमपेज</string>
     <string name="project_homepage_desc">सोर्स कोड और प्रोजेक्ट जानकारी देखें</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">Github इश्यूज</string>
     <string name="issue_feedback_desc">बग रिपोर्ट करें या सुझाव दें</string>
     <string name="sponsor">प्रायोजक (Sponsor)</string>
-    <string name="sponsor_desc">GitHub Sponsors के माध्यम से विकास का समर्थन करें</string>
+    <string name="sponsor_desc">GitHub Sponsors से सहायता करें</string>
     <string name="auto_check_update">स्वचालित अपडेट जांच</string>
-    <string name="check_for_updates_desc">GitHub से अपडेट के लिए स्वचालित रूप से जांच करें</string>
+    <string name="check_for_updates_desc">GitHub अपडेट स्वचालित जांचें</string>
     <string name="enable_auto_check_update">स्वचालित अपडेट जांच सक्षम करें</string>
     <string name="update_channel">अपडेट चैनल</string>
     <string name="stable_channel">स्टेबल</string>
     <string name="pre_release_channel">प्री-रिलीज़</string>
     <string name="check_for_updates">अपडेट की जांच करें</string>
-    <string name="update_channel_desc">स्टेबल रिलीज़ या नवीनतम फीचर्स वाले प्री-रिलीज़ वर्ज़न के बीच चुनें</string>
+    <string name="update_channel_desc">स्टेबल या प्री-रिलीज़ चुनें</string>
     <string name="update">अपडेट</string>
     <string name="already_latest_version">पहले से ही नवीनतम वर्ज़न पर है</string>
     <string name="check_update_failed">अपडेट की जांच करने में विफल</string>

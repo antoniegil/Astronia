@@ -72,7 +72,7 @@
     
     <string name="settings">Instellingen</string>
     <string name="player">Speler</string>
-    <string name="player_desc">Automatisch afspelen, achtergrond afspelen, beeld-in-beeld</string>
+    <string name="player_desc">Auto-afspelen, achtergrond, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Beeldverhouding, decoder</string>
     <string name="appearance">Uiterlijk</string>
@@ -88,21 +88,21 @@
     <string name="controls">Bediening</string>
     <string name="interface_control">Interfacebediening</string>
     <string name="auto_play">Automatisch afspelen</string>
-    <string name="auto_play_desc">Afspelen automatisch starten bij openen video</string>
+    <string name="auto_play_desc">Automatisch starten bij openen</string>
     <string name="epg_markers">EPG-markeringen</string>
-    <string name="epg_markers_desc">EPG-programmasegmentmarkeringen weergeven op voortgangsbalk</string>
+    <string name="epg_markers_desc">EPG-markeringen op voortgangsbalk</string>
     <string name="auto_hide_controls">Bedieningsbalk automatisch verbergen</string>
-    <string name="auto_hide_controls_desc">Bedieningsbalk automatisch verbergen tijdens afspelen</string>
+    <string name="auto_hide_controls_desc">Bediening verbergen tijdens afspelen</string>
     <string name="pip">Beeld-in-beeld</string>
     <string name="pip_desc">Beeld-in-beeld-modus toestaan</string>
     <string name="pip_unsupported">Vereist Android 8.0 of hoger</string>
     <string name="background_play">Afspelen op achtergrond</string>
-    <string name="background_play_desc">Afspelen toestaan op de achtergrond</string>
+    <string name="background_play_desc">Doorspelen op de achtergrond</string>
     <string name="background_play_battery_hint">Vereist uitzondering op batterij-optimalisatie</string>
     <string name="battery_configuration">Batterijconfiguratie</string>
-    <string name="battery_configuration_desc">Uitzondering op batterij-optimalisatie verlenen voor stabiel afspelen op achtergrond</string>
+    <string name="battery_configuration_desc">Uitzondering batterij-optimalisatie</string>
     <string name="keep_screen_on">Scherm aan houden</string>
-    <string name="keep_screen_on_desc">Voorkomen dat scherm uitgaat tijdens afspelen</string>
+    <string name="keep_screen_on_desc">Scherm aan houden tijdens afspelen</string>
 
     <string name="display">Weergave</string>
     <string name="decoder">Decoder</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Netwerktoegang via proxyserver</string>
     <string name="playback_info">Afspeelinfo</string>
-    <string name="playback_info_desc">Afspeelinfoknop weergeven op afspeelpagina</string>
+    <string name="playback_info_desc">Infoknop in speler weergeven</string>
 
     <string name="project_homepage">Project-homepage</string>
     <string name="project_homepage_desc">Broncode en projectinfo bekijken</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">Github Issues</string>
     <string name="issue_feedback_desc">Fouten melden of suggesties doen</string>
     <string name="sponsor">Sponsoren</string>
-    <string name="sponsor_desc">Ondersteun deze app via GitHub Sponsors</string>
+    <string name="sponsor_desc">Steun via GitHub Sponsors</string>
     <string name="auto_check_update">Automatisch controleren op updates</string>
-    <string name="check_for_updates_desc">Automatisch controleren op updates via GitHub</string>
+    <string name="check_for_updates_desc">Automatisch op GitHub controleren</string>
     <string name="enable_auto_check_update">Auto-updatecontrole inschakelen</string>
     <string name="update_channel">Updatekanaal</string>
     <string name="stable_channel">Stabiel</string>
     <string name="pre_release_channel">Preview</string>
     <string name="check_for_updates">Controleren op updates</string>
-    <string name="update_channel_desc">Kies tussen stabiele releases of pre-release versies met de nieuwste functies</string>
+    <string name="update_channel_desc">Kies stabiele of pre-release versies</string>
     <string name="update">Updaten</string>
     <string name="already_latest_version">Al de nieuwste versie</string>
     <string name="check_update_failed">Controleren op updates mislukt</string>

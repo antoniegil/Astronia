@@ -72,7 +72,7 @@
     
     <string name="settings">Ayarlar</string>
     <string name="player">Oynatıcı</string>
-    <string name="player_desc">Otomatik oynatma, arka planda oynatma, PiP</string>
+    <string name="player_desc">Otomatik, arka plan, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">En-boy oranı, kod çözücü</string>
     <string name="appearance">Görünüm</string>
@@ -88,21 +88,21 @@
     <string name="controls">Kontroller</string>
     <string name="interface_control">Arayüz Kontrolü</string>
     <string name="auto_play">Otomatik Oynat</string>
-    <string name="auto_play_desc">Videoyu açarken otomatik olarak oynatmaya başla</string>
+    <string name="auto_play_desc">Video açılınca otomatik oynat</string>
     <string name="epg_markers">EPG İşaretleri</string>
-    <string name="epg_markers_desc">İlerleme çubuğunda EPG program bölümü işaretlerini göster</string>
+    <string name="epg_markers_desc">İlerleme çubuğunda EPG işaretleri</string>
     <string name="auto_hide_controls">Kontrolleri Otomatik Gizle</string>
-    <string name="auto_hide_controls_desc">Oynatma sırasında kontrolleri otomatik olarak gizle</string>
+    <string name="auto_hide_controls_desc">Oynatırken kontrolleri gizle</string>
     <string name="pip">Resim içinde Resim (PiP)</string>
     <string name="pip_desc">Resim içinde resim moduna izin ver</string>
     <string name="pip_unsupported">Android 8.0 veya daha yükseğini gerektirir</string>
     <string name="background_play">Arka Planda Oynatma</string>
-    <string name="background_play_desc">Oynatmanın arka planda devam etmesine izin ver</string>
+    <string name="background_play_desc">Arka planda oynatmaya devam et</string>
     <string name="background_play_battery_hint">Pil optimizasyonu muafiyeti gerektirir</string>
     <string name="battery_configuration">Pil Yapılandırması</string>
-    <string name="battery_configuration_desc">Kararlı arka plan oynatımı için pil optimizasyonu muafiyeti verin</string>
+    <string name="battery_configuration_desc">Pil optimizasyonu muafiyeti ver</string>
     <string name="keep_screen_on">Ekranı Açık Tut</string>
-    <string name="keep_screen_on_desc">Oynatma sırasında ekranın kapanmasını engelle</string>
+    <string name="keep_screen_on_desc">Oynatırken ekranı açık tut</string>
 
     <string name="display">Ekran</string>
     <string name="decoder">Kod Çözücü</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Vekil Sunucu</string>
     <string name="proxy_desc">Ağa proxy sunucusu üzerinden erişin</string>
     <string name="playback_info">Oynatma Bilgisi</string>
-    <string name="playback_info_desc">Oynatma sayfasında oynatma bilgisi düğmesini göster</string>
+    <string name="playback_info_desc">Oynatıcıda bilgi düğmesini göster</string>
 
     <string name="project_homepage">Proje Ana Sayfası</string>
     <string name="project_homepage_desc">Kaynak kodunu ve proje bilgisini görüntüle</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">Github Sorunları</string>
     <string name="issue_feedback_desc">Hataları veya önerileri bildirin</string>
     <string name="sponsor">Sponsor Ol</string>
-    <string name="sponsor_desc">GitHub Sponsorları aracılığıyla geliştirmeyi destekleyin</string>
+    <string name="sponsor_desc">GitHub Sponsors ile destekle</string>
     <string name="auto_check_update">Otomatik Güncelleme Kontrolü</string>
-    <string name="check_for_updates_desc">GitHub\'dan güncellemeleri otomatik olarak kontrol et</string>
+    <string name="check_for_updates_desc">GitHub güncellemelerini denetle</string>
     <string name="enable_auto_check_update">Otomatik Güncelleme Kontrolünü Etkinleştir</string>
     <string name="update_channel">Güncelleme Kanalı</string>
     <string name="stable_channel">Kararlı (Stable)</string>
     <string name="pre_release_channel">Ön sürüm (Pre-release)</string>
     <string name="check_for_updates">Güncellemeleri Denetle</string>
-    <string name="update_channel_desc">Kararlı sürümler veya en son özelliklere sahip ön sürümler arasından seçim yapın</string>
+    <string name="update_channel_desc">Kararlı veya ön sürümleri seçin</string>
     <string name="update">Güncelle</string>
     <string name="already_latest_version">Zaten en son sürümde</string>
     <string name="check_update_failed">Güncellemeler kontrol edilemedi</string>

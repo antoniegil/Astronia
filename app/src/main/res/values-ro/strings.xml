@@ -73,7 +73,7 @@
     
     <string name="settings">Setări</string>
     <string name="player">Player</string>
-    <string name="player_desc">Redare automată, redare în fundal, picture-in-picture</string>
+    <string name="player_desc">Redare automată, fundal, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Raport aspect, decodor</string>
     <string name="appearance">Aspect</string>
@@ -89,21 +89,21 @@
     <string name="controls">Controale</string>
     <string name="interface_control">Control interfață</string>
     <string name="auto_play">Redare automată</string>
-    <string name="auto_play_desc">Începe redarea automat la deschiderea video-ului</string>
+    <string name="auto_play_desc">Redare automată la deschidere</string>
     <string name="epg_markers">Marcatori EPG</string>
-    <string name="epg_markers_desc">Afișează marcatori de segmente program EPG pe bara de progres</string>
+    <string name="epg_markers_desc">Marcatori EPG pe bara de progres</string>
     <string name="auto_hide_controls">Ascunde bara de control automat</string>
-    <string name="auto_hide_controls_desc">Ascunde bara de control automat în timpul redării</string>
+    <string name="auto_hide_controls_desc">Ascunde controalele în redare</string>
     <string name="pip">Picture-in-picture</string>
     <string name="pip_desc">Permite modul picture-in-picture</string>
     <string name="pip_unsupported">Necesită Android 8.0 sau mai nou</string>
     <string name="background_play">Redare în fundal</string>
-    <string name="background_play_desc">Permite continuarea redării în fundal</string>
+    <string name="background_play_desc">Continuă redarea în fundal</string>
     <string name="background_play_battery_hint">Necesită excepție de la optimizarea bateriei</string>
     <string name="battery_configuration">Configurare baterie</string>
-    <string name="battery_configuration_desc">Acordă excepție de la optimizarea bateriei pentru redare stabilă în fundal</string>
+    <string name="battery_configuration_desc">Excepție optimizare baterie</string>
     <string name="keep_screen_on">Menține ecranul aprins</string>
-    <string name="keep_screen_on_desc">Împiedică stingerea ecranului în timpul redării</string>
+    <string name="keep_screen_on_desc">Ține ecranul aprins la redare</string>
 
     <string name="display">Afișare</string>
     <string name="decoder">Decodor</string>
@@ -152,7 +152,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Acces la rețea prin server proxy</string>
     <string name="playback_info">Informații redare</string>
-    <string name="playback_info_desc">Afișează buton informații redare pe pagina de redare</string>
+    <string name="playback_info_desc">Afișează butonul info în player</string>
 
     <string name="project_homepage">Pagina proiectului</string>
     <string name="project_homepage_desc">Vezi codul sursă și informații despre proiect</string>
@@ -161,15 +161,15 @@
     <string name="issue_feedback">Probleme Github</string>
     <string name="issue_feedback_desc">Raportează bug sau fă o sugestie</string>
     <string name="sponsor">Sponsor</string>
-    <string name="sponsor_desc">Susține această aplicație prin GitHub Sponsors</string>
+    <string name="sponsor_desc">Susține prin GitHub Sponsors</string>
     <string name="auto_check_update">Verificare automată actualizări</string>
-    <string name="check_for_updates_desc">Verifică automat actualizări de la GitHub</string>
+    <string name="check_for_updates_desc">Caută automat actualizări GitHub</string>
     <string name="enable_auto_check_update">Activează verificare automată actualizări</string>
     <string name="update_channel">Canal actualizare</string>
     <string name="stable_channel">Stabil</string>
     <string name="pre_release_channel">Previzualizare</string>
     <string name="check_for_updates">Verifică actualizări</string>
-    <string name="update_channel_desc">Alege între versiuni stabile sau versiuni pre-lansare cu cele mai noi funcții</string>
+    <string name="update_channel_desc">Alege versiuni stabile sau beta</string>
     <string name="update">Actualizează</string>
     <string name="already_latest_version">Deja ultima versiune</string>
     <string name="check_update_failed">Verificare actualizări eșuată</string>

@@ -71,7 +71,7 @@
     
     <string name="settings">Tetapan</string>
     <string name="player">Pemain</string>
-    <string name="player_desc">Main automatik, main latar belakang, gambar dalam gambar</string>
+    <string name="player_desc">Main automatik, latar belakang, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Nisbah aspek, penyahkod</string>
     <string name="appearance">Rupa Bentuk</string>
@@ -87,21 +87,21 @@
     <string name="controls">Kawalan</string>
     <string name="interface_control">Kawalan Antaramuka</string>
     <string name="auto_play">Main Automatik</string>
-    <string name="auto_play_desc">Mula bermain secara automatik apabila membuka video</string>
+    <string name="auto_play_desc">Main automatik apabila membuka video</string>
     <string name="epg_markers">Penanda EPG</string>
-    <string name="epg_markers_desc">Tunjukkan penanda segmen program EPG pada bar kemajuan</string>
+    <string name="epg_markers_desc">Penanda EPG pada bar kemajuan</string>
     <string name="auto_hide_controls">Sembunyi Bar Kawalan Automatik</string>
-    <string name="auto_hide_controls_desc">Sembunyikan bar kawalan secara automatik semasa main balik</string>
+    <string name="auto_hide_controls_desc">Sembunyikan kawalan semasa main</string>
     <string name="pip">Gambar dalam Gambar</string>
     <string name="pip_desc">Benarkan mod gambar-dalam-gambar</string>
     <string name="pip_unsupported">Memerlukan Android 8.0 atau lebih tinggi</string>
     <string name="background_play">Main di Latar Belakang</string>
-    <string name="background_play_desc">Benarkan main balik diteruskan di latar belakang</string>
+    <string name="background_play_desc">Terus bermain di latar belakang</string>
     <string name="background_play_battery_hint">Memerlukan pengecualian pengoptimuman bateri</string>
     <string name="battery_configuration">Konfigurasi Bateri</string>
-    <string name="battery_configuration_desc">Berikan pengecualian pengoptimuman bateri untuk main balik latar belakang yang stabil</string>
+    <string name="battery_configuration_desc">Pengecualian pengoptimuman bateri</string>
     <string name="keep_screen_on">Kekalkan Skrin Hidup</string>
-    <string name="keep_screen_on_desc">Elakkan skrin daripada dimatikan semasa main balik</string>
+    <string name="keep_screen_on_desc">Kekalkan skrin hidup semasa main</string>
 
     <string name="display">Paparan</string>
     <string name="decoder">Penyahkod</string>
@@ -148,7 +148,7 @@
     <string name="proxy">Proksi</string>
     <string name="proxy_desc">Akses rangkaian melalui pelayan proksi</string>
     <string name="playback_info">Maklumat Main Balik</string>
-    <string name="playback_info_desc">Paparkan butang maklumat main balik di halaman main balik</string>
+    <string name="playback_info_desc">Papar butang info di pemain</string>
 
     <string name="project_homepage">Laman Utama Projek</string>
     <string name="project_homepage_desc">Lihat kod sumber dan info projek</string>
@@ -157,15 +157,15 @@
     <string name="issue_feedback">Isu Github</string>
     <string name="issue_feedback_desc">Laporkan pepijat atau buat cadangan</string>
     <string name="sponsor">Penaja</string>
-    <string name="sponsor_desc">Sokong aplikasi ini melalui GitHub Sponsors</string>
+    <string name="sponsor_desc">Sokong melalui GitHub Sponsors</string>
     <string name="auto_check_update">Semak Kemas Kini Automatik</string>
-    <string name="check_for_updates_desc">Semak kemas kini secara automatik dari GitHub</string>
+    <string name="check_for_updates_desc">Semak kemas kini GitHub automatik</string>
     <string name="enable_auto_check_update">Dayakan Semak Kemas Kini Automatik</string>
     <string name="update_channel">Saluran Kemas Kini</string>
     <string name="stable_channel">Stabil</string>
     <string name="pre_release_channel">Pratonton</string>
     <string name="check_for_updates">Semak Kemas Kini</string>
-    <string name="update_channel_desc">Pilih versi stabil atau versi pra-keluaran dengan ciri terkini</string>
+    <string name="update_channel_desc">Pilih versi stabil atau pra-keluaran</string>
     <string name="update">Kemas Kini</string>
     <string name="already_latest_version">Sudah versi terkini</string>
     <string name="check_update_failed">Gagal menyemak kemas kini</string>

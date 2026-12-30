@@ -71,7 +71,7 @@
     
     <string name="settings">ตั้งค่า</string>
     <string name="player">เครื่องเล่น</string>
-    <string name="player_desc">เล่นอัตโนมัติ, เล่นเบื้องหลัง, PiP</string>
+    <string name="player_desc">เล่นอัตโนมัติ, เบื้องหลัง, PiP</string>
     <string name="video">วิดีโอ</string>
     <string name="video_desc">อัตราส่วนภาพ, ตัวถอดรหัส</string>
     <string name="appearance">รูปลักษณ์</string>
@@ -87,21 +87,21 @@
     <string name="controls">ตัวควบคุม</string>
     <string name="interface_control">การควบคุมอินเทอร์เฟซ</string>
     <string name="auto_play">เล่นอัตโนมัติ</string>
-    <string name="auto_play_desc">เริ่มเล่นโดยอัตโนมัติเมื่อเปิดวิดีโอ</string>
+    <string name="auto_play_desc">เล่นอัตโนมัติเมื่อเปิดวิดีโอ</string>
     <string name="epg_markers">เครื่องหมาย EPG</string>
-    <string name="epg_markers_desc">แสดงเครื่องหมายส่วนโปรแกรม EPG บนแถบความคืบหน้า</string>
+    <string name="epg_markers_desc">แสดงเครื่องหมาย EPG บนแถบเวลา</string>
     <string name="auto_hide_controls">ซ่อนตัวควบคุมอัตโนมัติ</string>
-    <string name="auto_hide_controls_desc">ซ่อนตัวควบคุมโดยอัตโนมัติระหว่างการเล่น</string>
+    <string name="auto_hide_controls_desc">ซ่อนปุ่มควบคุมระหว่างเล่น</string>
     <string name="pip">ภาพซ้อนภาพ (PiP)</string>
     <string name="pip_desc">อนุญาตโหมดภาพซ้อนภาพ</string>
     <string name="pip_unsupported">ต้องใช้ Android 8.0 ขึ้นไป</string>
     <string name="background_play">เล่นเป็นเบื้องหลัง</string>
-    <string name="background_play_desc">อนุญาตให้เล่นต่อไปในเบื้องหลัง</string>
+    <string name="background_play_desc">เล่นต่อเนื่องในเบื้องหลัง</string>
     <string name="background_play_battery_hint">ต้องได้รับการยกเว้นจากการเพิ่มประสิทธิภาพแบตเตอรี่</string>
     <string name="battery_configuration">การกำหนดค่าแบตเตอรี่</string>
-    <string name="battery_configuration_desc">อนุญาตการยกเว้นการเพิ่มประสิทธิภาพแบตเตอรี่เพื่อการเล่นเบื้องหลังที่เสถียร</string>
+    <string name="battery_configuration_desc">ยกเว้นการประหยัดแบตเตอรี่</string>
     <string name="keep_screen_on">เปิดหน้าจอค้าง</string>
-    <string name="keep_screen_on_desc">ป้องกันไม่ให้หน้าจอดับระหว่างการเล่น</string>
+    <string name="keep_screen_on_desc">เปิดหน้าจอค้างไว้ขณะเล่น</string>
 
     <string name="display">การแสดงผล</string>
     <string name="decoder">ตัวถอดรหัส</string>
@@ -148,7 +148,7 @@
     <string name="proxy">พร็อกซี</string>
     <string name="proxy_desc">เข้าถึงเครือข่ายผ่านเซิร์ฟเวอร์พร็อกซี</string>
     <string name="playback_info">ข้อมูลการเล่น</string>
-    <string name="playback_info_desc">แสดงปุ่มข้อมูลการเล่นบนหน้าเครื่องเล่น</string>
+    <string name="playback_info_desc">แสดงปุ่มข้อมูลในเครื่องเล่น</string>
 
     <string name="project_homepage">หน้าแรกของโปรเจกต์</string>
     <string name="project_homepage_desc">ดูซอร์สโค้ดและข้อมูลโปรเจกต์</string>
@@ -157,15 +157,15 @@
     <string name="issue_feedback">รายงานปัญหาบน GitHub</string>
     <string name="issue_feedback_desc">รายงานข้อผิดพลาดหรือข้อเสนอแนะ</string>
     <string name="sponsor">สนับสนุน</string>
-    <string name="sponsor_desc">สนับสนุนการพัฒนาผ่าน GitHub Sponsors</string>
+    <string name="sponsor_desc">สนับสนุนผ่าน GitHub Sponsors</string>
     <string name="auto_check_update">ตรวจสอบการอัปเดตอัตโนมัติ</string>
-    <string name="check_for_updates_desc">ตรวจสอบการอัปเดตจาก GitHub โดยอัตโนมัติ</string>
+    <string name="check_for_updates_desc">ตรวจอัปเดต GitHub อัตโนมัติ</string>
     <string name="enable_auto_check_update">เปิดใช้งานการตรวจสอบการอัปเดตอัตโนมัติ</string>
     <string name="update_channel">ช่องทางการอัปเดต</string>
     <string name="stable_channel">เสถียร (Stable)</string>
     <string name="pre_release_channel">รุ่นทดสอบ (Pre-release)</string>
     <string name="check_for_updates">ตรวจสอบการอัปเดต</string>
-    <string name="update_channel_desc">เลือกระหว่างรุ่นที่เสถียรหรือรุ่นทดสอบที่มีฟีเจอร์ล่าสุด</string>
+    <string name="update_channel_desc">เลือกรุ่นเสถียรหรือรุ่นทดสอบ</string>
     <string name="update">อัปเดต</string>
     <string name="already_latest_version">เป็นเวอร์ชันล่าสุดแล้ว</string>
     <string name="check_update_failed">ตรวจสอบการอัปเดตล้มเหลว</string>

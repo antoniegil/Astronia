@@ -74,7 +74,7 @@
     
     <string name="settings">Настройки</string>
     <string name="player">Плеер</string>
-    <string name="player_desc">Автовоспроизведение, фоновое воспроизведение, PiP</string>
+    <string name="player_desc">Автозапуск, фон, PiP</string>
     <string name="video">Видео</string>
     <string name="video_desc">Соотношение сторон, декодер</string>
     <string name="appearance">Внешний вид</string>
@@ -91,21 +91,21 @@
     <string name="controls">Элементы управления</string>
     <string name="interface_control">Управление интерфейсом</string>
     <string name="auto_play">Автопроизведение</string>
-    <string name="auto_play_desc">Автоматически начинать показ при открытии видео</string>
+    <string name="auto_play_desc">Запускать при открытии видео</string>
     <string name="epg_markers">Маркеры EPG</string>
-    <string name="epg_markers_desc">Показывать маркеры сегментов программы EPG на полосе прогресса</string>
+    <string name="epg_markers_desc">Метки EPG на шкале прогресса</string>
     <string name="auto_hide_controls">Автоскрытие кнопок</string>
-    <string name="auto_hide_controls_desc">Автоматически скрывать элементы управления при просмотре</string>
+    <string name="auto_hide_controls_desc">Скрывать кнопки при просмотре</string>
     <string name="pip">Картинка в картинке</string>
     <string name="pip_desc">Разрешить режим «картинка в картинке»</string>
     <string name="pip_unsupported">Требуется Android 8.0 или выше</string>
     <string name="background_play">Фоновое воспроизведение</string>
-    <string name="background_play_desc">Продолжать воспроизведение в фоновом режиме</string>
+    <string name="background_play_desc">Воспроизведение в фоновом режиме</string>
     <string name="background_play_battery_hint">Требуется разрешение на работу без оптимизации батареи</string>
     <string name="battery_configuration">Настройка батареи</string>
-    <string name="battery_configuration_desc">Добавьте приложение в исключения экономии заряда для стабильной работы в фоне</string>
+    <string name="battery_configuration_desc">Исключение оптимизации батареи</string>
     <string name="keep_screen_on">Не выключать экран</string>
-    <string name="keep_screen_on_desc">Предотвращать выключение экрана во время воспроизведения</string>
+    <string name="keep_screen_on_desc">Не выключать экран при просмотре</string>
     
     <string name="display">Экран</string>
     <string name="decoder">Декодер</string>
@@ -155,7 +155,7 @@
     <string name="proxy">Прокси</string>
     <string name="proxy_desc">Доступ к сети через прокси-сервер</string>
     <string name="playback_info">Информация о воспроизведении</string>
-    <string name="playback_info_desc">Отображать кнопку информации о воспроизведении на странице плеера</string>
+    <string name="playback_info_desc">Показывать кнопку инфо в плеере</string>
 
     <string name="project_homepage">Домашняя страница проекта</string>
     <string name="project_homepage_desc">Исходный код и информация о проекте</string>
@@ -164,15 +164,15 @@
     <string name="issue_feedback">GitHub Issues</string>
     <string name="issue_feedback_desc">Сообщить об ошибке или предложить идею</string>
     <string name="sponsor">Спонсировать</string>
-    <string name="sponsor_desc">Поддержать разработку через GitHub Sponsors</string>
+    <string name="sponsor_desc">Поддержать через GitHub Sponsors</string>
     <string name="auto_check_update">Автоматическая проверка обновлений</string>
-    <string name="check_for_updates_desc">Автоматически проверять обновления на GitHub</string>
+    <string name="check_for_updates_desc">Автопроверка обновлений GitHub</string>
     <string name="enable_auto_check_update">Включить автоматическую проверку обновлений</string>
     <string name="update_channel">Канал обновлений</string>
     <string name="stable_channel">Стабильный</string>
     <string name="pre_release_channel">Предрелизный</string>
     <string name="check_for_updates">Проверить обновления</string>
-    <string name="update_channel_desc">Выбор между стабильными выпусками или бета-версиями с новыми функциями</string>
+    <string name="update_channel_desc">Стабильные или бета-версии</string>
     <string name="update">Обновить</string>
     <string name="already_latest_version">Уже установлена последняя версия</string>
     <string name="check_update_failed">Не удалось проверить обновления</string>

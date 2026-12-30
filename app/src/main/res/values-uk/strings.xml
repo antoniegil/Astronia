@@ -74,7 +74,7 @@
 
     <string name="settings">Налаштування</string>
     <string name="player">Плеєр</string>
-    <string name="player_desc">Автовідтворення, фонове відтворення, PiP</string>
+    <string name="player_desc">Автозапуск, фон, PiP</string>
     <string name="video">Відео</string>
     <string name="video_desc">Співвідношення сторін, декодер</string>
     <string name="appearance">Зовнішній вигляд</string>
@@ -90,21 +90,21 @@
     <string name="controls">Керування</string>
     <string name="interface_control">Керування інтерфейсом</string>
     <string name="auto_play">Автоматичне відтворення</string>
-    <string name="auto_play_desc">Автоматично починати відтворення під час відкриття відео</string>
+    <string name="auto_play_desc">Запускати при відкритті відео</string>
     <string name="epg_markers">Маркери EPG</string>
-    <string name="epg_markers_desc">Показувати маркери сегментів програм EPG на панелі прогресу</string>
+    <string name="epg_markers_desc">Мітки EPG на смузі прогресу</string>
     <string name="auto_hide_controls">Автоприховування елементів керування</string>
-    <string name="auto_hide_controls_desc">Автоматично приховувати елементи керування під час перегляду</string>
+    <string name="auto_hide_controls_desc">Ховати кнопки під час перегляду</string>
     <string name="pip">Картинка в картинці (PiP)</string>
     <string name="pip_desc">Дозволити режим «Картинка в картинці»</string>
     <string name="pip_unsupported">Потрібен Android 8.0 або вище</string>
     <string name="background_play">Фонове відтворення</string>
-    <string name="background_play_desc">Дозволити продовження відтворення у фоновому режимі</string>
+    <string name="background_play_desc">Відтворення у фоновому режимі</string>
     <string name="background_play_battery_hint">Потрібен виняток з оптимізації батареї</string>
     <string name="battery_configuration">Налаштування батареї</string>
-    <string name="battery_configuration_desc">Надати виняток з оптимізації батареї для стабільного фонового відтворення</string>
+    <string name="battery_configuration_desc">Виняток оптимізації батареї</string>
     <string name="keep_screen_on">Не вимикати екран</string>
-    <string name="keep_screen_on_desc">Запобігати вимкненню екрана під час відтворення</string>
+    <string name="keep_screen_on_desc">Не вимикати екран під час перегляду</string>
 
     <string name="display">Дисплей</string>
     <string name="decoder">Декодер</string>
@@ -154,7 +154,7 @@
     <string name="proxy">Проксі</string>
     <string name="proxy_desc">Доступ до мережі через проксі-сервер</string>
     <string name="playback_info">Інформація про відтворення</string>
-    <string name="playback_info_desc">Відображати кнопку інформації про відтворення на сторінці відтворення</string>
+    <string name="playback_info_desc">Показувати кнопку інфо в плеєрі</string>
 
     <string name="project_homepage">Сторінка проекту</string>
     <string name="project_homepage_desc">Переглянути вихідний код та інформацію про проект</string>
@@ -163,15 +163,15 @@
     <string name="issue_feedback">Проблеми (GitHub Issues)</string>
     <string name="issue_feedback_desc">Повідомити про помилку або запропонувати ідею</string>
     <string name="sponsor">Спонсорувати</string>
-    <string name="sponsor_desc">Підтримати розробку через GitHub Sponsors</string>
+    <string name="sponsor_desc">Підтримати через GitHub Sponsors</string>
     <string name="auto_check_update">Автоматична перевірка оновлень</string>
-    <string name="check_for_updates_desc">Автоматично перевіряти наявність оновлень на GitHub</string>
+    <string name="check_for_updates_desc">Автоперевірка оновлень GitHub</string>
     <string name="enable_auto_check_update">Увімкнути автоматичну перевірку оновлень</string>
     <string name="update_channel">Канал оновлень</string>
     <string name="stable_channel">Стабільний (Stable)</string>
     <string name="pre_release_channel">Попередній (Pre-release)</string>
     <string name="check_for_updates">Перевірити оновлення</string>
-    <string name="update_channel_desc">Виберіть між стабільними релізами або попередніми версіями з найновішими функціями</string>
+    <string name="update_channel_desc">Стабільні або бета-версії</string>
     <string name="update">Оновити</string>
     <string name="already_latest_version">Вже встановлено останню версію</string>
     <string name="check_update_failed">Не вдалося перевірити оновлення</string>

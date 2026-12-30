@@ -72,7 +72,7 @@
     
     <string name="settings">Impostazioni</string>
     <string name="player">Lettore</string>
-    <string name="player_desc">Riproduzione automatica, riproduzione in background, PiP</string>
+    <string name="player_desc">Riproduzione auto, background, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Proporzioni, decoder</string>
     <string name="appearance">Aspetto</string>
@@ -88,21 +88,21 @@
     <string name="controls">Controlli</string>
     <string name="interface_control">Controllo interfaccia</string>
     <string name="auto_play">Riproduzione automatica</string>
-    <string name="auto_play_desc">Avvia automaticamente la riproduzione all\'apertura del video</string>
+    <string name="auto_play_desc">Riproduci all\'apertura del video</string>
     <string name="epg_markers">Marcatori EPG</string>
-    <string name="epg_markers_desc">Mostra i marcatori dei segmenti del programma EPG sulla barra di avanzamento</string>
+    <string name="epg_markers_desc">Mostra marcatori EPG sulla barra</string>
     <string name="auto_hide_controls">Nascondi controlli automaticamente</string>
-    <string name="auto_hide_controls_desc">Nascondi automaticamente i controlli durante la riproduzione</string>
+    <string name="auto_hide_controls_desc">Nascondi controlli in riproduzione</string>
     <string name="pip">Picture in Picture (PiP)</string>
     <string name="pip_desc">Consenti modalità Picture in Picture</string>
     <string name="pip_unsupported">Richiede Android 8.0 o superiore</string>
     <string name="background_play">Riproduzione in background</string>
-    <string name="background_play_desc">Consenti la riproduzione in background</string>
+    <string name="background_play_desc">Continua in background</string>
     <string name="background_play_battery_hint">Richiede esenzione dall\'ottimizzazione batteria</string>
     <string name="battery_configuration">Configurazione batteria</string>
-    <string name="battery_configuration_desc">Concedi l\'esenzione dall\'ottimizzazione batteria per una riproduzione stabile in background</string>
+    <string name="battery_configuration_desc">Esenzione ottimizzazione batteria</string>
     <string name="keep_screen_on">Mantieni schermo acceso</string>
-    <string name="keep_screen_on_desc">Impedisci lo spegnimento dello schermo durante la riproduzione</string>
+    <string name="keep_screen_on_desc">Tieni schermo acceso in riproduzione</string>
 
     <string name="display">Schermo</string>
     <string name="decoder">Decoder</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Accedi alla rete tramite server proxy</string>
     <string name="playback_info">Info riproduzione</string>
-    <string name="playback_info_desc">Mostra pulsante info riproduzione nella pagina del lettore</string>
+    <string name="playback_info_desc">Mostra pulsante info nel lettore</string>
 
     <string name="project_homepage">Homepage del progetto</string>
     <string name="project_homepage_desc">Visualizza codice sorgente e info progetto</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">Problemi su Github</string>
     <string name="issue_feedback_desc">Segnala bug o suggerimenti</string>
     <string name="sponsor">Sponsorizza</string>
-    <string name="sponsor_desc">Supporta lo sviluppo tramite GitHub Sponsors</string>
+    <string name="sponsor_desc">Supporta tramite GitHub Sponsors</string>
     <string name="auto_check_update">Controllo automatico aggiornamenti</string>
-    <string name="check_for_updates_desc">Controlla automaticamente aggiornamenti su GitHub</string>
+    <string name="check_for_updates_desc">Controlla aggiornamenti su GitHub</string>
     <string name="enable_auto_check_update">Abilita controllo automatico aggiornamenti</string>
     <string name="update_channel">Canale di aggiornamento</string>
     <string name="stable_channel">Stabile</string>
     <string name="pre_release_channel">Pre-release</string>
     <string name="check_for_updates">Controlla aggiornamenti</string>
-    <string name="update_channel_desc">Scegli tra versioni stabili o pre-release con le ultime funzionalità</string>
+    <string name="update_channel_desc">Scegli versioni stabili o pre-release</string>
     <string name="update">Aggiorna</string>
     <string name="already_latest_version">Già all\'ultima versione</string>
     <string name="check_update_failed">Impossibile controllare aggiornamenti</string>

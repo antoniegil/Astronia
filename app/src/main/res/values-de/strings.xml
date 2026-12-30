@@ -72,7 +72,7 @@
     
     <string name="settings">Einstellungen</string>
     <string name="player">Player</string>
-    <string name="player_desc">Automatische Wiedergabe, Hintergrundwiedergabe, PiP</string>
+    <string name="player_desc">Auto-Play, Hintergrund, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Seitenverhältnis, Decoder</string>
     <string name="appearance">Erscheinungsbild</string>
@@ -88,21 +88,21 @@
     <string name="controls">Steuerung</string>
     <string name="interface_control">Oberflächensteuerung</string>
     <string name="auto_play">Automatische Wiedergabe</string>
-    <string name="auto_play_desc">Wiedergabe beim Öffnen des Videos automatisch starten</string>
+    <string name="auto_play_desc">Beim Öffnen automatisch starten</string>
     <string name="epg_markers">EPG-Markierungen</string>
-    <string name="epg_markers_desc">EPG-Programmsegment-Markierungen auf der Fortschrittsleiste anzeigen</string>
+    <string name="epg_markers_desc">EPG-Markierungen auf Leiste zeigen</string>
     <string name="auto_hide_controls">Steuerung autom. ausblenden</string>
-    <string name="auto_hide_controls_desc">Steuerelemente während der Wiedergabe automatisch ausblenden</string>
+    <string name="auto_hide_controls_desc">Steuerung beim Abspielen ausblenden</string>
     <string name="pip">Bild im Bild (PiP)</string>
     <string name="pip_desc">Bild-im-Bild-Modus erlauben</string>
     <string name="pip_unsupported">Erfordert Android 8.0 oder höher</string>
     <string name="background_play">Hintergrundwiedergabe</string>
-    <string name="background_play_desc">Wiedergabe im Hintergrund fortsetzen</string>
+    <string name="background_play_desc">Im Hintergrund weiterspielen</string>
     <string name="background_play_battery_hint">Erfordert Ausnahme von der Akku-Optimierung</string>
     <string name="battery_configuration">Akku-Konfiguration</string>
-    <string name="battery_configuration_desc">Ausnahme von der Akku-Optimierung für stabile Hintergrundwiedergabe gewähren</string>
+    <string name="battery_configuration_desc">Ausnahme von Akku-Optimierung</string>
     <string name="keep_screen_on">Bildschirm eingeschaltet lassen</string>
-    <string name="keep_screen_on_desc">Verhindern, dass sich der Bildschirm während der Wiedergabe ausschaltet</string>
+    <string name="keep_screen_on_desc">Bildschirm beim Abspielen anlassen</string>
 
     <string name="display">Anzeige</string>
     <string name="decoder">Decoder</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Netzwerkzugriff über Proxy-Server</string>
     <string name="playback_info">Wiedergabeinfo</string>
-    <string name="playback_info_desc">Wiedergabeinfo-Button auf Player-Seite anzeigen</string>
+    <string name="playback_info_desc">Info-Button im Player anzeigen</string>
 
     <string name="project_homepage">Projekt-Homepage</string>
     <string name="project_homepage_desc">Quellcode und Projektinfos ansehen</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">GitHub Issues</string>
     <string name="issue_feedback_desc">Fehler melden oder Vorschläge machen</string>
     <string name="sponsor">Sponsern</string>
-    <string name="sponsor_desc">Unterstütze die Entwicklung via GitHub Sponsors</string>
+    <string name="sponsor_desc">Über GitHub Sponsors unterstützen</string>
     <string name="auto_check_update">Automatische Update-Prüfung</string>
-    <string name="check_for_updates_desc">Automatisch auf GitHub nach Updates suchen</string>
+    <string name="check_for_updates_desc">Automatisch auf GitHub prüfen</string>
     <string name="enable_auto_check_update">Automatische Update-Prüfung aktivieren</string>
     <string name="update_channel">Update-Kanal</string>
     <string name="stable_channel">Stabil</string>
     <string name="pre_release_channel">Vorabversion (Pre-release)</string>
     <string name="check_for_updates">Nach Updates suchen</string>
-    <string name="update_channel_desc">Wähle zwischen stabilen Versionen oder Vorabversionen mit neuesten Funktionen</string>
+    <string name="update_channel_desc">Stabile oder Vorabversionen wählen</string>
     <string name="update">Aktualisieren</string>
     <string name="already_latest_version">Bereits auf dem neuesten Stand</string>
     <string name="check_update_failed">Suche nach Updates fehlgeschlagen</string>

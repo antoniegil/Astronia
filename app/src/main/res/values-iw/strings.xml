@@ -73,7 +73,7 @@
     
     <string name="settings">הגדרות</string>
     <string name="player">נגן</string>
-    <string name="player_desc">השמעה אוטומטית, השמעה ברקע, תמונה בתוך תמונה</string>
+    <string name="player_desc">השמעה אוטומטית, ברקע, PiP</string>
     <string name="video">וידאו</string>
     <string name="video_desc">יחס גובה-רוחב, מפענח</string>
     <string name="appearance">מראה</string>
@@ -89,21 +89,21 @@
     <string name="controls">בקרות</string>
     <string name="interface_control">בקרת ממשק</string>
     <string name="auto_play">השמעה אוטומטית</string>
-    <string name="auto_play_desc">התחל השמעה אוטומטית בעת פתיחת וידאו</string>
+    <string name="auto_play_desc">נגן אוטומטית בפתיחת וידאו</string>
     <string name="epg_markers">סמני EPG</string>
-    <string name="epg_markers_desc">הצג סמני קטעי תוכנית EPG על סרגל ההתקדמות</string>
+    <string name="epg_markers_desc">סמני EPG על סרגל ההתקדמות</string>
     <string name="auto_hide_controls">הסתר בקרות אוטומטית</string>
-    <string name="auto_hide_controls_desc">הסתר אוטומטית את סרגל הבקרה במהלך ההשמעה</string>
+    <string name="auto_hide_controls_desc">הסתר בקרים בזמן ניגון</string>
     <string name="pip">תמונה בתוך תמונה</string>
     <string name="pip_desc">אפשר מצב תמונה בתוך תמונה</string>
     <string name="pip_unsupported">דורש Android 8.0 ומעלה</string>
     <string name="background_play">השמעה ברקע</string>
-    <string name="background_play_desc">אפשר המשך השמעה ברקע</string>
+    <string name="background_play_desc">המשך ניגון ברקע</string>
     <string name="background_play_battery_hint">דורש פטור מאופטימיזציית סוללה</string>
     <string name="battery_configuration">תצורת סוללה</string>
-    <string name="battery_configuration_desc">הענק פטור מאופטימיזציית סוללה להשמעה יציבה ברקע</string>
+    <string name="battery_configuration_desc">פטור מאופטימיזציית סוללה</string>
     <string name="keep_screen_on">שמור על המסך דולק</string>
-    <string name="keep_screen_on_desc">מנע כיבוי מסך במהלך ההשמעה</string>
+    <string name="keep_screen_on_desc">השאר מסך דולק בזמן ניגון</string>
 
     <string name="display">תצוגה</string>
     <string name="decoder">מפענח</string>
@@ -152,7 +152,7 @@
     <string name="proxy">פרוקסי</string>
     <string name="proxy_desc">גישה לרשת דרך שרת פרוקסי</string>
     <string name="playback_info">פרטי ניגון</string>
-    <string name="playback_info_desc">הצג כפתור פרטי ניגון בעמוד הנגן</string>
+    <string name="playback_info_desc">הצג כפתור מידע בנגן</string>
 
     <string name="project_homepage">דף הבית של הפרויקט</string>
     <string name="project_homepage_desc">הצג קוד מקור ומידע על הפרויקט</string>
@@ -161,15 +161,15 @@
     <string name="issue_feedback">בעיות GitHub</string>
     <string name="issue_feedback_desc">דווח על באג או הצע שיפור</string>
     <string name="sponsor">חסות</string>
-    <string name="sponsor_desc">תמוך באפליקציה זו דרך GitHub Sponsors</string>
+    <string name="sponsor_desc">תמוך דרך GitHub Sponsors</string>
     <string name="auto_check_update">בדיקת עדכונים אוטומטית</string>
-    <string name="check_for_updates_desc">בדוק אוטומטית עדכונים מ-GitHub</string>
+    <string name="check_for_updates_desc">בדוק עדכונים מ-GitHub אוטומטית</string>
     <string name="enable_auto_check_update">הפעל בדיקת עדכונים אוטומטית</string>
     <string name="update_channel">ערוץ עדכון</string>
     <string name="stable_channel">יציב</string>
     <string name="pre_release_channel">גרסת טרום-שחרור</string>
     <string name="check_for_updates">בדוק עדכונים</string>
-    <string name="update_channel_desc">בחר גרסה יציבה או גרסת טרום-שחרור עם התכונות החדשות ביותר</string>
+    <string name="update_channel_desc">בחר גרסה יציבה או טרום-שחרור</string>
     <string name="update">עדכון</string>
     <string name="already_latest_version">כבר בגרסה האחרונה</string>
     <string name="check_update_failed">בדיקת העדכון נכשלה</string>

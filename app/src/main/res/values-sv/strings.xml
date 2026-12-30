@@ -72,7 +72,7 @@
     
     <string name="settings">Inställningar</string>
     <string name="player">Spelare</string>
-    <string name="player_desc">Automatisk uppspelning, bakgrundsuppspelning, PiP</string>
+    <string name="player_desc">Auto-uppspelning, bakgrund, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Bildförhållande, avkodare</string>
     <string name="appearance">Utseende</string>
@@ -88,21 +88,21 @@
     <string name="controls">Kontroller</string>
     <string name="interface_control">Gränssnittskontroll</string>
     <string name="auto_play">Auto-uppspelning</string>
-    <string name="auto_play_desc">Börja spela upp automatiskt när video öppnas</string>
+    <string name="auto_play_desc">Spela automatiskt vid öppning</string>
     <string name="epg_markers">EPG-markörer</string>
-    <string name="epg_markers_desc">Visa EPG-programsegmentmarkörer på förloppsraden</string>
+    <string name="epg_markers_desc">EPG-markörer på förloppsraden</string>
     <string name="auto_hide_controls">Dölj kontroller automatiskt</string>
-    <string name="auto_hide_controls_desc">Dölj kontroller automatiskt under uppspelning</string>
+    <string name="auto_hide_controls_desc">Dölj kontroller vid uppspelning</string>
     <string name="pip">Bild-i-bild</string>
     <string name="pip_desc">Tillåt bild-i-bild-läge</string>
     <string name="pip_unsupported">Kräver Android 8.0 eller högre</string>
     <string name="background_play">Bakgrundsuppspelning</string>
-    <string name="background_play_desc">Tillåt uppspelning att fortsätta i bakgrunden</string>
+    <string name="background_play_desc">Fortsätt spela i bakgrunden</string>
     <string name="background_play_battery_hint">Kräver undantag från batterioptimering</string>
     <string name="battery_configuration">Batterikonfiguration</string>
-    <string name="battery_configuration_desc">Bevilja undantag från batterioptimering för stabil bakgrundsuppspelning</string>
+    <string name="battery_configuration_desc">Undantag från batterioptimering</string>
     <string name="keep_screen_on">Håll skärmen på</string>
-    <string name="keep_screen_on_desc">Förhindra att skärmen stängs av under uppspelning</string>
+    <string name="keep_screen_on_desc">Håll skärmen tänd vid uppspelning</string>
 
     <string name="display">Skärm</string>
     <string name="decoder">Avkodare</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Få åtkomst till nätverket via proxyserver</string>
     <string name="playback_info">Uppspelningsinfo</string>
-    <string name="playback_info_desc">Visa uppspelningsinfoknapp på spelarsidan</string>
+    <string name="playback_info_desc">Visa infoknapp i spelaren</string>
 
     <string name="project_homepage">Projektets hemsida</string>
     <string name="project_homepage_desc">Visa källkod och projektinfo</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">GitHub-ärenden</string>
     <string name="issue_feedback_desc">Rapportera buggar eller förslag</string>
     <string name="sponsor">Sponsra</string>
-    <string name="sponsor_desc">Stöd utvecklingen via GitHub Sponsors</string>
+    <string name="sponsor_desc">Stöd via GitHub Sponsors</string>
     <string name="auto_check_update">Automatisk uppdateringskontroll</string>
-    <string name="check_for_updates_desc">Sök automatiskt efter uppdateringar från GitHub</string>
+    <string name="check_for_updates_desc">Sök automatiskt efter GitHub-uppdateringar</string>
     <string name="enable_auto_check_update">Aktivera automatisk uppdateringskontroll</string>
     <string name="update_channel">Uppdateringskanal</string>
     <string name="stable_channel">Stabil</string>
     <string name="pre_release_channel">Förhandsversion (Pre-release)</string>
     <string name="check_for_updates">Sök efter uppdateringar</string>
-    <string name="update_channel_desc">Välj mellan stabila versioner eller förhandsversioner med de senaste funktionerna</string>
+    <string name="update_channel_desc">Välj stabila eller förhandsversioner</string>
     <string name="update">Uppdatera</string>
     <string name="already_latest_version">Du har redan den senaste versionen</string>
     <string name="check_update_failed">Kunde inte söka efter uppdateringar</string>

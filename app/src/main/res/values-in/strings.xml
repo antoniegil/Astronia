@@ -71,7 +71,7 @@
     
     <string name="settings">Pengaturan</string>
     <string name="player">Pemutar</string>
-    <string name="player_desc">Putar otomatis, putar latar belakang, PiP</string>
+    <string name="player_desc">Putar otomatis, latar belakang, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Rasio aspek, dekoder</string>
     <string name="appearance">Tampilan</string>
@@ -87,21 +87,21 @@
     <string name="controls">Kontrol</string>
     <string name="interface_control">Kontrol Antarmuka</string>
     <string name="auto_play">Putar Otomatis</string>
-    <string name="auto_play_desc">Mulai memutar secara otomatis saat membuka video</string>
+    <string name="auto_play_desc">Putar otomatis saat video dibuka</string>
     <string name="epg_markers">Penanda EPG</string>
-    <string name="epg_markers_desc">Tampilkan penanda segmen program EPG pada bilah progres</string>
+    <string name="epg_markers_desc">Penanda EPG di bilah progres</string>
     <string name="auto_hide_controls">Sembunyikan Kontrol Otomatis</string>
-    <string name="auto_hide_controls_desc">Sembunyikan kontrol secara otomatis selama pemutaran</string>
+    <string name="auto_hide_controls_desc">Sembunyikan kontrol saat memutar</string>
     <string name="pip">Gambar dalam Gambar</string>
     <string name="pip_desc">Izinkan mode gambar-dalam-gambar</string>
     <string name="pip_unsupported">Memerlukan Android 8.0 atau lebih tinggi</string>
     <string name="background_play">Putar di Latar Belakang</string>
-    <string name="background_play_desc">Izinkan pemutaran berlanjut di latar belakang</string>
+    <string name="background_play_desc">Lanjutkan memutar di latar belakang</string>
     <string name="background_play_battery_hint">Memerlukan pengecualian pengoptimalan baterai</string>
     <string name="battery_configuration">Konfigurasi Baterai</string>
-    <string name="battery_configuration_desc">Berikan pengecualian pengoptimalan baterai untuk pemutaran latar belakang yang stabil</string>
+    <string name="battery_configuration_desc">Kecualikan dari optimasi baterai</string>
     <string name="keep_screen_on">Jaga Layar Tetap Menyala</string>
-    <string name="keep_screen_on_desc">Cegah layar mati selama pemutaran</string>
+    <string name="keep_screen_on_desc">Jaga layar tetap menyala</string>
 
     <string name="display">Tampilan</string>
     <string name="decoder">Dekoder</string>
@@ -148,7 +148,7 @@
     <string name="proxy">Proksi</string>
     <string name="proxy_desc">Akses jaringan melalui server proksi</string>
     <string name="playback_info">Info Pemutaran</string>
-    <string name="playback_info_desc">Tampilkan tombol info pemutaran di halaman pemutar</string>
+    <string name="playback_info_desc">Tampilkan tombol info di pemutar</string>
 
     <string name="project_homepage">Halaman Proyek</string>
     <string name="project_homepage_desc">Lihat kode sumber dan info proyek</string>
@@ -157,15 +157,15 @@
     <string name="issue_feedback">Masalah GitHub</string>
     <string name="issue_feedback_desc">Laporkan bug atau saran</string>
     <string name="sponsor">Sponsor</string>
-    <string name="sponsor_desc">Dukung pengembangan melalui GitHub Sponsors</string>
+    <string name="sponsor_desc">Dukung via GitHub Sponsors</string>
     <string name="auto_check_update">Periksa Pembaruan Otomatis</string>
-    <string name="check_for_updates_desc">Periksa pembaruan secara otomatis dari GitHub</string>
+    <string name="check_for_updates_desc">Cek pembaruan GitHub otomatis</string>
     <string name="enable_auto_check_update">Aktifkan Periksa Pembaruan Otomatis</string>
     <string name="update_channel">Saluran Pembaruan</string>
     <string name="stable_channel">Stabil</string>
     <string name="pre_release_channel">Pra-rilis</string>
     <string name="check_for_updates">Periksa Pembaruan</string>
-    <string name="update_channel_desc">Pilih antara rilis stabil atau versi pra-rilis dengan fitur terbaru</string>
+    <string name="update_channel_desc">Pilih rilis stabil atau pra-rilis</string>
     <string name="update">Perbarui</string>
     <string name="already_latest_version">Sudah versi terbaru</string>
     <string name="check_update_failed">Gagal memeriksa pembaruan</string>

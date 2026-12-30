@@ -72,7 +72,7 @@
     
     <string name="settings">Definições</string>
     <string name="player">Leitor</string>
-    <string name="player_desc">Reprodução automática, reprodução em segundo plano, PiP</string>
+    <string name="player_desc">Auto-reprodução, segundo plano, PiP</string>
     <string name="video">Vídeo</string>
     <string name="video_desc">Proporções, descodificador</string>
     <string name="appearance">Aparência</string>
@@ -88,21 +88,21 @@
     <string name="controls">Controlos</string>
     <string name="interface_control">Controlo da interface</string>
     <string name="auto_play">Reprodução automática</string>
-    <string name="auto_play_desc">Iniciar reprodução automaticamente ao abrir o vídeo</string>
+    <string name="auto_play_desc">Reproduzir ao abrir o vídeo</string>
     <string name="epg_markers">Marcadores EPG</string>
-    <string name="epg_markers_desc">Mostrar marcadores de segmentos de programa EPG na barra de progresso</string>
+    <string name="epg_markers_desc">Marcadores EPG na barra de progresso</string>
     <string name="auto_hide_controls">Ocultar controlos auto.</string>
-    <string name="auto_hide_controls_desc">Ocultar controlos automaticamente durante a reprodução</string>
+    <string name="auto_hide_controls_desc">Ocultar controlos ao reproduzir</string>
     <string name="pip">Picture-in-Picture (PiP)</string>
     <string name="pip_desc">Permitir modo Picture-in-Picture</string>
     <string name="pip_unsupported">Requer Android 8.0 ou superior</string>
     <string name="background_play">Reprodução em segundo plano</string>
-    <string name="background_play_desc">Permitir que a reprodução continue em segundo plano</string>
+    <string name="background_play_desc">Continuar em segundo plano</string>
     <string name="background_play_battery_hint">Requer isenção de otimização de bateria</string>
     <string name="battery_configuration">Configuração da bateria</string>
-    <string name="battery_configuration_desc">Conceder isenção de bateria para reprodução estável em segundo plano</string>
+    <string name="battery_configuration_desc">Isentar de otimização da bateria</string>
     <string name="keep_screen_on">Manter ecrã ligado</string>
-    <string name="keep_screen_on_desc">Impedir que o ecrã se desligue durante a reprodução</string>
+    <string name="keep_screen_on_desc">Manter ecrã ligado ao reproduzir</string>
 
     <string name="display">Visualização</string>
     <string name="decoder">Descodificador</string>
@@ -150,7 +150,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Aceder à rede através de servidor proxy</string>
     <string name="playback_info">Informação de Reprodução</string>
-    <string name="playback_info_desc">Mostrar botão de informação de reprodução na página do leitor</string>
+    <string name="playback_info_desc">Mostrar botão de info no leitor</string>
 
     <string name="project_homepage">Página do projeto</string>
     <string name="project_homepage_desc">Ver código fonte e info do projeto</string>
@@ -159,15 +159,15 @@
     <string name="issue_feedback">Issues do Github</string>
     <string name="issue_feedback_desc">Reportar bugs ou sugestões</string>
     <string name="sponsor">Patrocinar</string>
-    <string name="sponsor_desc">Apoie o desenvolvimento via GitHub Sponsors</string>
+    <string name="sponsor_desc">Apoiar via GitHub Sponsors</string>
     <string name="auto_check_update">Verificação automática de atualizações</string>
-    <string name="check_for_updates_desc">Procurar atualizações automaticamente no GitHub</string>
+    <string name="check_for_updates_desc">Procurar atualizações no GitHub</string>
     <string name="enable_auto_check_update">Ativar verificação automática de atualizações</string>
     <string name="update_channel">Canal de atualização</string>
     <string name="stable_channel">Estável</string>
     <string name="pre_release_channel">Pré-lançamento</string>
     <string name="check_for_updates">Procurar atualizações</string>
-    <string name="update_channel_desc">Escolha entre versões estáveis ou pré-lançamentos com as funcionalidades mais recentes</string>
+    <string name="update_channel_desc">Escolher versões estáveis ou beta</string>
     <string name="update">Atualizar</string>
     <string name="already_latest_version">Já tem a versão mais recente</string>
     <string name="check_update_failed">Falha ao procurar atualizações</string>

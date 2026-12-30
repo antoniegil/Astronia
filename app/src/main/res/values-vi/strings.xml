@@ -71,7 +71,7 @@
 
     <string name="settings">Cài đặt</string>
     <string name="player">Trình phát</string>
-    <string name="player_desc">Tự động phát, phát nền, PiP</string>
+    <string name="player_desc">Tự phát, phát nền, PiP</string>
     <string name="video">Video</string>
     <string name="video_desc">Tỷ lệ khung hình, bộ giải mã</string>
     <string name="appearance">Giao diện</string>
@@ -87,21 +87,21 @@
     <string name="controls">Điều khiển</string>
     <string name="interface_control">Điều khiển giao diện</string>
     <string name="auto_play">Tự động phát</string>
-    <string name="auto_play_desc">Tự động bắt đầu phát khi mở video</string>
+    <string name="auto_play_desc">Tự động phát khi mở video</string>
     <string name="epg_markers">Dấu hiệu EPG</string>
-    <string name="epg_markers_desc">Hiển thị dấu hiệu phân đoạn chương trình EPG trên thanh tiến trình</string>
+    <string name="epg_markers_desc">Hiện mốc EPG trên thanh tiến trình</string>
     <string name="auto_hide_controls">Tự động ẩn điều khiển</string>
-    <string name="auto_hide_controls_desc">Tự động ẩn các nút điều khiển trong khi phát</string>
+    <string name="auto_hide_controls_desc">Tự ẩn điều khiển khi phát</string>
     <string name="pip">Ảnh trong ảnh (PiP)</string>
     <string name="pip_desc">Cho phép chế độ ảnh trong ảnh</string>
     <string name="pip_unsupported">Yêu cầu Android 8.0 trở lên</string>
     <string name="background_play">Phát trong nền</string>
-    <string name="background_play_desc">Cho phép tiếp tục phát khi ứng dụng ở chế độ nền</string>
+    <string name="background_play_desc">Tiếp tục phát ở chế độ nền</string>
     <string name="background_play_battery_hint">Yêu cầu quyền miễn trừ tối ưu hóa pin</string>
     <string name="battery_configuration">Cấu hình pin</string>
-    <string name="battery_configuration_desc">Cấp quyền miễn trừ tối ưu hóa pin để phát trong nền ổn định</string>
+    <string name="battery_configuration_desc">Miễn trừ tối ưu hóa pin</string>
     <string name="keep_screen_on">Giữ màn hình sáng</string>
-    <string name="keep_screen_on_desc">Ngăn màn hình tắt trong khi phát</string>
+    <string name="keep_screen_on_desc">Giữ màn hình sáng khi phát</string>
 
     <string name="display">Hiển thị</string>
     <string name="decoder">Bộ giải mã</string>
@@ -148,7 +148,7 @@
     <string name="proxy">Proxy</string>
     <string name="proxy_desc">Truy cập mạng thông qua máy chủ proxy</string>
     <string name="playback_info">Thông tin phát</string>
-    <string name="playback_info_desc">Hiển thị nút thông tin phát trên trang trình phát</string>
+    <string name="playback_info_desc">Hiện nút thông tin trong trình phát</string>
 
     <string name="project_homepage">Trang chủ dự án</string>
     <string name="project_homepage_desc">Xem mã nguồn và thông tin dự án</string>
@@ -157,15 +157,15 @@
     <string name="issue_feedback">Phản hồi lỗi (GitHub)</string>
     <string name="issue_feedback_desc">Báo cáo lỗi hoặc đề xuất tính năng</string>
     <string name="sponsor">Tài trợ</string>
-    <string name="sponsor_desc">Hỗ trợ phát triển qua GitHub Sponsors</string>
+    <string name="sponsor_desc">Hỗ trợ qua GitHub Sponsors</string>
     <string name="auto_check_update">Tự động kiểm tra cập nhật</string>
-    <string name="check_for_updates_desc">Tự động kiểm tra cập nhật từ GitHub</string>
+    <string name="check_for_updates_desc">Tự kiểm tra cập nhật GitHub</string>
     <string name="enable_auto_check_update">Bật tự động kiểm tra cập nhật</string>
     <string name="update_channel">Kênh cập nhật</string>
     <string name="stable_channel">Ổn định</string>
     <string name="pre_release_channel">Thử nghiệm (Pre-release)</string>
     <string name="check_for_updates">Kiểm tra cập nhật</string>
-    <string name="update_channel_desc">Chọn giữa các bản phát hành ổn định hoặc các phiên bản thử nghiệm có tính năng mới nhất</string>
+    <string name="update_channel_desc">Chọn bản ổn định hoặc thử nghiệm</string>
     <string name="update">Cập nhật</string>
     <string name="already_latest_version">Đã là phiên bản mới nhất</string>
     <string name="check_update_failed">Kiểm tra cập nhật thất bại</string>
