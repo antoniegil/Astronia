@@ -26,7 +26,6 @@ import com.antoniegil.astronia.player.PlaybackService
 import com.antoniegil.astronia.player.QualityManager
 import com.antoniegil.astronia.util.common.PlayerConstants
 import com.antoniegil.astronia.ui.component.*
-import com.antoniegil.astronia.ui.theme.LegacyThemeBackground
 import com.antoniegil.astronia.util.manager.SettingsManager
 import com.antoniegil.astronia.viewmodel.PlayerViewModel
 import kotlinx.coroutines.delay
@@ -349,7 +348,7 @@ private fun PlayerPageContent(
         }
     }
 
-    LegacyThemeBackground(modifier = Modifier.fillMaxSize()) {
+    Box(modifier = Modifier.fillMaxSize()) {
         Scaffold(
             modifier = Modifier.fillMaxSize()
         ) { paddingValues ->

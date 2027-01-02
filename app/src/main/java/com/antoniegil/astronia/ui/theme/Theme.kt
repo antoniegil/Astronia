@@ -1,5 +1,8 @@
 package com.antoniegil.astronia.ui.theme
 
+import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -9,9 +12,11 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
+import androidx.core.view.WindowCompat
 import com.antoniegil.astronia.ui.theme.monet.LocalTonalPalettes
 import com.antoniegil.astronia.ui.theme.monet.dynamicColorScheme
 import com.antoniegil.astronia.util.manager.SettingsManager
@@ -62,19 +67,29 @@ fun SettingsProvider(
         else -> systemInDarkTheme
     }
     
-    val tonalPalettes = if (themeSettings.dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-        if (isDarkTheme) {
-            androidx.compose.material3.dynamicDarkColorScheme(context)
+    val tonalPalettes = remember(
+        themeSettings.dynamicColor,
+        themeSettings.seedColor,
+        themeSettings.paletteStyleIndex,
+        isDarkTheme,
+        context
+    ) {
+        if (themeSettings.dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            if (isDarkTheme) {
+                androidx.compose.material3.dynamicDarkColorScheme(context)
+            } else {
+                androidx.compose.material3.dynamicLightColorScheme(context)
+            }.toTonalPalettes()
         } else {
-            androidx.compose.material3.dynamicLightColorScheme(context)
-        }.toTonalPalettes()
-    } else {
-        Color(themeSettings.seedColor).toTonalPalettes(
-            paletteStyles.getOrElse(themeSettings.paletteStyleIndex) { PaletteStyle.TonalSpot }
-        )
+            Color(themeSettings.seedColor).toTonalPalettes(
+                paletteStyles.getOrElse(themeSettings.paletteStyleIndex) { PaletteStyle.TonalSpot }
+            )
+        }
     }
-    
-    val fixedColorRoles = FixedColorRoles.fromTonalPalettes(tonalPalettes)
+
+    val fixedColorRoles = remember(tonalPalettes) {
+        FixedColorRoles.fromTonalPalettes(tonalPalettes)
+    }
     
     CompositionLocalProvider(
         LocalThemeMode provides themeSettings.themeMode,
@@ -105,48 +120,46 @@ fun AstroniaTheme(
 ) {
     val view = LocalView.current
 
-    LaunchedEffect(isDarkTheme) {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
-            if (isDarkTheme) {
-                view.windowInsetsController?.setSystemBarsAppearance(
-                    0,
-                    android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS,
-                )
-            } else {
-                view.windowInsetsController?.setSystemBarsAppearance(
-                    android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS,
-                    android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS,
-                )
+    LaunchedEffect(isDarkTheme, view) {
+        if (!view.isInEditMode) {
+            view.context.findActivity()?.window?.let { window ->
+                WindowCompat.getInsetsController(window, view).apply {
+                    isAppearanceLightStatusBars = !isDarkTheme
+                    isAppearanceLightNavigationBars = !isDarkTheme
+                }
             }
         }
     }
 
-    val tonalPalettes = LocalTonalPalettes.current
-    
-    val colorScheme = dynamicColorScheme(!isDarkTheme).run {
+    val baseColorScheme = dynamicColorScheme(!isDarkTheme)
+    val colorScheme = remember(baseColorScheme, isHighContrastModeEnabled, isDarkTheme) {
         if (isHighContrastModeEnabled && isDarkTheme) {
+            // Avoid #000000 due to HWUI/compositor UI freeze on some older Android 10 devices (Issue #6).
             val trueBlack = Color(0xFF010101)
-            copy(
+            baseColorScheme.copy(
                 surface = trueBlack,
                 background = trueBlack,
+                surfaceDim = trueBlack,
                 surfaceContainerLowest = trueBlack,
-                surfaceContainerLow = this.surfaceContainerLowest,
-                surfaceContainer = this.surfaceContainerLow,
-                surfaceContainerHigh = this.surfaceContainer,
-                surfaceContainerHighest = this.surfaceContainerHigh,
+                surfaceContainerLow = baseColorScheme.surfaceContainerLowest,
+                surfaceContainer = baseColorScheme.surfaceContainerLow,
+                surfaceContainerHigh = baseColorScheme.surfaceContainer,
+                surfaceContainerHighest = baseColorScheme.surfaceContainerHigh,
             )
         } else {
-            this
+            baseColorScheme
         }
     }
 
-    val textStyle = androidx.compose.material3.LocalTextStyle.current.copy(
-        lineBreak = androidx.compose.ui.text.style.LineBreak.Paragraph,
-        textDirection = androidx.compose.ui.text.style.TextDirection.Content,
-    )
+    val baseTextStyle = androidx.compose.material3.LocalTextStyle.current
+    val textStyle = remember(baseTextStyle) {
+        baseTextStyle.copy(
+            lineBreak = androidx.compose.ui.text.style.LineBreak.Paragraph,
+            textDirection = androidx.compose.ui.text.style.TextDirection.Content,
+        )
+    }
 
     CompositionLocalProvider(
-        LocalFixedColorRoles provides FixedColorRoles.fromTonalPalettes(tonalPalettes),
         androidx.compose.material3.LocalTextStyle provides textStyle,
     ) {
         MaterialTheme(
@@ -156,4 +169,10 @@ fun AstroniaTheme(
             content = content,
         )
     }
+}
+
+private tailrec fun Context.findActivity(): Activity? = when (this) {
+    is Activity -> this
+    is ContextWrapper -> baseContext.findActivity()
+    else -> null
 }
