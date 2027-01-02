@@ -17,11 +17,13 @@ class Media3Player(private val context: Context) {
         private set
     internal var surface: Surface? = null
     private var currentHardwareAcceleration: Boolean = true
+    private var rawDataSourceUrl: String? = null
     private var initialM3uUrl: String? = null
     private var actualPlayingUrl: String? = null
     private var currentLicenseType: String? = null
     private var currentLicenseKey: String? = null
     private var currentUserAgent: String? = null
+    private var currentHeaders: Map<String, String> = emptyMap()
     private val state = PlayerState(context = context)
 
     var onPreparedListener: (() -> Unit)? = null
@@ -59,7 +61,8 @@ class Media3Player(private val context: Context) {
             combinedListener = PlayerListeners.createCombinedListener({ exoPlayer }, state, callbacks),
             licenseType = currentLicenseType,
             licenseKey = currentLicenseKey,
-            userAgent = currentUserAgent
+            userAgent = currentUserAgent,
+            headers = currentHeaders
         )
 
         exoPlayer?.addListener(object : androidx.media3.common.Player.Listener {
@@ -88,39 +91,33 @@ class Media3Player(private val context: Context) {
     fun setDataSource(url: String, licenseType: String? = null, licenseKey: String? = null) {
         val cleanedUrl = KodiUrlParser.cleanUrl(url)
         val userAgent = KodiUrlParser.extractUserAgent(url)
-        
+        val headers = KodiUrlParser.extractHeaders(url)
+
+        val needsRecreate = (licenseType != currentLicenseType) ||
+                            (licenseKey != currentLicenseKey) ||
+                            (userAgent != currentUserAgent) ||
+                            (headers != currentHeaders)
+
+        rawDataSourceUrl = url
         initialM3uUrl = cleanedUrl
         currentLicenseType = licenseType
         currentLicenseKey = licenseKey
         currentUserAgent = userAgent
-        
+        currentHeaders = headers
+
         state.currentMediaUrl = cleanedUrl
         state.isInitialLoad = true
         state.hasTriedM3u8Fix = false
         state.isFixingM3u8 = false
         state.hasTriedSoftwareDecoder = false
         actualPlayingUrl = null
-        
+
         val currentSurface = surface
         val isRtmp = cleanedUrl.startsWith("rtmp", ignoreCase = true)
-        
-        val needsRecreate = (licenseType != null && licenseType != currentLicenseType) ||
-                            (licenseKey != null && licenseKey != currentLicenseKey) ||
-                            (userAgent != null && userAgent != currentUserAgent)
-        
+
         if (needsRecreate && exoPlayer != null) {
-            val currentPos = exoPlayer?.currentPosition ?: 0L
-            val wasPlaying = exoPlayer?.isPlaying ?: false
-            
             release()
             createPlayer(currentHardwareAcceleration)
-            
-            if (currentPos > 0) {
-                exoPlayer?.seekTo(currentPos)
-            }
-            if (wasPlaying) {
-                state.shouldPlayWhenReady = true
-            }
         }
         
         exoPlayer?.apply {
@@ -154,10 +151,11 @@ class Media3Player(private val context: Context) {
     
     internal fun retryWithFixedM3u8() {
         val url = initialM3uUrl ?: return
+        val headers = currentHeaders
         
         CoroutineScope(Dispatchers.Main).launch {
             try {
-                val fixedUrl = UrlInterceptor.fixMalformedM3u8(context, url)
+                val fixedUrl = UrlInterceptor.fixMalformedM3u8(context, url, headers)
                 state.currentMediaUrl = fixedUrl
                 
                 exoPlayer?.apply {
@@ -192,7 +190,7 @@ class Media3Player(private val context: Context) {
     
     internal fun retryWithSoftwareDecoder() {
         if (currentHardwareAcceleration) {
-            val currentUrl = exoPlayer?.currentMediaItem?.localConfiguration?.uri?.toString()
+            val currentUrl = rawDataSourceUrl ?: exoPlayer?.currentMediaItem?.localConfiguration?.uri?.toString()
             val currentPos = exoPlayer?.currentPosition ?: 0L
             val wasPlaying = exoPlayer?.isPlaying ?: false
             
@@ -202,7 +200,9 @@ class Media3Player(private val context: Context) {
             
             currentUrl?.let {
                 setDataSource(it, currentLicenseType, currentLicenseKey)
-                exoPlayer?.seekTo(currentPos)
+                if (currentPos > 0) {
+                    exoPlayer?.seekTo(currentPos)
+                }
                 if (wasPlaying) start()
             }
         }
@@ -239,7 +239,7 @@ class Media3Player(private val context: Context) {
     fun setHardwareAcceleration(enabled: Boolean) {
         if (currentHardwareAcceleration != enabled) {
             currentHardwareAcceleration = enabled
-            val currentUrl = exoPlayer?.currentMediaItem?.localConfiguration?.uri?.toString()
+            val currentUrl = rawDataSourceUrl ?: exoPlayer?.currentMediaItem?.localConfiguration?.uri?.toString()
             val currentPos = exoPlayer?.currentPosition ?: 0L
             val wasPlaying = exoPlayer?.isPlaying ?: false
             
@@ -248,7 +248,9 @@ class Media3Player(private val context: Context) {
             
             currentUrl?.let {
                 setDataSource(it, currentLicenseType, currentLicenseKey)
-                exoPlayer?.seekTo(currentPos)
+                if (currentPos > 0) {
+                    exoPlayer?.seekTo(currentPos)
+                }
                 if (wasPlaying) start()
             }
         }

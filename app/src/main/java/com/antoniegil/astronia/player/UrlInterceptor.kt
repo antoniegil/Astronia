@@ -11,7 +11,11 @@ object UrlInterceptor {
     
     class NetworkBlockedException(message: String) : Exception(message)
     
-    suspend fun fixMalformedM3u8(context: Context, url: String): String = withContext(Dispatchers.IO) {
+    suspend fun fixMalformedM3u8(
+        context: Context,
+        url: String,
+        headers: Map<String, String> = emptyMap()
+    ): String = withContext(Dispatchers.IO) {
         try {
             val client = NetworkUtils.createHttpClient(3000, 5000, true)
             var currentUrl = url
@@ -19,15 +23,19 @@ object UrlInterceptor {
             val maxDepth = 5
             
             while (depth < maxDepth) {
-                val request = Request.Builder().url(currentUrl).build()
-                val response = client.newCall(request).execute()
+                val requestBuilder = Request.Builder().url(currentUrl)
+                headers.forEach { (key, value) ->
+                    requestBuilder.header(key, value)
+                }
+                val request = requestBuilder.build()
+
+                val (httpCode, content) = client.newCall(request).execute().use { response ->
+                    response.code to response.body.string()
+                }
                 
-                val httpCode = response.code
                 if (httpCode in listOf(403, 451, 503)) {
                     throw NetworkBlockedException("HTTP $httpCode: Network blocked or restricted")
                 }
-                
-                val content = response.body.string()
                 
                 if (!content.trim().startsWith("#EXTM3U")) {
                     val contentLower = content.trim().lowercase()

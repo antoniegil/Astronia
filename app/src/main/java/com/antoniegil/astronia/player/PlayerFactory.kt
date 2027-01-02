@@ -30,7 +30,8 @@ internal object PlayerFactory {
         combinedListener: androidx.media3.common.Player.Listener,
         licenseType: String? = null,
         licenseKey: String? = null,
-        userAgent: String? = null
+        userAgent: String? = null,
+        headers: Map<String, String> = emptyMap()
     ): ExoPlayer {
         val tunnelingSupported = try {
             MediaCodecList(MediaCodecList.ALL_CODECS).codecInfos.any { codecInfo ->
@@ -65,8 +66,11 @@ internal object PlayerFactory {
             .setReadTimeoutMs(30000)
             .setAllowCrossProtocolRedirects(true)
             .apply {
-                if (userAgent != null) {
+                if (!userAgent.isNullOrBlank()) {
                     setUserAgent(userAgent)
+                }
+                if (headers.isNotEmpty()) {
+                    setDefaultRequestProperties(headers)
                 }
             }
         
